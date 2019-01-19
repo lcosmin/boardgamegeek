@@ -847,20 +847,27 @@ class BGGClient(BGGCommon):
 
         log.debug("retrieving game id {}{}".format(game_id, " ({})".format(name) if name is not None else ""))
 
-        params = {"id": game_id,
-                  "versions": 1 if versions else 0,
-                  "videos": 1 if videos else 0,
-                  "historical": 1 if historical else 0,
-                  "marketplace": 1 if marketplace else 0,
-                  "comments": 1 if comments else 0,
-                  "ratingcomments": 1 if rating_comments else 0,
-                  "pagesize": 100,
-                  "page": 1,
-                  "stats": 1}
+        # comments_params contains parameters used both in the initial fetch and in each
+        # subsequent fetch of additional pages of comments
+        comments_params = {"id": game_id,
+                           "comments": 1 if comments else 0,
+                           "ratingcomments": 1 if rating_comments else 0,
+                           "pagesize": 100,
+                           "page": 1}
+
+        # extra_params contains parameters only used in the initial fetch
+        extra_params = {"versions": 1 if versions else 0,
+                        "videos": 1 if videos else 0,
+                        "historical": 1 if historical else 0,
+                        "marketplace": 1 if marketplace else 0,
+                        "stats": 1}
+
+        all_params = comments_params.copy()
+        all_params.update(extra_params)
 
         xml_root = request_and_parse_xml(self.requests_session,
                                          self._thing_api_url,
-                                         params=params,
+                                         params=all_params,
                                          timeout=self._timeout,
                                          retries=self._retries,
                                          retry_delay=self._retry_delay)
@@ -888,10 +895,10 @@ class BGGClient(BGGCommon):
         while added_items and len(game.comments) < total:
             page += 1
 
-            params['page'] = page
+            comments_params['page'] = page
             xml_root = request_and_parse_xml(self.requests_session,
                                              self._thing_api_url,
-                                             params=params,
+                                             params=comments_params,
                                              timeout=self._timeout,
                                              retries=self._retries,
                                              retry_delay=self._retry_delay)
