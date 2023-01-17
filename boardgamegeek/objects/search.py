@@ -10,8 +10,6 @@
 .. moduleauthor:: Cosmin Luță <q4break@gmail.com>
 
 """
-from __future__ import unicode_literals
-
 from boardgamegeek.objects.things import Thing
 from boardgamegeek.exceptions import BGGError
 from boardgamegeek.utils import fix_unsigned_negative

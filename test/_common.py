@@ -40,10 +40,7 @@ TEST_GAME_ACCESSORY_ID = 104163 # Descent: Journeys in the Dark (second edition)
 TEST_GEEKLIST_ID = 1
 TEST_GEEKLIST_INVALID_ID = -1
 
-if sys.version_info >= (3,):
-    STR_TYPES_OR_NONE = [str, type(None)]
-else:
-    STR_TYPES_OR_NONE = [str, unicode, type(None)]
+#STR_TYPES_OR_NONE = [str, type(None)]
 
 # The top level directory for our XML files
 XML_PATH = os.path.join(os.path.dirname(__file__), "xml")

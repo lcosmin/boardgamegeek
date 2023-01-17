@@ -10,8 +10,6 @@
 .. moduleauthor:: Cosmin Luță <q4break@gmail.com>
 
 """
-from __future__ import unicode_literals
-
 import datetime
 from copy import copy
 
@@ -207,7 +205,7 @@ class BoardGameComment(DictObject):
         return self._data["rating"]
 
     def _format(self, log):
-        log.info(u"comment by {} (rating: {}): {}".format(self.commenter, self.rating, self.comment))
+        log.info("comment by {} (rating: {}): {}".format(self.commenter, self.rating, self.comment))
 
 
 class BoardGameVideo(Thing):

@@ -196,7 +196,7 @@ class GeekListObject(Thing):
 
     def _format(self, log):
         log.info("id      : {}".format(self.id))
-        log.info(u"name    : {}".format(self.name))  # Name may contain unicode chars, was an issue with python2. TODO:  Shouldn't we fix that everywhere?
+        log.info("name    : {}".format(self.name))
         log.info("imageid : {}".format(self.imageid))
         log.info("type    : {}".format(self.type))
         log.info("subtype : {}".format(self.subtype))

@@ -1,6 +1,3 @@
-# coding: utf-8
-from __future__ import unicode_literals
-
 import logging
 import os
 import pickle
@@ -40,7 +37,6 @@ def test_thing_creation():
     assert t.name == "fubăr"
 
 
-#region Utils testing
 def test_get_xml_subelement_attr(xml):
 
     node = bggutil.xml_subelement_attr(None, "hello")
