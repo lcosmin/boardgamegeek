@@ -11,13 +11,16 @@ from .api import BGGClient, BGGChoose, BGGRestrictDomainTo, BGGRestrictPlaysTo, 
 from .legacy_api import BGGClientLegacy
 from .exceptions import BGGError, BGGApiRetryError, BGGApiError, BGGApiTimeoutError, BGGValueError, BGGItemNotFoundError
 from .cache import CacheBackendNone, CacheBackendMemory, CacheBackendSqlite
-from .version import __version__
+
+from importlib.metadata import version
+
+__version__ = version("boardgamegeek")
+
 
 __all__ = ["BGGClient", "BGGChoose", "BGGRestrictSearchResultsTo", "BGGRestrictPlaysTo", "BGGRestrictDomainTo",
            "BGGRestrictCollectionTo", "BGGError", "BGGValueError", "BGGApiRetryError", "BGGApiError",
            "BGGApiTimeoutError", "BGGItemNotFoundError", "CacheBackendNone", "CacheBackendSqlite", "CacheBackendMemory"]
 __all__.extend(["BGGClientLegacy"])
 
-__import__('pkg_resources').declare_namespace(__name__)
 
 
