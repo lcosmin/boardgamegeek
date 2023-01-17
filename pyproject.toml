@@ -5,6 +5,18 @@ description = "A Python library for accessing boardgamegeek.com"
 authors = ["Cosmin Luță <q4break@gmail.com>"]
 readme = "README.rst"
 
+classifiers = [
+        "Programming Language :: Python",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.8",
+        "License :: OSI Approved :: BSD License",
+        "Development Status :: 4 - Beta",
+        "Operating System :: OS Independent",
+        "Intended Audience :: Developers",
+        "Topic :: Games/Entertainment :: Board Games",
+        "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+]
+
 [tool.poetry.dependencies]
 python = "^3.8"
 requests = "^2.28.2"
