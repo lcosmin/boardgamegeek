@@ -20,7 +20,7 @@ class CacheBackendMemory(CacheBackend):
             int(ttl)
         except ValueError:
             raise BGGValueError
-        self.cache = requests_cache.core.CachedSession(backend="memory", expire_after=ttl, allowable_codes=(200,))
+        self.cache = requests_cache.session.CachedSession(backend="memory", expire_after=ttl, allowable_codes=(200,))
 
 
 class CacheBackendSqlite(CacheBackend):
@@ -30,9 +30,9 @@ class CacheBackendSqlite(CacheBackend):
         except ValueError:
             raise BGGValueError
 
-        self.cache = requests_cache.core.CachedSession(cache_name=path,
-                                                       backend="sqlite",
-                                                       expire_after=ttl,
-                                                       extension="",
-                                                       fast_save=fast_save,
-                                                       allowable_codes=(200,))
+        self.cache = requests_cache.session.CachedSession(cache_name=path,
+                                                          backend="sqlite",
+                                                          expire_after=ttl,
+                                                          extension="",
+                                                          fast_save=fast_save,
+                                                          allowable_codes=(200,))
