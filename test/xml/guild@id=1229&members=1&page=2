@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="2">
-					<member name="austropretorian" date="Sat, 01 Aug 2015 08:24:24 +0000" />
-					<member name="Bail Organa" date="Sun, 22 Jan 2012 11:58:04 +0000" />
-					<member name="balesjb1" date="Tue, 01 May 2012 20:21:11 +0000" />
-					<member name="banzayats" date="Tue, 29 Sep 2015 12:03:23 +0000" />
-					<member name="bark" date="Tue, 12 Dec 2017 19:29:12 +0000" />
-					<member name="baschleicher" date="Sat, 03 Jan 2015 05:08:27 +0000" />
-					<member name="bazooka13" date="Tue, 01 Nov 2016 14:20:52 +0000" />
-					<member name="beefsack" date="Mon, 19 Dec 2016 10:06:25 +0000" />
-					<member name="bengkohn" date="Thu, 01 Mar 2012 01:40:08 +0000" />
-					<member name="BeyondMonopoly" date="Mon, 04 Feb 2013 16:21:34 +0000" />
-					<member name="bggboris" date="Mon, 06 Jul 2015 22:18:09 +0000" />
-					<member name="Bien" date="Mon, 15 Feb 2016 17:02:02 +0000" />
-					<member name="BigMacTruck" date="Fri, 23 Aug 2013 19:22:59 +0000" />
-					<member name="BilboAtBagEnd" date="Sat, 17 Aug 2013 08:43:01 +0000" />
-					<member name="bippi" date="Wed, 06 Mar 2013 19:17:33 +0000" />
-					<member name="Black Omega" date="Mon, 18 Dec 2017 21:45:54 +0000" />
-					<member name="blivet" date="Mon, 25 Apr 2016 06:18:05 +0000" />
-					<member name="BoardGameCharts" date="Wed, 04 Oct 2017 19:37:45 +0000" />
-					<member name="BobTHJ" date="Sat, 28 Mar 2015 22:45:51 +0000" />
-					<member name="bootleby" date="Thu, 23 Nov 2017 14:55:32 +0000" />
-					<member name="bortmonkey" date="Sat, 18 Jul 2015 03:29:03 +0000" />
-					<member name="BowsersCastle" date="Thu, 28 Jan 2016 03:18:55 +0000" />
-					<member name="bradbeattie" date="Wed, 31 Dec 2014 07:35:44 +0000" />
-					<member name="briankoser" date="Sun, 26 Apr 2015 17:59:39 +0000" />
-					<member name="briezee" date="Thu, 07 Dec 2017 22:23:14 +0000" />
+		<members count="810" page="2">
+					<member name="alexsjaan" date="Mon, 15 Jun 2020 00:33:18 +0000" />
+					<member name="Ale_lipa" date="Sun, 12 Apr 2020 01:48:02 +0000" />
+					<member name="amarrero45" date="Tue, 08 Dec 2020 17:36:43 +0000" />
+					<member name="ampoliros" date="Thu, 19 May 2022 23:35:03 +0000" />
+					<member name="amyandpeteb" date="Mon, 26 Nov 2012 11:44:18 +0000" />
+					<member name="AnaMan" date="Thu, 18 Oct 2018 07:01:27 +0000" />
+					<member name="Anclywen" date="Sun, 25 Mar 2018 20:11:33 +0000" />
+					<member name="andrewb55555" date="Tue, 13 Mar 2018 06:43:33 +0000" />
+					<member name="andsome" date="Sat, 26 Jan 2019 21:25:14 +0000" />
+					<member name="AndyBowser" date="Sat, 26 May 2018 09:35:05 +0000" />
+					<member name="AndyInJapan" date="Wed, 15 Feb 2017 21:29:36 +0000" />
+					<member name="andypiper" date="Sun, 03 May 2020 12:09:19 +0000" />
+					<member name="ank3" date="Mon, 16 Jan 2023 20:26:41 +0000" />
+					<member name="AntiFanBoyz" date="Thu, 03 Dec 2020 21:40:18 +0000" />
+					<member name="AnyMouse" date="Wed, 14 May 2014 15:36:35 +0000" />
+					<member name="apaneto28" date="Wed, 13 Apr 2022 20:27:33 +0000" />
+					<member name="Arcturian" date="Sun, 04 Dec 2022 16:47:40 +0000" />
+					<member name="ArkaneArkade" date="Wed, 03 Jun 2020 21:28:03 +0000" />
+					<member name="ArtyomTrityak" date="Wed, 08 Feb 2017 18:02:57 +0000" />
+					<member name="asdoriak" date="Sun, 21 Aug 2016 13:36:36 +0000" />
+					<member name="Ashlar" date="Wed, 03 Feb 2016 11:30:25 +0000" />
+					<member name="ashrael" date="Thu, 26 Oct 2017 01:05:34 +0000" />
+					<member name="asommerh" date="Fri, 22 Feb 2019 15:22:26 +0000" />
+					<member name="atomfeed" date="Thu, 26 Apr 2018 18:47:11 +0000" />
+					<member name="atreides322" date="Mon, 08 Dec 2014 17:02:26 +0000" />
 			</members>
 	</guild>

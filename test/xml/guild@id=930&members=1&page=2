@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="930" name="Crazy Squirrel Game Store" created="Wed, 27 Oct 2010 19:02:33 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="930" name="Crazy Squirrel Game Store" created="Wed, 27 Oct 2010 19:02:33 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>store</category>
 	<website>http://www.crazysquirrelgamestore.com/</website>
 	<manager>delveg</manager>
@@ -11,7 +11,11 @@
 		<postalcode>93710</postalcode>
 		<country>United States</country>
 	</location>
-		<members count="31" page="2">
+		<members count="35" page="2">
+					<member name="onibaku06" date="Thu, 28 Oct 2010 23:25:57 +0000" />
+					<member name="ShyTrbleMaker" date="Thu, 28 Oct 2010 19:24:32 +0000" />
+					<member name="stinslow" date="Tue, 24 May 2011 12:21:16 +0000" />
+					<member name="Stumaxwell" date="Sun, 01 Apr 2018 03:01:50 +0000" />
 					<member name="talanhawke" date="Thu, 28 Oct 2010 16:49:39 +0000" />
 					<member name="tebald" date="Thu, 28 Oct 2010 16:32:00 +0000" />
 					<member name="TheDarkshineKnight" date="Thu, 28 Oct 2010 23:24:17 +0000" />

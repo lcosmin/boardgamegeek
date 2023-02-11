@@ -1,92 +1,90 @@
-<?xml version="1.0" encoding="utf-8"?><items termsofuse="http://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="72125">
-         <thumbnail>https://cf.geekdo-images.com/images/pic1974056_t.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/images/pic1974056.jpg</image>
+<?xml version="1.0" encoding="utf-8"?><items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="72125">
+         <thumbnail>https://cf.geekdo-images.com/cnFppsVNOSTJ-W3APQFuTg__thumb/img/X8XQO2_mRl7HRSzzOEgoKrWulj4=/fit-in/200x150/filters:strip_icc()/pic1974056.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/cnFppsVNOSTJ-W3APQFuTg__original/img/AbcjscBi-x3tVrsJsBhXq2RxLbc=/0x0/filters:format(jpeg)/pic1974056.jpg</image>
                                      				
 				<name type="primary" sortindex="1" value="Eclipse" />
 			
 						                               				
 				<name type="alternate" sortindex="1" value="星蚀" />
+			    				
+				<name type="alternate" sortindex="1" value="이클립스" />
 			
 						               													<description>The galaxy has been a peaceful place for many years. After the ruthless Terran&amp;ndash;Hegemony War (30.027&amp;ndash;33.364), much effort has been employed by all major spacefaring species to prevent the terrifying events from repeating themselves. The Galactic Council was formed to enforce precious peace, and it has taken many courageous efforts to prevent the escalation of malicious acts. Nevertheless, tension and discord are growing among the seven major species and in the Council itself. Old alliances are shattering, and hasty diplomatic treaties are made in secrecy. A confrontation of the superpowers seems inevitable &amp;ndash; only the outcome of the galactic conflict remains to be seen. Which faction will emerge victorious and lead the galaxy under its rule?&amp;#10;&amp;#10;A game of Eclipse places you in control of a vast interstellar civilization, competing for success with its rivals. You will explore new star systems, research technologies, and build spaceships with which to wage war. There are many potential paths to victory, so you need to plan your strategy according to the strengths and weaknesses of your species, while paying attention to the other civilizations' endeavors.&amp;#10;&amp;#10;The shadows of the great civilizations are about to eclipse the galaxy. Lead your people to victory!&amp;#10;&amp;#10;</description>
 										      	               				<yearpublished value="2011" />
 						               				<minplayers value="2" />
 						               				<maxplayers value="6" />
-						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="540">
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="613">
 			
 		<results numplayers="1">		
 					<result value="Best" numvotes="2" />
-					<result value="Recommended" numvotes="15" />
-					<result value="Not Recommended" numvotes="285" />
+					<result value="Recommended" numvotes="16" />
+					<result value="Not Recommended" numvotes="338" />
 				</results>					
 			
 		<results numplayers="2">		
-					<result value="Best" numvotes="31" />
-					<result value="Recommended" numvotes="235" />
-					<result value="Not Recommended" numvotes="150" />
+					<result value="Best" numvotes="32" />
+					<result value="Recommended" numvotes="269" />
+					<result value="Not Recommended" numvotes="178" />
 				</results>					
 			
 		<results numplayers="3">		
-					<result value="Best" numvotes="73" />
-					<result value="Recommended" numvotes="317" />
-					<result value="Not Recommended" numvotes="47" />
+					<result value="Best" numvotes="86" />
+					<result value="Recommended" numvotes="360" />
+					<result value="Not Recommended" numvotes="54" />
 				</results>					
 			
 		<results numplayers="4">		
-					<result value="Best" numvotes="376" />
-					<result value="Recommended" numvotes="110" />
-					<result value="Not Recommended" numvotes="7" />
+					<result value="Best" numvotes="433" />
+					<result value="Recommended" numvotes="117" />
+					<result value="Not Recommended" numvotes="8" />
 				</results>					
 			
 		<results numplayers="5">		
-					<result value="Best" numvotes="117" />
-					<result value="Recommended" numvotes="262" />
-					<result value="Not Recommended" numvotes="61" />
+					<result value="Best" numvotes="127" />
+					<result value="Recommended" numvotes="307" />
+					<result value="Not Recommended" numvotes="65" />
 				</results>					
 			
 		<results numplayers="6">		
-					<result value="Best" numvotes="243" />
-					<result value="Recommended" numvotes="147" />
-					<result value="Not Recommended" numvotes="45" />
+					<result value="Best" numvotes="268" />
+					<result value="Recommended" numvotes="171" />
+					<result value="Not Recommended" numvotes="56" />
 				</results>					
 			
 		<results numplayers="6+">		
-					<result value="Best" numvotes="10" />
-					<result value="Recommended" numvotes="34" />
-					<result value="Not Recommended" numvotes="176" />
+					<result value="Best" numvotes="11" />
+					<result value="Recommended" numvotes="40" />
+					<result value="Not Recommended" numvotes="210" />
 				</results>					
-	</poll> 
-			               				<playingtime value="200" />
+	</poll> 			               				<playingtime value="180" />
 						               				<minplaytime value="60" />
-						               				<maxplaytime value="200" />
+						               				<maxplaytime value="180" />
 						               				<minage value="14" />
-						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="158">
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="174">
 			<results>		
 					<result value="2" numvotes="1" />
 					<result value="3" numvotes="0" />
 					<result value="4" numvotes="0" />
 					<result value="5" numvotes="0" />
 					<result value="6" numvotes="1" />
-					<result value="8" numvotes="6" />
+					<result value="8" numvotes="8" />
 					<result value="10" numvotes="20" />
-					<result value="12" numvotes="59" />
-					<result value="14" numvotes="57" />
-					<result value="16" numvotes="14" />
+					<result value="12" numvotes="66" />
+					<result value="14" numvotes="62" />
+					<result value="16" numvotes="16" />
 					<result value="18" numvotes="0" />
 					<result value="21 and up" numvotes="0" />
 				</results>					
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="195">
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="203">
 			
 		<results>		
-					<result level="1" value="No necessary in-game text" numvotes="130" />
-					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="57" />
-					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="6" />
+					<result level="1" value="No necessary in-game text" numvotes="133" />
+					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="60" />
+					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="8" />
 					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
 					<result level="5" value="Unplayable in another language" numvotes="2" />
 				</results>					
-	</poll> 
-			      			 
-			      				
+	</poll> 			      			 			      				
 		 			
 
 			
@@ -133,7 +131,7 @@
 
 			
 		
-					<link type="boardgamemechanic" id="2080" value="Area Control / Area Influence" />
+					<link type="boardgamemechanic" id="2080" value="Area Majority / Influence" />
 		
 									
 				
@@ -150,6 +148,22 @@
 			
 		
 					<link type="boardgamemechanic" id="2676" value="Grid Movement" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2026" value="Hexagon Grid" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2959" value="Map Addition" />
 		
 									
 				
@@ -199,7 +213,7 @@
 
 			
 		
-					<link type="boardgamefamily" id="12210" value="4X games" />
+					<link type="boardgamefamily" id="66553" value="Components: Control Boards" />
 		
 									
 				
@@ -207,7 +221,39 @@
 
 			
 		
-					<link type="boardgamefamily" id="21459" value="Eclipse" />
+					<link type="boardgamefamily" id="64949" value="Components: Map (Interplanetary or Interstellar scale)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="25158" value="Components: Miniatures" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="21459" value="Game: Eclipse (Lautapelit.fi)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="12210" value="Mechanism: 4X" />
 		
 									
 			
@@ -334,7 +380,15 @@
 
 			      			
 
-			      			
+			      				
+		 			
+
+			
+		
+					<link type="boardgameimplementation" id="246900" value="Eclipse: Second Dawn for the Galaxy" />
+		
+									
+			
 
 			      			
 
@@ -395,7 +449,15 @@
 
 			
 		
-					<link type="boardgamepublisher" id="7466" value="Rebel" />
+					<link type="boardgamepublisher" id="8291" value="Korea Boardgames Co., Ltd." />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="7466" value="Rebel Sp. z o.o." />
 		
 									
 				
@@ -418,24 +480,24 @@
 	
    		<statistics page="1">
 								<ratings >
-			<usersrated value="21819" />
-			<average value="7.98888" />
-			<bayesaverage value="7.8289" />
+			<usersrated value="27621" />
+			<average value="7.85353" />
+			<bayesaverage value="7.65029" />
 
 			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="27" bayesaverage="7.8289" />
-																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="26" bayesaverage="7.82436" />
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="70" bayesaverage="7.65029" />
+																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="61" bayesaverage="7.65949" />
 												</ranks>
 
-			<stddev value="1.48356" />
+			<stddev value="1.49834" />
 			<median value="0" />
-			<owned value="23829" />
-			<trading value="467" />
-			<wanting value="1169" />
-			<wishing value="6957" />
-			<numcomments value="4106" />
-			<numweights value="1720" />
-			<averageweight value="3.6826" />
+			<owned value="27500" />
+			<trading value="827" />
+			<wanting value="893" />
+			<wishing value="7004" />
+			<numcomments value="4968" />
+			<numweights value="1933" />
+			<averageweight value="3.7031" />
 			</ratings>
 								</statistics>
      

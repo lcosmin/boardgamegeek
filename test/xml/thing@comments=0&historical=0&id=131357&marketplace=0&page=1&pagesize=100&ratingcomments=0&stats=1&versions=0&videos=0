@@ -1,10 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?><items termsofuse="http://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="131357">
-         <thumbnail>https://cf.geekdo-images.com/images/pic2016054_t.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/images/pic2016054.jpg</image>
+<?xml version="1.0" encoding="utf-8"?><items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="131357">
+         <thumbnail>https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__thumb/img/vuR_0PCX1w2EkjO_LbchOHZPOwU=/fit-in/200x150/filters:strip_icc()/pic2016054.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__original/img/ayAAWBK1rAEumARNmROsOtvqW-4=/0x0/filters:format(jpeg)/pic2016054.jpg</image>
                                      				
 				<name type="primary" sortindex="1" value="Coup" />
 			
 						                               				
+				<name type="alternate" sortindex="1" value="Coup کودتا" />
+			    				
+				<name type="alternate" sortindex="1" value="Coup+ (+کودتا)" />
+			    				
 				<name type="alternate" sortindex="1" value="Coup. Переворот" />
 			    				
 				<name type="alternate" sortindex="1" value="Coup: City State" />
@@ -17,6 +21,8 @@
 			    				
 				<name type="alternate" sortindex="1" value="Coup: Urbis" />
 			    				
+				<name type="alternate" sortindex="1" value="Coup: Паропанк" />
+			    				
 				<name type="alternate" sortindex="1" value="Entrika" />
 			    				
 				<name type="alternate" sortindex="1" value="Światowy Konflikt" />
@@ -27,88 +33,88 @@
 			    				
 				<name type="alternate" sortindex="1" value="הפיכה עיר-מדינה" />
 			    				
+				<name type="alternate" sortindex="1" value="เกมโค่นอำนาจ" />
+			    				
 				<name type="alternate" sortindex="1" value="クー" />
+			    				
+				<name type="alternate" sortindex="1" value="政變疑雲" />
 			
 						               													<description>You are head of a family in an Italian city-state, a city run by a weak and corrupt court. You need to manipulate, bluff and bribe your way to power. Your object is to destroy the influence of all the other families, forcing them into exile. Only one family will survive...&amp;#10;&amp;#10;In Coup, you want to be the last player with influence in the game, with influence being represented by face-down character cards in your playing area.&amp;#10;&amp;#10;Each player starts the game with two coins and two influence &amp;ndash; i.e., two face-down character cards; the fifteen card deck consists of three copies of five different characters, each with a unique set of powers:&amp;#10;&amp;#10;&amp;#10;     Duke: Take three coins from the treasury. Block someone from taking foreign aid.&amp;#10;     Assassin: Pay three coins and try to assassinate another player's character.&amp;#10;     Contessa: Block an assassination attempt against yourself.&amp;#10;     Captain: Take two coins from another player, or block someone from stealing coins from you.&amp;#10;     Ambassador: Draw two character cards from the Court (the deck), choose which (if any) to exchange with your face-down characters, then return two. Block someone from stealing coins from you.&amp;#10;&amp;#10;&amp;#10;On your turn, you can take any of the actions listed above, regardless of which characters you actually have in front of you, or you can take one of three other actions:&amp;#10;&amp;#10;&amp;#10;     Income: Take one coin from the treasury.&amp;#10;     Foreign aid: Take two coins from the treasury.&amp;#10;     Coup: Pay seven coins and launch a coup against an opponent, forcing that player to lose an influence. (If you have ten coins or more, you must take this action.)&amp;#10;&amp;#10;&amp;#10;When you take one of the character actions &amp;ndash; whether actively on your turn, or defensively in response to someone else's action &amp;ndash; that character's action automatically succeeds unless an opponent challenges you. In this case, if you can't (or don't) reveal the appropriate character, you lose an influence, turning one of your characters face-up. Face-up characters cannot be used, and if both of your characters are face-up, you're out of the game.&amp;#10;&amp;#10;If you do have the character in question and choose to reveal it, the opponent loses an influence, then you shuffle that character into the deck and draw a new one, perhaps getting the same character again and perhaps not.&amp;#10;&amp;#10;The last player to still have influence &amp;ndash; that is, a face-down character &amp;ndash; wins the game!&amp;#10;&amp;#10;A new &amp;amp; optional character called the Inquisitor has been added (currently, the only English edition with the Inquisitor included is the Kickstarter Version from Indie Boards &amp;amp; Cards. Copies in stores may not be the Kickstarter versions and may only be the base game). The Inquisitor character cards may be used to replace the Ambassador cards.&amp;#10;&amp;#10;&amp;#10;     Inquisitor: Draw one character card from the Court deck and choose whether or not to exchange it with one of your face-down characters. OR Force an opponent to show you one of their character cards (their choice which). If you wish it, you may then force them to draw a new card from the Court deck. They then shuffle the old card into the Court deck. Block someone from stealing coins from you.&amp;#10;&amp;#10;&amp;#10;</description>
 										      	               				<yearpublished value="2012" />
 						               				<minplayers value="2" />
 						               				<maxplayers value="6" />
-						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="300">
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="513">
 			
 		<results numplayers="1">		
 					<result value="Best" numvotes="2" />
 					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="194" />
+					<result value="Not Recommended" numvotes="366" />
 				</results>					
 			
 		<results numplayers="2">		
-					<result value="Best" numvotes="9" />
-					<result value="Recommended" numvotes="29" />
-					<result value="Not Recommended" numvotes="198" />
+					<result value="Best" numvotes="10" />
+					<result value="Recommended" numvotes="47" />
+					<result value="Not Recommended" numvotes="366" />
 				</results>					
 			
 		<results numplayers="3">		
-					<result value="Best" numvotes="17" />
-					<result value="Recommended" numvotes="134" />
-					<result value="Not Recommended" numvotes="90" />
+					<result value="Best" numvotes="28" />
+					<result value="Recommended" numvotes="237" />
+					<result value="Not Recommended" numvotes="163" />
 				</results>					
 			
 		<results numplayers="4">		
-					<result value="Best" numvotes="102" />
-					<result value="Recommended" numvotes="159" />
-					<result value="Not Recommended" numvotes="7" />
+					<result value="Best" numvotes="178" />
+					<result value="Recommended" numvotes="256" />
+					<result value="Not Recommended" numvotes="16" />
 				</results>					
 			
 		<results numplayers="5">		
-					<result value="Best" numvotes="179" />
-					<result value="Recommended" numvotes="81" />
-					<result value="Not Recommended" numvotes="5" />
+					<result value="Best" numvotes="306" />
+					<result value="Recommended" numvotes="137" />
+					<result value="Not Recommended" numvotes="11" />
 				</results>					
 			
 		<results numplayers="6">		
-					<result value="Best" numvotes="88" />
-					<result value="Recommended" numvotes="125" />
-					<result value="Not Recommended" numvotes="22" />
+					<result value="Best" numvotes="151" />
+					<result value="Recommended" numvotes="221" />
+					<result value="Not Recommended" numvotes="46" />
 				</results>					
 			
 		<results numplayers="6+">		
-					<result value="Best" numvotes="8" />
-					<result value="Recommended" numvotes="23" />
-					<result value="Not Recommended" numvotes="125" />
+					<result value="Best" numvotes="16" />
+					<result value="Recommended" numvotes="32" />
+					<result value="Not Recommended" numvotes="237" />
 				</results>					
-	</poll> 
-			               				<playingtime value="15" />
+	</poll> 			               				<playingtime value="15" />
 						               				<minplaytime value="15" />
 						               				<maxplaytime value="15" />
-						               				<minage value="9" />
-						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="59">
+						               				<minage value="13" />
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="106">
 			<results>		
 					<result value="2" numvotes="0" />
 					<result value="3" numvotes="0" />
-					<result value="4" numvotes="0" />
-					<result value="5" numvotes="2" />
-					<result value="6" numvotes="3" />
-					<result value="8" numvotes="14" />
-					<result value="10" numvotes="26" />
-					<result value="12" numvotes="10" />
-					<result value="14" numvotes="4" />
+					<result value="4" numvotes="1" />
+					<result value="5" numvotes="4" />
+					<result value="6" numvotes="8" />
+					<result value="8" numvotes="24" />
+					<result value="10" numvotes="43" />
+					<result value="12" numvotes="21" />
+					<result value="14" numvotes="5" />
 					<result value="16" numvotes="0" />
 					<result value="18" numvotes="0" />
 					<result value="21 and up" numvotes="0" />
 				</results>					
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="53">
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="66">
 			
 		<results>		
 					<result level="1" value="No necessary in-game text" numvotes="9" />
-					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="42" />
-					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="2" />
+					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="54" />
+					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="3" />
 					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
 					<result level="5" value="Unplayable in another language" numvotes="0" />
 				</results>					
-	</poll> 
-			      			 
-			      				
+	</poll> 			      			 			      				
 		 			
 
 			
@@ -155,6 +161,14 @@
 
 			
 		
+					<link type="boardgamemechanic" id="2891" value="Hidden Roles" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamemechanic" id="2047" value="Memory" />
 		
 									
@@ -197,7 +211,7 @@
 
 			
 		
-					<link type="boardgamefamily" id="20304" value="Dystopian Universe" />
+					<link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
 		
 									
 				
@@ -205,7 +219,15 @@
 
 			
 		
-					<link type="boardgamefamily" id="7958" value="Postcard Box Games" />
+					<link type="boardgamefamily" id="7958" value="Series: Postcard Box Games (Indie Boards and Cards)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="20304" value="Setting: Dystopian Universe (Indie Boards &amp; Cards)" />
 		
 									
 			
@@ -215,7 +237,7 @@
 
 			
 		
-					<link type="boardgameexpansion" id="178527" value="Coup:  Inquisitor Promo" />
+					<link type="boardgameexpansion" id="374732" value="Coup: Bureaucrat Promo Card" />
 		
 									
 				
@@ -231,7 +253,23 @@
 
 			
 		
-					<link type="boardgameexpansion" id="186524" value="Coup: Jester and Bureaucrat Promos" />
+					<link type="boardgameexpansion" id="178527" value="Coup: Inquisitor Promo" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgameexpansion" id="186524" value="Coup: Jester Promo Card" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgameexpansion" id="374733" value="Coup: Promo Bufão &amp; Burocrata" />
 		
 									
 				
@@ -271,6 +309,14 @@
 
 			
 		
+					<link type="boardgamecompilation" id="306656" value="Coup + Reforma" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamecompilation" id="158408" value="Coup: Deluxe Edition" />
 		
 									
@@ -289,7 +335,7 @@
 
 			
 		
-					<link type="boardgameimplementation" id="233085" value="Coup Deluxe:  Mobile Edition" />
+					<link type="boardgameimplementation" id="233085" value="Coup Deluxe: Mobile Edition" />
 		
 									
 				
@@ -315,6 +361,14 @@
 			
 
 			      				
+		 			
+
+			
+		
+					<link type="boardgameartist" id="126130" value="Behnam Balali" />
+		
+									
+				
 		 			
 
 			
@@ -351,7 +405,23 @@
 
 			
 		
+					<link type="boardgameartist" id="98541" value="Prapach Lapamnuaysap" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgameartist" id="74048" value="Tomasz Larek" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgameartist" id="124355" value="M81 Studio" />
 		
 									
 				
@@ -375,6 +445,14 @@
 
 			
 		
+					<link type="boardgameartist" id="72369" value="Weberson Santiago" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgameartist" id="88679" value="Alejo Vigliani" />
 		
 									
@@ -384,14 +462,6 @@
 			
 		
 					<link type="boardgameartist" id="90478" value="Uros Vuckovic" />
-		
-									
-				
-		 			
-
-			
-		
-					<link type="boardgameartist" id="72369" value="Weberson Santiago" />
 		
 									
 			
@@ -417,6 +487,38 @@
 
 			
 		
+					<link type="boardgamepublisher" id="3320" value="(Unknown)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="41026" value="After 5 Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="157" value="Asmodee" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="9068" value="Broadway Toys LTD" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamepublisher" id="29797" value="El Dragón Azul" />
 		
 									
@@ -425,7 +527,7 @@
 
 			
 		
-					<link type="boardgamepublisher" id="26380" value="Foxgames (Poland)" />
+					<link type="boardgamepublisher" id="26380" value="FoxGames" />
 		
 									
 				
@@ -465,6 +567,22 @@
 
 			
 		
+					<link type="boardgamepublisher" id="40841" value="Land of Beautiful Mind (سرزمین ذهن زیبا)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="49985" value="Lelekan" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamepublisher" id="35035" value="Mandala Jogos" />
 		
 									
@@ -497,7 +615,7 @@
 
 			
 		
-					<link type="boardgamepublisher" id="22609" value="テンデイズゲームズ (Ten Days Games)" />
+					<link type="boardgamepublisher" id="33998" value="Siam Board Games" />
 		
 									
 				
@@ -506,6 +624,14 @@
 			
 		
 					<link type="boardgamepublisher" id="25973" value="Zacatrus" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="22609" value="テンデイズゲームズ(TendaysGames)" />
 		
 									
 			
@@ -520,24 +646,24 @@
 	
    		<statistics page="1">
 								<ratings >
-			<usersrated value="23800" />
-			<average value="7.0918" />
-			<bayesaverage value="6.97709" />
+			<usersrated value="42437" />
+			<average value="6.98977" />
+			<bayesaverage value="6.85509" />
 
 			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="354" bayesaverage="6.97709" />
-																				<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="32" bayesaverage="6.89678" />
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="586" bayesaverage="6.85509" />
+																				<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="54" bayesaverage="6.78992" />
 												</ranks>
 
-			<stddev value="1.39711" />
+			<stddev value="1.42336" />
 			<median value="0" />
-			<owned value="38427" />
-			<trading value="790" />
-			<wanting value="219" />
-			<wishing value="2181" />
-			<numcomments value="4446" />
-			<numweights value="953" />
-			<averageweight value="1.4344" />
+			<owned value="72198" />
+			<trading value="1311" />
+			<wanting value="243" />
+			<wishing value="3674" />
+			<numcomments value="7281" />
+			<numweights value="1332" />
+			<averageweight value="1.4144" />
 			</ratings>
 								</statistics>
      

@@ -20,13 +20,12 @@ class BGGError(Exception):
     pass
 
 
+class BGGMalformedResponseError(BGGError):
+    """The returned XML is invalid or has an unexpected structure."""
+
+
 class BGGItemNotFoundError(BGGError):
     """ Requested item was not found """
-    pass
-
-
-class BGGApiTimeoutError(BGGError):
-    """ Network timeout conditions """
     pass
 
 
@@ -35,12 +34,16 @@ class BGGApiError(BGGError):
     pass
 
 
-class BGGApiRetryError(BGGApiError):
-    """ The request to the BGG XML2 API should be retried """
+class BGGApiTemporaryError(BGGApiError):
+    """A temporary API error which can be retried"""
+    pass
+
+
+class BGGApiTimeoutError(BGGApiTemporaryError):
+    """ Network timeout """
     pass
 
 
 BoardGameGeekError = BGGError
 BoardGameGeekTimeoutError = BGGApiTimeoutError
 BoardGameGeekAPIError = BGGApiError
-BGGApiRetryError = BGGApiRetryError

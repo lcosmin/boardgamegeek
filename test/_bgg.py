@@ -162,7 +162,7 @@ def test_rate_limiting_for_requests():
                   53953] # thunderstone]
 
     def _worker_thread(games):
-        bgg = BGGClient(cache=CacheBackendNone(), requests_per_minute=20)
+        bgg = BGGClient(cache=PassthroughRequestsAdapter(), requests_per_minute=20)
         for g in games:
             bgg.game(game_id=g)
 

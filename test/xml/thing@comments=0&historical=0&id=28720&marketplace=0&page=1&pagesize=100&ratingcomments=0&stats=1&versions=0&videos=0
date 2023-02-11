@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?><items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="28720">
-         <thumbnail>https://cf.geekdo-images.com/thumb/img/bY3T4SYX6lAhtfkUGJkC1laqnVw=/fit-in/200x150/pic3469216.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/original/img/l4dwCcl4Vz0r4TD-2RgQ_uoHvWM=/0x0/pic3469216.jpg</image>
+         <thumbnail>https://cf.geekdo-images.com/tHVtPzu82mBpeQbbZkV6EA__thumb/img/AghH1bAEhqzvyRcP3cy5G-rz0So=/fit-in/200x150/filters:strip_icc()/pic3469216.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/tHVtPzu82mBpeQbbZkV6EA__original/img/3ffdJj5Pz6HQrg09Kh8ecTen-TY=/0x0/filters:format(jpeg)/pic3469216.jpg</image>
                                      				
 				<name type="primary" sortindex="1" value="Brass: Lancashire" />
 			
@@ -9,78 +9,84 @@
 			    				
 				<name type="alternate" sortindex="1" value="Brass Deluxe" />
 			    				
+				<name type="alternate" sortindex="1" value="Brass. Ланкашир" />
+			    				
+				<name type="alternate" sortindex="1" value="Brass: Lancashire" />
+			    				
 				<name type="alternate" sortindex="1" value="Kohle: Mit Volldampf zum Reichtum" />
 			    				
+				<name type="alternate" sortindex="1" value="ブラス：ランカシャー" />
+			    				
 				<name type="alternate" sortindex="1" value="工業革命" />
+			    				
+				<name type="alternate" sortindex="1" value="工業革命：蘭開夏" />
+			    				
+				<name type="alternate" sortindex="1" value="브라스: 랭커셔" />
 			
 						               													<description>Brass: Lancashire &amp;mdash; first published as Brass &amp;mdash; is an economic strategy game that tells the story of competing cotton entrepreneurs in Lancashire during the industrial revolution. You must develop, build, and establish your industries and network so that you can capitalize demand for iron, coal and cotton. The game is played over two halves: the canal phase and the rail phase. To win the game, score the most victory points (VPs), which are counted at the end of each half. VPs are gained from your canals, rails, and established (flipped) industry tiles. Each round, players take turns according to the turn order track, receiving two actions to perform any of the following:&amp;#10;&amp;#10;&amp;#10;    Build an industry tile&amp;#10;    Build a rail or canal&amp;#10;    Develop an industry&amp;#10;    Sell cotton&amp;#10;    Take a loan&amp;#10;&amp;#10;&amp;#10;At the end of a player's turn, they replace the two cards they played with two more from the deck. Turn order is determined by how much money a player spent on the previous turn, from lowest spent first to highest spent. This turn order mechanism opens some strategic options for players going later in the turn order, allowing for the possibility of back-to-back turns.&amp;#10;&amp;#10;After all the cards have been played the first time (with the deck size being adjusted for the number of players), the canal phase ends and a scoring round commences. After scoring, all canals and all of the lowest level industries are removed for the game, after which new cards are dealt and the rail phase begins. During this phase, players may now occupy more than one location in a city and a double-connection build (though expensive) is possible. At the end of the rail phase, another scoring round takes place, then a winner is crowned.&amp;#10;&amp;#10;The cards limit where you can build your industries, but any card can be used for the develop, sell cotton or build connections actions. This leads to a strategic timing/storing of cards. Resources are common so that if one player builds a rail line (which requires coal) they have to use the coal from the nearest source, which may be an opponent's coal mine, which in turn gets that coal mine closer to scoring (i.e., being utilized).&amp;#10;&amp;#10;Brass: Lancashire, the 2018 edition from Roxley Games, reboots the original Warfrog Games edition of Brass with new artwork and components, as well as a few rules changes:&amp;#10;&amp;#10;&amp;#10;     The virtual link rules between Birkenhead have been made optional.&amp;#10;     The three-player experience has been brought closer to the ideal experience of four players by shortening each half of the game by one round and tuning the deck and distant market tiles slightly to ensure a consistent experience.&amp;#10;     Two-player rules have been created and are playable without the need for an alternate board.&amp;#10;     The level 1 cotton mill is now worth 5 VP to make it slightly less terrible.&amp;#10;&amp;#10;&amp;#10;</description>
 										      	               				<yearpublished value="2007" />
 						               				<minplayers value="2" />
 						               				<maxplayers value="4" />
-						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="395">
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="556">
 			
 		<results numplayers="1">		
 					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="3" />
-					<result value="Not Recommended" numvotes="173" />
+					<result value="Recommended" numvotes="4" />
+					<result value="Not Recommended" numvotes="259" />
 				</results>					
 			
 		<results numplayers="2">		
-					<result value="Best" numvotes="37" />
-					<result value="Recommended" numvotes="123" />
-					<result value="Not Recommended" numvotes="93" />
+					<result value="Best" numvotes="58" />
+					<result value="Recommended" numvotes="210" />
+					<result value="Not Recommended" numvotes="129" />
 				</results>					
 			
 		<results numplayers="3">		
-					<result value="Best" numvotes="156" />
-					<result value="Recommended" numvotes="175" />
-					<result value="Not Recommended" numvotes="9" />
+					<result value="Best" numvotes="202" />
+					<result value="Recommended" numvotes="261" />
+					<result value="Not Recommended" numvotes="14" />
 				</results>					
 			
 		<results numplayers="4">		
-					<result value="Best" numvotes="258" />
-					<result value="Recommended" numvotes="87" />
-					<result value="Not Recommended" numvotes="5" />
+					<result value="Best" numvotes="376" />
+					<result value="Recommended" numvotes="107" />
+					<result value="Not Recommended" numvotes="7" />
 				</results>					
 			
 		<results numplayers="4+">		
 					<result value="Best" numvotes="0" />
 					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="147" />
+					<result value="Not Recommended" numvotes="221" />
 				</results>					
-	</poll> 
-			               				<playingtime value="120" />
+	</poll> 			               				<playingtime value="120" />
 						               				<minplaytime value="60" />
 						               				<maxplaytime value="120" />
 						               				<minage value="14" />
-						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="74">
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="94">
 			<results>		
 					<result value="2" numvotes="0" />
 					<result value="3" numvotes="0" />
 					<result value="4" numvotes="0" />
 					<result value="5" numvotes="0" />
 					<result value="6" numvotes="0" />
-					<result value="8" numvotes="0" />
-					<result value="10" numvotes="3" />
-					<result value="12" numvotes="22" />
-					<result value="14" numvotes="35" />
-					<result value="16" numvotes="14" />
+					<result value="8" numvotes="1" />
+					<result value="10" numvotes="5" />
+					<result value="12" numvotes="24" />
+					<result value="14" numvotes="49" />
+					<result value="16" numvotes="15" />
 					<result value="18" numvotes="0" />
 					<result value="21 and up" numvotes="0" />
 				</results>					
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="92">
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="99">
 			
 		<results>		
-					<result level="1" value="No necessary in-game text" numvotes="82" />
+					<result level="1" value="No necessary in-game text" numvotes="89" />
 					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="9" />
 					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
 					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
 					<result level="5" value="Unplayable in another language" numvotes="0" />
 				</results>					
-	</poll> 
-			      			 
-			      				
+	</poll> 			      			 			      				
 		 			
 
 			
@@ -94,6 +100,14 @@
 			
 		
 					<link type="boardgamecategory" id="1088" value="Industry / Manufacturing" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="2710" value="Post-Napoleonic" />
 		
 									
 				
@@ -119,7 +133,47 @@
 
 			
 		
-					<link type="boardgamemechanic" id="2081" value="Route/Network Building" />
+					<link type="boardgamemechanic" id="2902" value="Income" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2904" value="Loans" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2900" value="Market" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2081" value="Network and Route Building" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2849" value="Tech Trees / Tech Tracks" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2826" value="Turn Order: Stat-Based" />
 		
 									
 			
@@ -129,7 +183,15 @@
 
 			
 		
-					<link type="boardgamefamily" id="18587" value="Cities: Manchester" />
+					<link type="boardgamefamily" id="18587" value="Cities: Manchester (England, UK)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="64960" value="Components: Map (Continental / National scale)" />
 		
 									
 				
@@ -138,6 +200,46 @@
 			
 		
 					<link type="boardgamefamily" id="14759" value="Country: England" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="22135" value="Crowdfunding: Spieleschmiede" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="57499" value="Game: Brass" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="50152" value="History: Industrial Revolution" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="66445" value="Theme: Canals" />
 		
 									
 			
@@ -203,6 +305,14 @@
 
 			
 		
+					<link type="boardgameartist" id="32887" value="Gavan Brown" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgameartist" id="70571" value="Lina Cossette" />
 		
 									
@@ -261,7 +371,31 @@
 
 			
 		
-					<link type="boardgamepublisher" id="34522" value="Crowd Games" />
+					<link type="boardgamepublisher" id="3475" value="Arclight Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="25074" value="BoardM Factory" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="11043" value="Conclave Editora" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="34522" value="CrowD Games" />
 		
 									
 				
@@ -293,7 +427,39 @@
 
 			
 		
+					<link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="42147" value="Giant Roc" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="30677" value="Maldito Games" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamepublisher" id="39" value="Pegasus Spiele" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="36186" value="PHALANX" />
 		
 									
 				
@@ -324,24 +490,24 @@
 	
    		<statistics page="1">
 								<ratings >
-			<usersrated value="14342" />
-			<average value="8.11394" />
-			<bayesaverage value="7.90044" />
+			<usersrated value="22711" />
+			<average value="8.18965" />
+			<bayesaverage value="7.96675" />
 
 			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="23" bayesaverage="7.90044" />
-																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="16" bayesaverage="7.95363" />
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="20" bayesaverage="7.96675" />
+																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="15" bayesaverage="8.01383" />
 												</ranks>
 
-			<stddev value="1.39634" />
+			<stddev value="1.36272" />
 			<median value="0" />
-			<owned value="18874" />
-			<trading value="427" />
-			<wanting value="870" />
-			<wishing value="4591" />
-			<numcomments value="3511" />
-			<numweights value="1239" />
-			<averageweight value="3.8733" />
+			<owned value="29900" />
+			<trading value="540" />
+			<wanting value="939" />
+			<wishing value="5694" />
+			<numcomments value="4820" />
+			<numweights value="1572" />
+			<averageweight value="3.8594" />
 			</ratings>
 								</statistics>
      

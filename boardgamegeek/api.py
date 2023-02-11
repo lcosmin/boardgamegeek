@@ -14,83 +14,68 @@ objects.
 """
 import datetime
 import logging
-import sys
-import warnings
+
+from typing import Callable, Optional, Dict, Any, TYPE_CHECKING, Union, List
+
+import xml.etree.ElementTree as ET
+from xml.etree.ElementTree import ParseError as ETParseError
+
+from requests.adapters import Retry, HTTPAdapter
+
 
 from .objects.user import User
 from .objects.search import SearchResult
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError, BGGValueError
-from .utils import xml_subelement_attr, request_and_parse_xml
-from .utils import RateLimitingAdapter, DEFAULT_REQUESTS_PER_MINUTE
-from .cache import CacheBackendMemory, CacheBackendNone
+from .utils import xml_subelement_attr
+
+from .client import MemoryCachedLimiterSession
 
 from .loaders import create_guild_from_xml, add_guild_members_from_xml
 from .loaders import create_plays_from_xml, add_plays_from_xml
 from .loaders import create_hot_items_from_xml, add_hot_items_from_xml
-from .loaders import create_collection_from_xml, add_collection_items_from_xml
+from .loaders import create_collection_from_xml
 from .loaders import create_game_from_xml, add_game_comments_from_xml
 
 
+from .consts import BGGChoose, BGGRestrictDomainTo, BGGRestrictSearchResultsTo, BGGRestrictCollectionTo, BGGRestrictPlaysTo
+
+
+if TYPE_CHECKING:
+    from requests import Session
+    from xml.etree.ElementTree import Element
+
+    from .objects.guild import Guild
+
 log = logging.getLogger("boardgamegeek.api")
 
-HOT_ITEM_CHOICES = ["boardgame", "rpg", "videogame", "boardgameperson", "rpgperson", "boardgamecompany",
-                    "rpgcompany", "videogamecompany"]
+HOT_ITEM_CHOICES = [
+    "boardgame",
+    "rpg",
+    "videogame",
+    "boardgameperson",
+    "rpgperson",
+    "boardgamecompany",
+    "rpgcompany",
+    "videogamecompany",
+]
 
-COLLECTION_SUBTYPES = ["boardgame", "boardgameexpansion", "boardgameaccessory", "rpgitem", "rpgissue", "videogame"]
-
-
-class BGGChoose(object):
-    """
-    Constants indicating how a game should be chosen when performing a search by name
-    """
-    FIRST = "first"
-    RECENT = "recent"
-    BEST_RANK = "best-rank"
-
-
-class BGGRestrictSearchResultsTo(object):
-    """
-    Item types that should be included in search results
-    """
-    RPG = "rpgitem"
-    VIDEO_GAME = "videogame"
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXPANSION = "boardgameexpansion"
+COLLECTION_SUBTYPES = [
+    "boardgame",
+    "boardgameexpansion",
+    "boardgameaccessory",
+    "rpgitem",
+    "rpgissue",
+    "videogame",
+]
 
 
-class BGGRestrictDomainTo(object):
-    """
-    Constants used in BoardGameGeek.user() calls, for specifying what hot/top items should be restricted to
-    """
-    BOARD_GAME = "boardgame"
-    RPG = "rpg"
-    VIDEO_GAME = "videogame"
-
-
-class BGGRestrictPlaysTo(object):
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXTENSION = "boardgameexpansion"
-    BOARD_GAME_ACCESSORY = "boardgameaccessory"
-    RPG = "rpgitem"
-    VIDEO_GAME = "videogame"
-
-
-class BGGRestrictCollectionTo(object):
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXTENSION = "boardgameexpansion"
-    BOARD_GAME_ACCESSORY = "boardgameaccessory"
-    RPG = "rpgitem"
-    RPG_ISSUE = "rpgissue"
-    VIDEO_GAME = "videogame"
-
-
-def call_progress_cb(progress_cb, current, total):
+def call_progress_cb(progress_cb: Optional[Callable], current, total):
     if progress_cb is not None:
         progress_cb(current, total)
 
 
-class BGGCommon(object):
+class BGGCommon:
     """
     Base class for the BoardGameGeek websites APIs. All site-specific clients are derived from this.
 
@@ -100,7 +85,22 @@ class BGGCommon(object):
     :param int retries: how many retries to perform in special cases
     :param float retry_delay: delay between retries, in seconds
     """
-    def __init__(self, api_endpoint, cache, timeout, retries, retry_delay, requests_per_minute):
+
+    def __init__(
+        self,
+        api_endpoint: str,
+        client: "Session",
+        timeout: float,
+        retry: "Retry",
+    ):
+        """_summary_
+
+        Args:
+            api_endpoint (str): _description_
+            client (Session): _description_
+            timeout (float): _description_
+            retry_policy_factory (RetryPolicyFactory): _description_
+        """
         self._search_api_url = api_endpoint + "/search"
         self._thing_api_url = api_endpoint + "/thing"
         self._guild_api_url = api_endpoint + "/guild"
@@ -108,30 +108,110 @@ class BGGCommon(object):
         self._plays_api_url = api_endpoint + "/plays"
         self._hot_api_url = api_endpoint + "/hot"
         self._collection_api_url = api_endpoint + "/collection"
+
+        # TODO: validation
+        self.client = client
+        self.timeout = timeout
+
+        # add retry adapter
+        adapter = HTTPAdapter(max_retries=retry)
+        self.client.mount("http://", adapter)
+        self.client.mount("https://", adapter)
+
+
+    def _request_and_parse_xml(
+        self,
+        url: str,
+        params: Optional[Dict[str, Any]] = None,
+    ) -> "Element":
+        """_summary_
+
+        Raises:
+            BGGApiError: _description_
+            BGGApiError: _description_
+
+        Returns:
+            _type_: _description_
+        """
+
+
+        # """
+        # Downloads an XML from the specified url, parses it and returns the xml Element.
+
+        # :param url: the address where to get the XML from
+        # :param params: dictionary containing the parameters which should be sent with the request
+        # :return: :py:func:`xml.etree.ElementTree` corresponding to the XML
+        # :raises: :py:class:`BGGApiRetryError` if this request should be retried after a short delay
+        # :raises: :py:class:`BGGApiError` if the response was invalid or couldn't be parsed
+        # :raises: :py:class:`BGGApiTimeoutError` if there was a timeout
+        # """
+        r = self.client.get(url, params=params)
+
+        if not r.headers.get("content-type", "").lower().startswith("text/xml"):
+            raise BGGApiError("non-XML reply")
+
         try:
-            self._timeout = float(timeout)
-            self._retries = int(retries)
-            self._retry_delay = float(retry_delay)
-        except:
-            raise BGGValueError
+            # FIXME: use defusedxml
+            return ET.fromstring(r.text)
+        except ETParseError as e:
+            log.error(f"error parsing XML from the API: {e}")
+            raise BGGApiError("error parsing XML")
 
-        if cache is None:
-            cache = CacheBackendNone()
-        self.requests_session = cache.cache
 
-        # add the rate limiting adapter
-        self.requests_session.mount(api_endpoint, RateLimitingAdapter(rpm=requests_per_minute))
+class BGGClient(BGGCommon):
+    """
+    Python client for www.boardgamegeek.com's XML API 2.
 
-    def _get_game_id(self, name, game_type, choose):
+    Caching for the requests can be used by specifying an URI for the ``cache`` parameter. By default, an in-memory
+    cache is used, with sqlite being the other currently supported option.
+
+    :param :py:class:`boardgamegeek.cache.CacheBackend` cache: An object to be used for caching the requests
+    :param float timeout: Timeout for network operations, in seconds
+    :param int retries: Number of retries to perform in case the API returns HTTP 202 (retry) or in case of timeouts
+    :param float retry_delay: Time to sleep, in seconds, between retries when the API returns HTTP 202 (retry)
+    :param disable_ssl: ignored, left for backwards compatibility
+    :param requests_per_minute: how many requests per minute to allow to go out to BGG (throttle prevention)
+
+    Example usage::
+
+        >>> bgg = BGGClient()
+        >>> game = bgg.game("Android: Netrunner")
+        >>> game.id
+        124742
+        >>> bgg_no_cache = BGGClient(cache=CacheBackendNone())
+        >>> bgg_sqlite_cache = BGGClient(cache=CacheBackendSqlite(path="/path/to/cache.db", ttl=3600))
+
+    """
+
+    def __init__(
+        self,
+        client: "Session" = MemoryCachedLimiterSession(),
+        timeout: float = 15,
+        retry: Retry = Retry(total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1),
+    ):
+        super().__init__(
+            api_endpoint="https://www.boardgamegeek.com/xmlapi2",
+            client=client,
+            timeout=timeout,
+            retry=retry,
+        )
+
+
+    def get_game_id(self, name: str, choose: BGGChoose = BGGChoose.FIRST) -> int:
         """
         Returns the BGG ID of a game, searching by name
 
-        :param str name: the name of the game to search for
-        :param str game_type: searched game type (BGGItemType.RPG, BGGItemType.VIDEO_GAME, BGGItemType.BOARD_GAME,
-                                                  BGGItemType.BOARD_GAME_EXPANSION)
-        :param str choose: method of selecting the game by name, when having multiple results. Valid values are:
-                           `BGGChoose.FIRST`, `BGGChoose.RECENT`, `BGGChoose.BEST_RANK`
-        :return: game's id
+        :param str name: The name of the game to search for
+        :param boardgamegeek.BGGChoose choose: method of selecting the game by name, when dealing with multiple results.
+        :return: the game's id
+        :rtype: integer
+        :return: ``None`` if game wasn't found
+        :raises: :py:exc:`boardgamegeek.exceptions.BGGError` in case of invalid name
+        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
+        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
+        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
+
+
         :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGItemNotFoundError` if the game hasn't been found
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
@@ -139,11 +219,11 @@ class BGGCommon(object):
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
         """
 
-        if choose not in [BGGChoose.FIRST, BGGChoose.RECENT, BGGChoose.BEST_RANK]:
-            raise BGGValueError("invalid value for parameter 'choose': {}".format(choose))
+        if not name:
+            raise BGGValueError("invalid 'name'")
 
         log.debug("getting game id for '{}'".format(name))
-        res = self.search(name, search_type=[game_type], exact=True)
+        res = self.search(name, search_type=[BGGRestrictSearchResultsTo.BOARD_GAME], exact=True)
 
         if not res:
             raise BGGItemNotFoundError("can't find '{}'".format(name))
@@ -157,41 +237,61 @@ class BGGCommon(object):
             # getting the best rank requires fetching the data of all games returned
             game_data = [self.game(game_id=r.id) for r in res]
             # ...and selecting the one with the best ranking
-            return min(game_data, key=lambda x: x.boardgame_rank if x.boardgame_rank is not None else 10000000000).id
+            return min(
+                game_data,
+                key=lambda x: x.boardgame_rank
+                if x.boardgame_rank is not None
+                else 10000000000,
+            ).id
 
-    def guild(self, guild_id, progress=None, members=True):
-        """
-        Retrieves details about a guild
 
-        :param integer guild_id: the id number of the guild
-        :param callable progress: an optional callable for reporting progress, taking two integers (``current``, ``total``) as arguments
-        :param bool members: if ``True``, names of the guild members will be fetched
-        :return: ``Guild`` object containing the data
-        :return: ``None`` if the information couldn't be retrieved
-        :rtype: :py:class:`boardgamegeek.guild.Guild`
-        :raises: :py:exc:`BGGValueError` in case of an invalid parameter(s)
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
+    def guild(self, guild_id: int, progress: Optional[Callable] = None, members: bool = True) -> "Guild":
+        """_summary_
+
+        Args:
+            guild_id (int): _description_
+            progress (Optional[Callable], optional): _description_. Defaults to None.
+            members (bool, optional): _description_. Defaults to True.
+
+        Raises:
+            BGGValueError: _description_
+
+        Returns:
+            Guild: _description_
+        """        """
         """
+
+        # """
+        # Retrieves details about a guild
+
+        # :param integer guild_id: the id number of the guild
+        # :param callable progress: an optional callable for reporting progress, taking two integers (``current``, ``total``) as arguments
+        # :param bool members: if ``True``, names of the guild members will be fetched
+        # :return: ``Guild`` object containing the data
+        # :return: ``None`` if the information couldn't be retrieved
+        # :rtype: :py:class:`boardgamegeek.guild.Guild`
+        # :raises: :py:exc:`BGGValueError` in case of an invalid parameter(s)
+        # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
+        # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
+        # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
+        # """
 
         try:
             guild_id = int(guild_id)
         except:
             raise BGGValueError("invalid guild id")
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._guild_api_url,
-                                         params={"id": guild_id,
-                                                 "members": int(members)},
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            self._guild_api_url,
+            params={"id": guild_id, "members": int(members)}
+        )
 
         guild = create_guild_from_xml(xml_root)
 
         if not members:
             return guild
+
+        # TODO: lazy loading of members?
 
         # Add the first page of members
         added_member = add_guild_members_from_xml(guild, xml_root)
@@ -207,12 +307,10 @@ class BGGCommon(object):
             page += 1
             log.debug("fetching guild members page {}".format(page))
 
-            xml_root = request_and_parse_xml(self.requests_session,
-                                             self._guild_api_url,
-                                             params={"id": guild_id, "members": 1, "page": page},
-                                             timeout=self._timeout,
-                                             retries=self._retries,
-                                             retry_delay=self._retry_delay)
+            xml_root = self._request_and_parse_xml(
+                self._guild_api_url,
+                params={"id": guild_id, "members": 1, "page": page},
+            )
 
             added_member = add_guild_members_from_xml(guild, xml_root)
 
@@ -224,7 +322,16 @@ class BGGCommon(object):
         return guild
 
     # TODO: refactor
-    def user(self, name, progress=None, buddies=True, guilds=True, hot=True, top=True, domain=BGGRestrictDomainTo.BOARD_GAME):
+    def user(
+        self,
+        name: str,
+        progress: Optional[Callable] = None,
+        buddies: bool = True,
+        guilds: bool = True,
+        hot: bool = True,
+        top: bool = True,
+        domain: BGGRestrictDomainTo = BGGRestrictDomainTo.BOARD_GAME,
+    ):
         """
         Retrieves details about an user
 
@@ -251,40 +358,47 @@ class BGGCommon(object):
         if not name:
             raise BGGValueError("no user name specified")
 
-        if domain not in [BGGRestrictDomainTo.BOARD_GAME, BGGRestrictDomainTo.RPG, BGGRestrictDomainTo.VIDEO_GAME]:
-            raise BGGValueError("invalid domain")
+        params = {
+            "name": name,
+            "buddies": int(buddies),
+            "guilds": int(guilds),
+            "hot": int(hot),
+            "top": int(top),
+            "domain": domain.value,
+        }
 
-        params = {"name": name,
-                  "buddies": int(buddies),
-                  "guilds": int(guilds),
-                  "hot": int(hot),
-                  "top": int(top),
-                  "domain": domain}
-
-        root = request_and_parse_xml(self.requests_session,
-                                     self._user_api_url,
-                                     params=params,
-                                     timeout=self._timeout,
-                                     retries=self._retries,
-                                     retry_delay=self._retry_delay)
+        root = self._request_and_parse_xml(self._user_api_url, params=params)
 
         # when the user is not found, the API returns an response, but with most fields empty. id is empty too
         try:
-            data = {"name": root.attrib["name"],
-                    "id": int(root.attrib["id"])}
+            data = {"name": root.attrib["name"], "id": int(root.attrib["id"])}
         except (KeyError, ValueError):
             raise BGGItemNotFoundError
 
-        for i in ["firstname", "lastname", "avatarlink",
-                  "stateorprovince", "country", "webaddress", "xboxaccount",
-                  "wiiaccount", "steamaccount", "psnaccount", "traderating"]:
+        for i in [
+            "firstname",
+            "lastname",
+            "avatarlink",
+            "stateorprovince",
+            "country",
+            "webaddress",
+            "xboxaccount",
+            "wiiaccount",
+            "steamaccount",
+            "psnaccount",
+            "traderating",
+        ]:
             data[i] = xml_subelement_attr(root, i)
 
-        data["yearregistered"] = xml_subelement_attr(root, "yearregistered", convert=int, quiet=True)
-        data["lastlogin"] = xml_subelement_attr(root,
-                                                "lastlogin",
-                                                convert=lambda x: datetime.datetime.strptime(x, "%Y-%m-%d"),
-                                                quiet=True)
+        data["yearregistered"] = xml_subelement_attr(
+            root, "yearregistered", convert=int, quiet=True
+        )
+        data["lastlogin"] = xml_subelement_attr(
+            root,
+            "lastlogin",
+            convert=lambda x: datetime.datetime.strptime(x, "%Y-%m-%d"),
+            quiet=True,
+        )
 
         # TODO: move add_top_item add_hot_item to sepparated files
         user = User(data)
@@ -292,14 +406,16 @@ class BGGCommon(object):
         # add top items
         if top:
             for top_item in root.findall(".//top/item"):
-                user.add_top_item({"id": int(top_item.attrib["id"]),
-                                   "name": top_item.attrib["name"]})
+                user.add_top_item(
+                    {"id": int(top_item.attrib["id"]), "name": top_item.attrib["name"]}
+                )
 
         # add hot items
         if hot:
             for hot_item in root.findall(".//hot/item"):
-                user.add_hot_item({"id": int(hot_item.attrib["id"]),
-                                   "name": hot_item.attrib["name"]})
+                user.add_hot_item(
+                    {"id": int(hot_item.attrib["id"]), "name": hot_item.attrib["name"]}
+                )
 
         if not buddies and not guilds:
             return user
@@ -307,23 +423,25 @@ class BGGCommon(object):
         total_buddies = 0
         total_guilds = 0
 
-        buddies = root.find("buddies")
-        if buddies is not None:
-            total_buddies = int(buddies.attrib["total"])
+        buddies_ = root.find("buddies")
+        if buddies_ is not None:
+            total_buddies = int(buddies_.attrib["total"])
             if total_buddies > 0:
                 # add the buddies from the first page
-                for buddy in buddies.findall(".//buddy"):
-                    user.add_buddy({"name": buddy.attrib["name"],
-                                    "id": buddy.attrib["id"]})
+                for buddy in buddies_.findall(".//buddy"):
+                    user.add_buddy(
+                        {"name": buddy.attrib["name"], "id": buddy.attrib["id"]}
+                    )
 
-        guilds = root.find("guilds")
-        if guilds is not None:
-            total_guilds = int(guilds.attrib["total"])
+        guilds_ = root.find("guilds")
+        if guilds_ is not None:
+            total_guilds = int(guilds_.attrib["total"])
             if total_guilds > 0:
                 # add the guilds from the first page
-                for guild in guilds.findall(".//guild"):
-                    user.add_guild({"name": guild.attrib["name"],
-                                    "id": guild.attrib["id"]})
+                for guild in guilds_.findall(".//guild"):
+                    user.add_guild(
+                        {"name": guild.attrib["name"], "id": guild.attrib["id"]}
+                    )
 
         # It seems that the BGG API can return more results than what's specified in the documentation (they say
         # page size is 100, but for an user with 114 friends, all buddies are there on the first page).
@@ -333,7 +451,9 @@ class BGGCommon(object):
         max_items_to_fetch = max(total_buddies, total_guilds)
 
         try:
-            call_progress_cb(progress, max(user.total_buddies, user.total_guilds), max_items_to_fetch)
+            call_progress_cb(
+                progress, max(user.total_buddies, user.total_guilds), max_items_to_fetch
+            )
         except:
             return user
 
@@ -342,35 +462,49 @@ class BGGCommon(object):
             added_buddy = False
             added_guild = False
             params["page"] = page
-            root = request_and_parse_xml(self.requests_session,
-                                         self._user_api_url,
-                                         params=params,
-                                         timeout=self._timeout)
+            root = self._request_and_parse_xml(
+                self._user_api_url,
+                params=params,
+            )
 
             for buddy in root.findall(".//buddy"):
-                user.add_buddy({"name": buddy.attrib["name"],
-                                "id": buddy.attrib["id"]})
+                user.add_buddy({"name": buddy.attrib["name"], "id": buddy.attrib["id"]})
                 added_buddy = True
 
             for guild in root.findall(".//guild"):
-                user.add_guild({"name": guild.attrib["name"],
-                                "id": guild.attrib["id"]})
+                user.add_guild({"name": guild.attrib["name"], "id": guild.attrib["id"]})
                 added_guild = True
 
             try:
-                call_progress_cb(progress, max(user.total_buddies, user.total_guilds), max_items_to_fetch)
+                call_progress_cb(
+                    progress,
+                    max(user.total_buddies, user.total_guilds),
+                    max_items_to_fetch,
+                )
             except:
                 break
 
             page += 1
 
             if not added_buddy and not added_guild:
-                log.debug("didn't add any buddy/guild after fetching page {}, stopping here".format(page))
+                log.debug(
+                    "didn't add any buddy/guild after fetching page {}, stopping here".format(
+                        page
+                    )
+                )
                 break
 
         return user
 
-    def plays(self, name=None, game_id=None, progress=None, min_date=None, max_date=None, subtype=BGGRestrictPlaysTo.BOARD_GAME):
+    def plays(
+        self,
+        name: Optional[str] = None,
+        game_id: Optional[int] = None,
+        progress: Optional[Callable] = None,
+        min_date: Optional[datetime.datetime] = None,
+        max_date: Optional[datetime.datetime] = None,
+        subtype: BGGRestrictPlaysTo = BGGRestrictPlaysTo.BOARD_GAME,
+    ):
         """
         Retrieves the plays for an user (if using ``name``) or for a game (if using ``game_id``)
 
@@ -391,22 +525,20 @@ class BGGCommon(object):
 
         """
         if not name and not game_id:
-            raise BGGValueError("no user name specified")
+            raise BGGValueError("no user name or game specified")
 
         if name and game_id:
             raise BGGValueError("can't retrieve by user and by game at the same time")
 
-        if subtype not in ["boardgame", "boardgameexpansion", "boardgameaccessory", "rpgitem", "videogame"]:
-            raise BGGValueError("invalid subtype")
 
-        params = {"subtype": subtype}
+        params: Dict[str, Union[str, int]] = {"subtype": subtype.value}
 
         if name:
             params["username"] = name
             game_id = None
-        else:
+        elif game_id is not None:
             try:
-                params["id"] = int(game_id)
+                params["id"] = game_id
             except ValueError:
                 raise BGGValueError("invalid game id")
 
@@ -422,12 +554,10 @@ class BGGCommon(object):
             except AttributeError:
                 raise BGGValueError("maxdate must be a datetime.date object")
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._plays_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            self._plays_api_url,
+            params=params,
+        )
 
         plays = create_plays_from_xml(xml_root, game_id)
         added_plays = add_plays_from_xml(plays, xml_root)
@@ -448,12 +578,10 @@ class BGGCommon(object):
             params["page"] = page
 
             # fetch the next pages of plays
-            xml_root = request_and_parse_xml(self.requests_session,
-                                             self._plays_api_url,
-                                             params=params,
-                                             timeout=self._timeout,
-                                             retries=self._retries,
-                                             retry_delay=self._retry_delay)
+            xml_root = self._request_and_parse_xml(
+                self._plays_api_url,
+                params=params,
+            )
 
             added_plays = add_plays_from_xml(plays, xml_root)
 
@@ -485,23 +613,46 @@ class BGGCommon(object):
 
         params = {"type": item_type}
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._hot_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            self._hot_api_url,
+            params=params,
+        )
 
         hot_items = create_hot_items_from_xml(xml_root)
         add_hot_items_from_xml(hot_items, xml_root)
 
         return hot_items
 
-    def collection(self, user_name, subtype=BGGRestrictCollectionTo.BOARD_GAME, exclude_subtype=None, ids=None, versions=None,
-                   version=None, own=None, rated=None, played=None, commented=None, trade=None, want=None, wishlist=None,
-                   wishlist_prio=None, preordered=None, want_to_play=None, want_to_buy=None, prev_owned=None,
-                   has_parts=None, want_parts=None, min_rating=None, rating=None, min_bgg_rating=None, bgg_rating=None,
-                   min_plays=None, max_plays=None, collection_id=None, modified_since=None):
+    def collection(
+        self,
+        user_name: str,
+        subtype: BGGRestrictCollectionTo = BGGRestrictCollectionTo.BOARD_GAME,
+        exclude_subtype: Optional[BGGRestrictCollectionTo] = None,
+        ids=None,
+        version: Optional[bool] = None,
+        own: Optional[bool] = None,
+        rated: Optional[bool] = None,
+        played: Optional[bool] = None,
+        commented: Optional[bool] = None,
+        trade: Optional[bool] = None,
+        want: Optional[bool] = None,
+        wishlist: Optional[bool] = None,
+        wishlist_prio: Optional[int] = None,
+        preordered: Optional[bool] = None,
+        want_to_play: Optional[bool] = None,
+        want_to_buy: Optional[bool] = None,
+        prev_owned: Optional[bool] = None,
+        has_parts: Optional[bool] = None,
+        want_parts: Optional[bool] = None,
+        min_rating: Optional[float] = None,
+        rating: Optional[float] = None,
+        min_bgg_rating: Optional[float] = None,
+        bgg_rating: Optional[float] = None,
+        min_plays: Optional[int] = None,
+        max_plays: Optional[int] = None,
+        collection_id: Optional[int] = None,
+        modified_since: Optional[datetime.datetime] = None,
+    ):
         """
         Returns an user's game collection
 
@@ -550,30 +701,29 @@ class BGGCommon(object):
         if not user_name:
             raise BGGValueError("no user name specified")
 
-        if subtype not in COLLECTION_SUBTYPES:
-            raise BGGValueError("invalid 'subtype'")
-
-        params={"username": user_name,
-                "subtype": subtype,
-                "stats": 1}
+        params = {"username": user_name, "subtype": subtype.value, "stats": 1}
 
         if exclude_subtype is not None:
-            if exclude_subtype not in COLLECTION_SUBTYPES:
-                raise BGGValueError("invalid 'exclude_subtype'")
-
             if subtype == exclude_subtype:
                 raise BGGValueError("incompatible 'subtype' and 'exclude_subtype'")
 
-            params["excludesubtype"] = exclude_subtype
+            params["excludesubtype"] = exclude_subtype.value
 
         if ids is not None:
             params["id"] = ",".join(["{}".format(id_) for id_ in ids])
 
-        for param in ["versions", "version", "own", "rated", "played", "trade", "want", "wishlist", "preordered"]:
+        for param in [
+            "version",
+            "own",
+            "rated",
+            "played",
+            "trade",
+            "want",
+            "wishlist",
+            "preordered",
+        ]:
             p = locals()[param]
             if p is not None:
-                if param == "versions":
-                    param = "version"
                 params[param] = int(p)
 
         if commented is not None:
@@ -630,19 +780,14 @@ class BGGCommon(object):
         if modified_since is not None:
             params["modifiedsince"] = modified_since
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._collection_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            self._collection_api_url,
+            params=params,
+        )
 
-        collection = create_collection_from_xml(xml_root, user_name)
-        add_collection_items_from_xml(collection, xml_root, subtype)
+        return create_collection_from_xml(xml_root)
 
-        return collection
-
-    def search(self, query, search_type=None, exact=False):
+    def search(self, query: str, search_type: Optional[List[BGGRestrictSearchResultsTo]] = None, exact: bool = False):
         """
         Search for a game
 
@@ -663,92 +808,52 @@ class BGGCommon(object):
         if search_type is None:
             search_type = [BGGRestrictSearchResultsTo.BOARD_GAME]
 
-        params = {"query": query}
+        params: Dict[str, Union[str, int]] = {"query": query}
 
         for s in search_type:
-            if s not in [BGGRestrictSearchResultsTo.RPG, BGGRestrictSearchResultsTo.VIDEO_GAME,
-                         BGGRestrictSearchResultsTo.BOARD_GAME, BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION]:
+            if s not in [
+                BGGRestrictSearchResultsTo.RPG,
+                BGGRestrictSearchResultsTo.VIDEO_GAME,
+                BGGRestrictSearchResultsTo.BOARD_GAME,
+                BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION,
+            ]:
                 raise BGGValueError("invalid search type: {}".format(search_type))
 
-        params["type"] = ",".join(search_type)
+        params["type"] = ",".join(s.value for s in search_type)
 
         if exact:
             params["exact"] = 1
 
-        root = request_and_parse_xml(self.requests_session,
-                                     self._search_api_url,
-                                     params=params,
-                                     timeout=self._timeout,
-                                     retries=self._retries,
-                                     retry_delay=self._retry_delay)
+        root = self._request_and_parse_xml(
+            self._search_api_url,
+            params=params,
+        )
 
         results = []
         for item in root.findall("item"):
-            kwargs = {"id": item.attrib["id"],
-                      "name": xml_subelement_attr(item, "name"),
-                      "yearpublished": xml_subelement_attr(item,
-                                                           "yearpublished",
-                                                           default=0,
-                                                           convert=int,
-                                                           quiet=True),
-                      "type": item.attrib["type"]}
+            kwargs = {
+                "id": item.attrib["id"],
+                "name": xml_subelement_attr(item, "name"),
+                "yearpublished": xml_subelement_attr(
+                    item, "yearpublished", default=0, convert=int, quiet=True
+                ),
+                "type": item.attrib["type"],
+            }
 
             results.append(SearchResult(kwargs))
 
         return results
 
 
-class BGGClient(BGGCommon):
-    """
-        Python client for www.boardgamegeek.com's XML API 2.
 
-        Caching for the requests can be used by specifying an URI for the ``cache`` parameter. By default, an in-memory
-        cache is used, with sqlite being the other currently supported option.
-
-        :param :py:class:`boardgamegeek.cache.CacheBackend` cache: An object to be used for caching the requests
-        :param float timeout: Timeout for network operations, in seconds
-        :param int retries: Number of retries to perform in case the API returns HTTP 202 (retry) or in case of timeouts
-        :param float retry_delay: Time to sleep, in seconds, between retries when the API returns HTTP 202 (retry)
-        :param disable_ssl: ignored, left for backwards compatibility
-        :param requests_per_minute: how many requests per minute to allow to go out to BGG (throttle prevention)
-
-        Example usage::
-
-            >>> bgg = BGGClient()
-            >>> game = bgg.game("Android: Netrunner")
-            >>> game.id
-            124742
-            >>> bgg_no_cache = BGGClient(cache=CacheBackendNone())
-            >>> bgg_sqlite_cache = BGGClient(cache=CacheBackendSqlite(path="/path/to/cache.db", ttl=3600))
-
-    """
-    def __init__(self, cache=CacheBackendMemory(ttl=3600), timeout=15, retries=3, retry_delay=5, disable_ssl=False, requests_per_minute=DEFAULT_REQUESTS_PER_MINUTE):
-
-        super(BGGClient, self).__init__(api_endpoint="https://www.boardgamegeek.com/xmlapi2",
-                                        cache=cache,
-                                        timeout=timeout,
-                                        retries=retries,
-                                        retry_delay=retry_delay,
-                                        requests_per_minute=requests_per_minute)
-
-    def get_game_id(self, name, choose=BGGChoose.FIRST):
-        """
-        Returns the BGG ID of a game, searching by name
-
-        :param str name: The name of the game to search for
-        :param boardgamegeek.BGGChoose choose: method of selecting the game by name, when dealing with multiple results.
-        :return: the game's id
-        :rtype: integer
-        :return: ``None`` if game wasn't found
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGError` in case of invalid name
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
-        """
-        return self._get_game_id(name, game_type=BGGRestrictSearchResultsTo.BOARD_GAME, choose=choose)
-
-    def game_list(self, game_id_list, versions=False,
-                  videos=False, historical=False, marketplace=False):
+    def game_list(
+        self,
+        game_id_list,
+        versions=False,
+        videos=False,
+        historical=False,
+        marketplace=False,
+    ):
         """
         Get list of games by from a list of ids.
 
@@ -773,35 +878,47 @@ class BGGClient(BGGCommon):
 
         log.debug("retrieving games {}".format(game_id_list))
 
-        params = {"id": ",".join([str(game_id) for game_id in game_id_list]),
-                  "versions": int(versions),
-                  "videos": int(videos),
-                  "historical": int(historical),
-                  "marketplace": int(marketplace),
-                  "stats": 1}
+        params = {
+            "id": ",".join([str(game_id) for game_id in game_id_list]),
+            "versions": int(versions),
+            "videos": int(videos),
+            "historical": int(historical),
+            "marketplace": int(marketplace),
+            "stats": 1,
+        }
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._thing_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            url=self._thing_api_url,
+            params=params
+        )
 
         xml_root = xml_root.findall("item")
         if xml_root is None:
-            msg = "invalid data for game ids: {}".format(game_id_list,)
+            msg = "invalid data for game ids: {}".format(
+                game_id_list,
+            )
             raise BGGApiError(msg)
 
         game_list = []
         for i, game_root in enumerate(xml_root):
-            game = create_game_from_xml(game_root,
-                                        game_id=game_id_list[i])
+            game = create_game_from_xml(game_root, game_id=game_id_list[i])
             game_list.append(game)
 
         return game_list
 
-    def game(self, name=None, game_id=None, choose=BGGChoose.FIRST, versions=False, videos=False, historical=False,
-             marketplace=False, comments=False, rating_comments=False, progress=None):
+    def game(
+        self,
+        name: Optional[str] = None,
+        game_id: Optional[int] = None,
+        choose: BGGChoose = BGGChoose.FIRST,
+        versions: bool = False,
+        videos: bool = False,
+        historical: bool = False,
+        marketplace: bool = False,
+        comments: bool = False,
+        rating_comments: bool = False,
+        progress: Optional[Callable] = None,
+    ):
         """
         Get information about a game.
 
@@ -834,38 +951,43 @@ class BGGClient(BGGCommon):
             if game_id is None:
                 raise BGGItemNotFoundError
 
-        log.debug("retrieving game id {}{}".format(game_id, " ({})".format(name) if name is not None else ""))
+        log.debug(
+            "retrieving game id {}{}".format(
+                game_id, " ({})".format(name) if name is not None else ""
+            )
+        )
 
-        params = {"id": game_id,
-                  "versions": int(versions),
-                  "videos": int(videos),
-                  "historical": int(historical),
-                  "marketplace": int(marketplace),
-                  "comments": int(comments),
-                  "ratingcomments": int(rating_comments),
-                  "pagesize": 100,
-                  "page": 1,
-                  "stats": 1}
+        params = {
+            "id": game_id,
+            "versions": int(versions),
+            "videos": int(videos),
+            "historical": int(historical),
+            "marketplace": int(marketplace),
+            "comments": int(comments),
+            "ratingcomments": int(rating_comments),
+            "pagesize": 100,
+            "page": 1,
+            "stats": 1,
+        }
 
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._thing_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
+        xml_root = self._request_and_parse_xml(
+            self._thing_api_url,
+            params=params,
+        )
 
-        xml_root = xml_root.find("item")
-        if xml_root is None:
-            msg = "invalid data for game id: {}{}".format(game_id, "" if name is None else " ({})".format(name))
+        item_root = xml_root.find("item")
+        if item_root is None:
+            msg = "invalid data for game id: {}{}".format(
+                game_id, "" if name is None else " ({})".format(name)
+            )
             raise BGGApiError(msg)
 
-        game = create_game_from_xml(xml_root,
-                                    game_id=game_id)
+        game = create_game_from_xml(item_root, game_id=game_id)
 
         if not (comments or rating_comments):
             return game
 
-        added_items, total = add_game_comments_from_xml(game, xml_root)
+        added_items, total = add_game_comments_from_xml(game, item_root)
 
         try:
             call_progress_cb(progress, len(game.comments), total)
@@ -877,23 +999,25 @@ class BGGClient(BGGCommon):
             page += 1
 
             params["page"] = page
-            xml_root = request_and_parse_xml(self.requests_session,
-                                             self._thing_api_url,
-                                             params={"id": game_id,
-                                                     "pagesize": 100,
-                                                     "comments": int(comments),
-                                                     "ratingcomments": int(rating_comments),
-                                                     "page": page},
-                                             timeout=self._timeout,
-                                             retries=self._retries,
-                                             retry_delay=self._retry_delay)
+            xml_root = self._request_and_parse_xml(
+                self._thing_api_url,
+                params={
+                    "id": game_id,
+                    "pagesize": 100,
+                    "comments": int(comments),
+                    "ratingcomments": int(rating_comments),
+                    "page": page,
+                },
+            )
 
-            xml_root = xml_root.find("item")
-            if xml_root is None:
-                msg = "invalid data for game id: {}{}".format(game_id, "" if name is None else " ({})".format(name))
+            item_root = xml_root.find("item")
+            if item_root is None:
+                msg = "invalid data for game id: {}{}".format(
+                    game_id, "" if name is None else " ({})".format(name)
+                )
                 raise BGGApiError(msg)
 
-            added_items, total = add_game_comments_from_xml(game, xml_root)
+            added_items, total = add_game_comments_from_xml(game, item_root)
 
             try:
                 call_progress_cb(progress, len(game.comments), total)
@@ -902,7 +1026,7 @@ class BGGClient(BGGCommon):
 
         return game
 
-    def games(self, name):
+    def games(self, name: str) -> list:
         """
         Return a list containing all games with the given name
 
@@ -912,7 +1036,14 @@ class BGGClient(BGGCommon):
         :raises: :py:exc:`boardgamegeek.exceptions.BoardGameGeekAPIError` if the response couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BoardGameGeekTimeoutError` if there was a timeout
         """
-        return [self.game(game_id=s.id)
-                for s in self.search(name,
-                                     search_type=[BGGRestrictSearchResultsTo.BOARD_GAME, BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION],
-                                     exact=True)]
+        return [
+            self.game(game_id=s.id)
+            for s in self.search(
+                name,
+                search_type=[
+                    BGGRestrictSearchResultsTo.BOARD_GAME,
+                    BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION,
+                ],
+                exact=True,
+            )
+        ]

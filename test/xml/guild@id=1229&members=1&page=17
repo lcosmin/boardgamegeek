@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="17">
-					<member name="sjkellyfetti" date="Tue, 20 May 2014 18:49:20 +0000" />
-					<member name="skobar" date="Thu, 02 May 2013 20:06:14 +0000" />
-					<member name="smok" date="Thu, 14 Dec 2017 09:29:33 +0000" />
-					<member name="Sorp222" date="Fri, 02 May 2014 05:31:34 +0000" />
-					<member name="spacewolf009" date="Tue, 08 Jan 2013 06:24:47 +0000" />
-					<member name="SpectreCollie" date="Thu, 19 Feb 2015 20:53:47 +0000" />
-					<member name="spielboy" date="Thu, 02 Feb 2012 14:10:27 +0000" />
-					<member name="squarepegsys" date="Wed, 04 Nov 2015 20:01:56 +0000" />
-					<member name="Squirrelinabox" date="Tue, 21 Jan 2014 21:07:09 +0000" />
-					<member name="starryknight64" date="Fri, 13 Feb 2015 15:23:26 +0000" />
-					<member name="stfmueller" date="Mon, 06 Mar 2017 15:05:21 +0000" />
-					<member name="stg3095" date="Sat, 07 Jul 2012 19:20:44 +0000" />
-					<member name="stormrover" date="Wed, 12 Nov 2014 11:29:02 +0000" />
-					<member name="stuples" date="Wed, 09 May 2012 10:07:24 +0000" />
-					<member name="syllant" date="Sun, 17 Jan 2016 20:28:09 +0000" />
-					<member name="tangent" date="Tue, 04 Mar 2014 20:08:36 +0000" />
-					<member name="tankbard" date="Thu, 02 Apr 2015 14:29:13 +0000" />
-					<member name="tar3820" date="Mon, 19 Jan 2015 08:21:09 +0000" />
-					<member name="tarini83" date="Tue, 08 Dec 2015 16:01:03 +0000" />
-					<member name="tarmin8" date="Sun, 22 Jan 2012 18:18:36 +0000" />
-					<member name="tasajara" date="Fri, 02 May 2014 03:02:25 +0000" />
-					<member name="teg2" date="Tue, 19 Jan 2016 18:21:35 +0000" />
-					<member name="terskine" date="Thu, 14 Jan 2016 14:04:36 +0000" />
-					<member name="testudinoidea" date="Mon, 17 Mar 2014 00:24:01 +0000" />
-					<member name="theemptypockets" date="Fri, 12 May 2017 18:12:00 +0000" />
+		<members count="810" page="17">
+					<member name="LarsF" date="Fri, 13 Apr 2018 21:31:49 +0000" />
+					<member name="ldd23" date="Sat, 11 Feb 2017 18:54:36 +0000" />
+					<member name="ldpm" date="Sun, 01 Apr 2018 07:08:38 +0000" />
+					<member name="Leader Desslok" date="Tue, 24 Jun 2014 19:48:17 +0000" />
+					<member name="leemc13" date="Sat, 09 Feb 2019 05:50:53 +0000" />
+					<member name="Legomancer" date="Sat, 22 Jan 2022 14:01:22 +0000" />
+					<member name="leochab" date="Mon, 06 Jul 2015 21:35:55 +0000" />
+					<member name="les_" date="Mon, 18 Apr 2022 17:59:32 +0000" />
+					<member name="lfaren" date="Wed, 18 Dec 2019 15:18:45 +0000" />
+					<member name="lightforx" date="Sat, 05 Jul 2014 09:22:06 +0000" />
+					<member name="Lindsey" date="Sat, 06 Feb 2016 05:34:06 +0000" />
+					<member name="linquiet" date="Thu, 31 Jan 2019 13:55:09 +0000" />
+					<member name="ljelewis" date="Mon, 09 May 2016 23:23:52 +0000" />
+					<member name="llopis" date="Sat, 10 Nov 2012 04:21:44 +0000" />
+					<member name="logicalgambit" date="Sat, 04 Feb 2012 18:09:38 +0000" />
+					<member name="lolcese" date="Wed, 20 Mar 2013 19:21:36 +0000" />
+					<member name="longboardergeek" date="Sun, 20 Sep 2020 16:44:00 +0000" />
+					<member name="LorienEST" date="Sun, 21 Feb 2016 16:56:16 +0000" />
+					<member name="lostdog" date="Tue, 16 Apr 2013 22:24:27 +0000" />
+					<member name="loudmouthman" date="Fri, 07 Feb 2014 10:00:19 +0000" />
+					<member name="Loukas" date="Tue, 12 Sep 2017 15:41:52 +0000" />
+					<member name="loungehead" date="Tue, 05 Jul 2022 11:55:46 +0000" />
+					<member name="Lou_Crazy" date="Mon, 17 May 2021 00:42:00 +0000" />
+					<member name="LowDrive" date="Wed, 28 Oct 2015 17:24:54 +0000" />
+					<member name="lowej004" date="Tue, 19 Feb 2019 08:21:42 +0000" />
 			</members>
 	</guild>

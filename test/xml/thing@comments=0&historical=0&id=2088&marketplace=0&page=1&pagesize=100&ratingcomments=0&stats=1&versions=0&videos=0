@@ -1,218 +1,174 @@
-<?xml version="1.0" encoding="utf-8"?><items termsofuse="http://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="2088">
-         <thumbnail>https://cf.geekdo-images.com/images/pic312636_t.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/images/pic312636.jpg</image>
-                                     				
-				<name type="primary" sortindex="1" value="Coup" />
-			
-						                               				
-				<name type="alternate" sortindex="1" value="Holiday AG" />
-			    				
-				<name type="alternate" sortindex="1" value="Τουριστικές Επιχειρήσεις" />
-			
-						               													<description>Players attempt to acquire shares in the most valuable companies. Companies work to build valuable blocks of adjacent properties and see that they are booked full of tourists. Players maneuver to boost the value of companies in which they own stock.&amp;#10;&amp;#10;The gaming board consists of 6 columns of different colors with fields numbered from 1-20, so 120 fields. Then there are wooden bits with the corresponding colors and numbers to the columns, and chips of the different colors of the columns. Every player secretly draws the wooden bits and tries to make series of numbers in the different columns. The longer the series, the more points it will generate at the end. At each players turn, beside putting the wooden bits, they can buy the colored chips. The more colored chips of the column with the longest series you have the better are your chances of winning. Players can also change unwanted wooden bits with new ones during their turn.&amp;#10;&amp;#10;</description>
-										      	               				<yearpublished value="1975" />
-						               				<minplayers value="2" />
-						               				<maxplayers value="6" />
-						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="1">
-			
-		<results numplayers="1">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="2">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="3">		
-					<result value="Best" numvotes="1" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="4">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="1" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="5">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="6">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-			
-		<results numplayers="6+">		
-					<result value="Best" numvotes="0" />
-					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="0" />
-				</results>					
-	</poll> 
-			               				<playingtime value="90" />
-						               				<minplaytime value="90" />
-						               				<maxplaytime value="90" />
-						               				<minage value="10" />
-						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="0">
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="0">
-	</poll> 
-			      			 
-			      				
-		 			
+<?xml version="1.0" encoding="utf-8"?>
+<items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+	<item type="boardgame" id="2088">
+		<thumbnail>
+			https://cf.geekdo-images.com/n2Cgwd3Zlsdm-E8xLXoYjQ__thumb/img/ProBQHoe1CIe455aQyYLY1wEoCM=/fit-in/200x150/filters:strip_icc()/pic312636.jpg</thumbnail>
+		<image>
+			https://cf.geekdo-images.com/n2Cgwd3Zlsdm-E8xLXoYjQ__original/img/hRDDfV3Hl0-Mu_zeFahNtKXeblg=/0x0/filters:format(jpeg)/pic312636.jpg</image>
 
-			
-		
-					<link type="boardgamecategory" id="1009" value="Abstract Strategy" />
-		
-									
-				
-		 			
+		<name type="primary" sortindex="1" value="Coup" />
 
-			
-		
-					<link type="boardgamecategory" id="1021" value="Economic" />
-		
-									
-				
-		 			
 
-			
-		
-					<link type="boardgamecategory" id="1098" value="Number" />
-		
-									
-			
+		<name type="alternate" sortindex="1" value="Holiday AG" />
 
-			      				
-		 			
+		<name type="alternate" sortindex="1" value="Τουριστικές Επιχειρήσεις" />
 
-			
-		
-					<link type="boardgamemechanic" id="2013" value="Commodity Speculation" />
-		
-									
-				
-		 			
+		<description>Players attempt to acquire shares in the most valuable companies. Companies
+			work to build valuable blocks of adjacent properties and see that they are booked full
+			of tourists. Players maneuver to boost the value of companies in which they own
+			stock.&amp;#10;&amp;#10;The gaming board consists of 6 columns of different colors with
+			fields numbered from 1-20, so 120 fields. Then there are wooden bits with the
+			corresponding colors and numbers to the columns, and chips of the different colors of
+			the columns. Every player secretly draws the wooden bits and tries to make series of
+			numbers in the different columns. The longer the series, the more points it will
+			generate at the end. At each players turn, beside putting the wooden bits, they can buy
+			the colored chips. The more colored chips of the column with the longest series you have
+			the better are your chances of winning. Players can also change unwanted wooden bits
+			with new ones during their turn.&amp;#10;&amp;#10;</description>
+		<yearpublished value="1975" />
+		<minplayers value="2" />
+		<maxplayers value="6" />
+		<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="3">
 
-			
-		
-					<link type="boardgamemechanic" id="2002" value="Tile Placement" />
-		
-									
-			
+			<results numplayers="1">
+				<result value="Best" numvotes="0" />
+				<result value="Recommended" numvotes="0" />
+				<result value="Not Recommended" numvotes="1" />
+			</results>
 
-			      				
-		 			
+			<results numplayers="2">
+				<result value="Best" numvotes="0" />
+				<result value="Recommended" numvotes="1" />
+				<result value="Not Recommended" numvotes="1" />
+			</results>
 
-			
-		
-					<link type="boardgamefamily" id="37878" value="Krone Spiele für Erwachsene" />
-		
-									
-			
+			<results numplayers="3">
+				<result value="Best" numvotes="3" />
+				<result value="Recommended" numvotes="0" />
+				<result value="Not Recommended" numvotes="0" />
+			</results>
 
-			      			
+			<results numplayers="4">
+				<result value="Best" numvotes="1" />
+				<result value="Recommended" numvotes="2" />
+				<result value="Not Recommended" numvotes="0" />
+			</results>
 
-			      			
+			<results numplayers="5">
+				<result value="Best" numvotes="0" />
+				<result value="Recommended" numvotes="2" />
+				<result value="Not Recommended" numvotes="0" />
+			</results>
 
-			      			
+			<results numplayers="6">
+				<result value="Best" numvotes="0" />
+				<result value="Recommended" numvotes="2" />
+				<result value="Not Recommended" numvotes="0" />
+			</results>
 
-			      			
+			<results numplayers="6+">
+				<result value="Best" numvotes="0" />
+				<result value="Recommended" numvotes="0" />
+				<result value="Not Recommended" numvotes="1" />
+			</results>
+		</poll>
+		<playingtime value="90" />
+		<minplaytime value="90" />
+		<maxplaytime value="90" />
+		<minage value="10" />
+		<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="1">
+			<results>
+				<result value="2" numvotes="0" />
+				<result value="3" numvotes="0" />
+				<result value="4" numvotes="0" />
+				<result value="5" numvotes="0" />
+				<result value="6" numvotes="0" />
+				<result value="8" numvotes="0" />
+				<result value="10" numvotes="1" />
+				<result value="12" numvotes="0" />
+				<result value="14" numvotes="0" />
+				<result value="16" numvotes="0" />
+				<result value="18" numvotes="0" />
+				<result value="21 and up" numvotes="0" />
+			</results>
+		</poll>
+		<poll name="language_dependence" title="Language Dependence" totalvotes="0">
 
-			      			
+			<results>
+				<result level="1" value="No necessary in-game text" numvotes="0" />
+				<result level="2" value="Some necessary text - easily memorized or small crib sheet"
+					numvotes="0" />
+				<result level="3" value="Moderate in-game text - needs crib sheet or paste ups"
+					numvotes="0" />
+				<result level="4"
+					value="Extensive use of text - massive conversion needed to be playable"
+					numvotes="0" />
+				<result level="5" value="Unplayable in another language" numvotes="0" />
+			</results>
+		</poll>
 
-			      			
 
-			      			
+		<link type="boardgamecategory" id="1009" value="Abstract Strategy" />
 
-			      	      	      				
-		 			
 
-			
-		
-					<link type="boardgamedesigner" id="7" value="Wolfgang Kramer" />
-		
-									
-			
+		<link type="boardgamecategory" id="1021" value="Economic" />
 
-			      			
 
-			      	      				
-		 			
+		<link type="boardgamecategory" id="1098" value="Number" />
 
-			
-		
-					<link type="boardgamepublisher" id="74" value="ASS Altenburger Spielkarten" />
-		
-									
-				
-		 			
 
-			
-		
-					<link type="boardgamepublisher" id="11" value="F.X. Schmid" />
-		
-									
-				
-		 			
+		<link type="boardgamemechanic" id="2013" value="Commodity Speculation" />
 
-			
-		
-					<link type="boardgamepublisher" id="5193" value="Krone Spiele (ASS)" />
-		
-									
-				
-		 			
 
-			
-		
-					<link type="boardgamepublisher" id="6892" value="MIKA" />
-		
-									
-			
+		<link type="boardgamemechanic" id="2002" value="Tile Placement" />
 
-			
-	
 
-	
+		<link type="boardgamefamily" id="37878"
+			value="Series: Krone Spiele für Erwachsene (Ass / Schmidt-Spiele)" />
 
-	
-	
-	
-   		<statistics page="1">
-								<ratings >
-			<usersrated value="130" />
-			<average value="6.27231" />
-			<bayesaverage value="5.58631" />
 
-			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="6326" bayesaverage="5.58631" />
-																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="1526" bayesaverage="5.61923" />
-											<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="1235" bayesaverage="5.62212" />
-												</ranks>
+		<link type="boardgamedesigner" id="7" value="Wolfgang Kramer" />
 
-			<stddev value="1.29705" />
-			<median value="0" />
-			<owned value="238" />
-			<trading value="16" />
-			<wanting value="9" />
-			<wishing value="16" />
-			<numcomments value="44" />
-			<numweights value="16" />
-			<averageweight value="1.8125" />
+
+		<link type="boardgamepublisher" id="74" value="ASS Altenburger Spielkarten" />
+
+
+		<link type="boardgamepublisher" id="11" value="F.X. Schmid" />
+
+
+		<link type="boardgamepublisher" id="5193" value="Krone Spiele (ASS)" />
+
+
+		<link type="boardgamepublisher" id="6892" value="MIKA" />
+
+
+		<statistics page="1">
+			<ratings>
+				<usersrated value="147" />
+				<average value="6.27075" />
+				<bayesaverage value="5.55624" />
+
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="10456" bayesaverage="5.55624" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="2363" bayesaverage="5.57784" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="2118" bayesaverage="5.57971" />
+				</ranks>
+
+				<stddev value="1.43277" />
+				<median value="0" />
+				<owned value="293" />
+				<trading value="19" />
+				<wanting value="6" />
+				<wishing value="20" />
+				<numcomments value="51" />
+				<numweights value="17" />
+				<averageweight value="1.8235" />
 			</ratings>
-								</statistics>
-     
-	
-          
-</item>
+		</statistics>
+
+
+	</item>
 </items>

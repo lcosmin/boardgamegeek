@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,14 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="20">
-					<member name="yosz" date="Sun, 22 Jan 2012 10:14:31 +0000" />
-					<member name="yzemaze" date="Thu, 02 Feb 2012 09:27:48 +0000" />
-					<member name="zefquaavius" date="Mon, 23 Jan 2012 14:19:15 +0000" />
-					<member name="zenodotus" date="Fri, 11 Dec 2015 17:34:17 +0000" />
-					<member name="zetaceti" date="Tue, 25 Feb 2014 21:21:10 +0000" />
-					<member name="zodiak" date="Fri, 20 Sep 2013 07:12:51 +0000" />
-					<member name="ZombieCooKiE" date="Mon, 31 Oct 2016 03:10:11 +0000" />
-					<member name="Zwaloo" date="Tue, 09 Aug 2016 18:36:43 +0000" />
+		<members count="810" page="20">
+					<member name="Michazhn" date="Sat, 28 Jan 2017 09:17:51 +0000" />
+					<member name="mihazelnik" date="Thu, 23 Mar 2017 15:50:57 +0000" />
+					<member name="Mikademus" date="Mon, 10 Sep 2012 00:48:36 +0000" />
+					<member name="mikec" date="Fri, 21 Jul 2017 19:57:54 +0000" />
+					<member name="mikolajl" date="Tue, 21 Feb 2012 13:48:46 +0000" />
+					<member name="mitcharf" date="Fri, 15 Jun 2018 05:03:23 +0000" />
+					<member name="mitchellcmiller" date="Sun, 09 Jan 2022 02:55:51 +0000" />
+					<member name="mkal" date="Sat, 03 May 2014 21:46:26 +0000" />
+					<member name="mkmccarty" date="Thu, 24 Jul 2014 20:59:13 +0000" />
+					<member name="mkoehlermsu" date="Thu, 25 Jun 2015 19:51:45 +0000" />
+					<member name="MonkeyKnifeFight" date="Sun, 26 Oct 2014 14:00:10 +0000" />
+					<member name="monkeyvsmonkey" date="Sun, 11 Jul 2021 14:16:53 +0000" />
+					<member name="monteslu" date="Sun, 29 Jul 2012 00:17:05 +0000" />
+					<member name="moonty" date="Wed, 13 Jan 2016 09:12:01 +0000" />
+					<member name="moramis" date="Wed, 18 Jun 2014 14:50:32 +0000" />
+					<member name="morbusiff" date="Thu, 29 Oct 2015 13:50:24 +0000" />
+					<member name="Morogan" date="Sat, 27 Aug 2016 14:43:06 +0000" />
+					<member name="morvesdorves" date="Thu, 30 Apr 2020 00:38:23 +0000" />
+					<member name="mospinach" date="Sat, 20 Feb 2021 04:12:37 +0000" />
+					<member name="MostlyHarmless83" date="Sun, 25 Mar 2018 03:28:45 +0000" />
+					<member name="Mottchen" date="Thu, 23 Feb 2017 18:28:39 +0000" />
+					<member name="mr3d" date="Sat, 20 Mar 2021 10:48:13 +0000" />
+					<member name="mrizk" date="Wed, 21 Aug 2013 20:21:58 +0000" />
+					<member name="mr_lunch" date="Sun, 22 Jan 2012 13:45:08 +0000" />
+					<member name="MSGreg" date="Thu, 17 Mar 2016 12:49:48 +0000" />
 			</members>
 	</guild>

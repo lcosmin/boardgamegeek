@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?><items termsofuse="http://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="11542">
-         <thumbnail>https://cf.geekdo-images.com/images/pic1316296_t.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/images/pic1316296.jpg</image>
+<?xml version="1.0" encoding="utf-8"?><items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgame" id="11542">
+         <thumbnail>https://cf.geekdo-images.com/1RlFPTxNRDI6QCqYMkC54w__thumb/img/JEmSRqzK8TgiUQ891OPKGRycSgs=/fit-in/200x150/filters:strip_icc()/pic6986104.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/1RlFPTxNRDI6QCqYMkC54w__original/img/vzpg2z_tMLzKpr9m4U2NW5jPKFI=/0x0/filters:format(jpeg)/pic6986104.jpg</image>
                                      				
 				<name type="primary" sortindex="1" value="Eclipse" />
 			
@@ -30,8 +30,7 @@
 					<result value="Recommended" numvotes="0" />
 					<result value="Not Recommended" numvotes="3" />
 				</results>					
-	</poll> 
-			               				<playingtime value="15" />
+	</poll> 			               				<playingtime value="15" />
 						               				<minplaytime value="15" />
 						               				<maxplaytime value="15" />
 						               				<minage value="8" />
@@ -50,8 +49,7 @@
 					<result value="18" numvotes="0" />
 					<result value="21 and up" numvotes="0" />
 				</results>					
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="2">
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="2">
 			
 		<results>		
 					<result level="1" value="No necessary in-game text" numvotes="2" />
@@ -60,9 +58,7 @@
 					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
 					<result level="5" value="Unplayable in another language" numvotes="0" />
 				</results>					
-	</poll> 
-			      			 
-			      				
+	</poll> 			      			 			      				
 		 			
 
 			
@@ -79,7 +75,7 @@
 
 			
 		
-					<link type="boardgamefamily" id="26432" value="Combinatorial" />
+					<link type="boardgamefamily" id="26432" value="Category: Combinatorial" />
 		
 									
 				
@@ -87,7 +83,23 @@
 
 			
 		
-					<link type="boardgamefamily" id="19100" value="Gigamic Classic" />
+					<link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="61979" value="Players: Two Player Only Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="19100" value="Series: Classic (Gigamic)" />
 		
 									
 			
@@ -154,22 +166,22 @@
 	
    		<statistics page="1">
 								<ratings >
-			<usersrated value="140" />
-			<average value="6.24107" />
-			<bayesaverage value="5.58389" />
+			<usersrated value="173" />
+			<average value="6.17486" />
+			<bayesaverage value="5.55004" />
 
 			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="6432" bayesaverage="5.58389" />
-																				<rank type="family" id="4666" name="abstracts" friendlyname="Abstract Game Rank" value="355" bayesaverage="5.80885" />
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="10966" bayesaverage="5.55004" />
+																				<rank type="family" id="4666" name="abstracts" friendlyname="Abstract Game Rank" value="539" bayesaverage="5.70948" />
 												</ranks>
 
-			<stddev value="1.37112" />
+			<stddev value="1.41983" />
 			<median value="0" />
-			<owned value="244" />
-			<trading value="9" />
-			<wanting value="16" />
-			<wishing value="47" />
-			<numcomments value="40" />
+			<owned value="315" />
+			<trading value="4" />
+			<wanting value="15" />
+			<wishing value="59" />
+			<numcomments value="49" />
 			<numweights value="9" />
 			<averageweight value="1.8889" />
 			</ratings>

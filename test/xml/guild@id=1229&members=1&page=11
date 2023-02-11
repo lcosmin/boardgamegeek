@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="11">
-					<member name="LorienEST" date="Sun, 21 Feb 2016 16:56:16 +0000" />
-					<member name="lostdog" date="Tue, 16 Apr 2013 22:24:27 +0000" />
-					<member name="loudmouthman" date="Fri, 07 Feb 2014 10:00:19 +0000" />
-					<member name="Loukas" date="Tue, 12 Sep 2017 15:41:52 +0000" />
-					<member name="LowDrive" date="Wed, 28 Oct 2015 17:24:54 +0000" />
-					<member name="lucasccpp" date="Thu, 28 Sep 2017 14:33:42 +0000" />
-					<member name="LuckyD75" date="Fri, 22 Nov 2013 16:59:29 +0000" />
-					<member name="luminarious" date="Fri, 11 Jul 2014 05:49:48 +0000" />
-					<member name="Lunardirp" date="Sat, 23 May 2015 12:40:41 +0000" />
-					<member name="Lurca" date="Wed, 21 Sep 2016 08:35:19 +0000" />
-					<member name="madmuppet2k" date="Tue, 24 Jan 2012 02:42:16 +0000" />
-					<member name="Magma" date="Thu, 22 Jan 2015 16:52:48 +0000" />
-					<member name="MakiCodes" date="Sat, 16 Sep 2017 14:37:41 +0000" />
-					<member name="makopeti" date="Fri, 06 Oct 2017 09:51:09 +0000" />
-					<member name="Mallgur" date="Tue, 31 May 2016 11:13:35 +0000" />
-					<member name="mantra6" date="Tue, 19 Jan 2016 22:12:05 +0000" />
-					<member name="marcio_os" date="Mon, 15 Jul 2013 06:05:34 +0000" />
-					<member name="MaroonedMorlock" date="Thu, 09 Jan 2014 01:45:52 +0000" />
-					<member name="matax87" date="Tue, 05 Sep 2017 19:11:40 +0000" />
-					<member name="MatroidX" date="Wed, 13 Sep 2017 19:47:42 +0000" />
-					<member name="maudineormsby" date="Sun, 22 Jan 2012 15:45:11 +0000" />
-					<member name="mcosta1973" date="Sun, 18 Jan 2015 23:35:58 +0000" />
-					<member name="mcpranno" date="Tue, 29 Oct 2013 19:34:28 +0000" />
-					<member name="mD DAY" date="Mon, 06 Apr 2015 22:19:05 +0000" />
-					<member name="Meat" date="Sat, 03 Mar 2012 18:02:54 +0000" />
+		<members count="810" page="11">
+					<member name="fnord23" date="Wed, 25 May 2016 17:35:11 +0000" />
+					<member name="fortheloveofdice" date="Mon, 19 Oct 2015 20:59:11 +0000" />
+					<member name="fourmyle21" date="Wed, 18 Jun 2014 21:56:50 +0000" />
+					<member name="fowlerj" date="Thu, 24 May 2012 22:28:42 +0000" />
+					<member name="fractaloon" date="Tue, 17 Mar 2015 18:08:04 +0000" />
+					<member name="Frank1Fischer" date="Fri, 02 May 2014 10:58:36 +0000" />
+					<member name="Friendless" date="Tue, 31 Jan 2012 00:04:40 +0000" />
+					<member name="Fubanga" date="Thu, 24 Oct 2019 11:59:32 +0000" />
+					<member name="futiles" date="Tue, 11 Mar 2014 04:54:01 +0000" />
+					<member name="g10v45" date="Tue, 02 Feb 2021 12:55:01 +0000" />
+					<member name="gaaloechild" date="Mon, 03 Jul 2017 04:57:48 +0000" />
+					<member name="Galapagos" date="Sun, 06 May 2012 09:28:22 +0000" />
+					<member name="gamefool" date="Mon, 02 Nov 2015 03:15:59 +0000" />
+					<member name="game_boy" date="Fri, 18 Oct 2013 08:42:45 +0000" />
+					<member name="Ganlron" date="Fri, 02 Aug 2013 18:00:42 +0000" />
+					<member name="gardolas" date="Sat, 04 Apr 2020 22:08:00 +0000" />
+					<member name="GarytheTinyDestroyer" date="Wed, 23 Jun 2021 17:49:43 +0000" />
+					<member name="GatorDave" date="Mon, 20 May 2019 18:00:34 +0000" />
+					<member name="gca3020" date="Mon, 25 Apr 2016 11:56:56 +0000" />
+					<member name="GearPimp" date="Thu, 11 Apr 2013 22:27:11 +0000" />
+					<member name="GeekNestLady" date="Sat, 01 Jun 2019 01:34:46 +0000" />
+					<member name="geggakloss" date="Sun, 22 Jan 2012 15:15:25 +0000" />
+					<member name="GeistWolfCry" date="Mon, 30 May 2022 17:28:44 +0000" />
+					<member name="gekekoons3" date="Sun, 30 Jul 2017 02:10:20 +0000" />
+					<member name="gerald" date="Mon, 08 Sep 2014 06:38:52 +0000" />
 			</members>
 	</guild>

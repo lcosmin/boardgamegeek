@@ -4,7 +4,7 @@ import time
 import pytest
 
 from _common import *
-from boardgamegeek import BGGValueError, CacheBackendNone, CacheBackendSqlite
+from boardgamegeek import BGGValueError, PassthroughRequestsAdapter, SqliteCachedHttpClient
 
 
 #
@@ -15,7 +15,7 @@ def test_no_caching(mocker):
     mock_get.side_effect = simulate_bgg
 
     # test that we can disable caching
-    bgg = BGGClient(cache=CacheBackendNone())
+    bgg = BGGClient(cache=PassthroughRequestsAdapter())
 
     user = bgg.user(TEST_VALID_USER)
 
@@ -39,9 +39,9 @@ def test_sqlite_caching(mocker):
 
     with pytest.raises(BGGValueError):
         # invalid value for the ttl parameter
-        BGGClient(cache=CacheBackendSqlite(name, ttl="blabla", fast_save=False))
+        BGGClient(cache=SqliteCachedHttpClient(name, ttl="blabla", fast_save=False))
 
-    bgg = BGGClient(cache=CacheBackendSqlite(name, ttl=1000))
+    bgg = BGGClient(cache=SqliteCachedHttpClient(name, ttl=1000))
 
     user = bgg.user(TEST_VALID_USER)
     assert user is not None

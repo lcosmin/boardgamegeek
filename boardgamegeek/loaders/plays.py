@@ -1,4 +1,5 @@
 import logging
+from typing import TYPE_CHECKING, Optional
 
 from ..objects.plays import UserPlays, GamePlays
 from ..exceptions import BGGItemNotFoundError
@@ -7,8 +8,11 @@ from ..utils import xml_subelement_text, xml_subelement_attr
 
 log = logging.getLogger("boardgamegeek.loaders.plays")
 
+if TYPE_CHECKING:
+    from xml.etree.ElementTree import Element
 
-def create_plays_from_xml(xml_root, game_id=None):
+
+def create_plays_from_xml(xml_root: "Element", game_id: Optional[int] = None):
 
     count = 0
     try:

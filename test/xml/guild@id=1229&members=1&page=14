@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="14">
-					<member name="oudknoei" date="Sun, 22 Jan 2012 13:13:28 +0000" />
-					<member name="paigew" date="Wed, 10 Oct 2012 05:03:28 +0000" />
-					<member name="pak21" date="Sat, 24 Aug 2013 21:11:30 +0000" />
-					<member name="parkrrrr" date="Tue, 10 Apr 2012 13:41:45 +0000" />
-					<member name="paschott" date="Sun, 19 Nov 2017 03:39:22 +0000" />
-					<member name="pastej" date="Mon, 10 Feb 2014 19:52:33 +0000" />
-					<member name="peakhope" date="Fri, 24 Jan 2014 05:54:58 +0000" />
-					<member name="Peukon" date="Mon, 21 Aug 2017 08:02:11 +0000" />
-					<member name="Phadrus00" date="Sat, 06 Sep 2014 15:45:07 +0000" />
-					<member name="Phenick" date="Tue, 23 Oct 2012 18:57:06 +0000" />
-					<member name="philsstein" date="Tue, 29 Apr 2014 03:32:31 +0000" />
-					<member name="PhotonStorm" date="Thu, 15 May 2014 19:08:34 +0000" />
-					<member name="pijll" date="Fri, 07 Apr 2017 15:18:56 +0000" />
-					<member name="pilotboy172" date="Wed, 29 Mar 2017 21:36:17 +0000" />
-					<member name="pirate_chef" date="Thu, 21 Aug 2014 19:39:29 +0000" />
-					<member name="PixelNinja" date="Mon, 27 Oct 2014 05:12:50 +0000" />
-					<member name="PlaneGuy" date="Tue, 18 Aug 2015 20:18:55 +0000" />
-					<member name="PocketAtomic" date="Fri, 20 Nov 2015 06:52:30 +0000" />
-					<member name="pogo_" date="Tue, 26 Apr 2016 08:19:50 +0000" />
-					<member name="Polomease" date="Thu, 25 Sep 2014 23:53:56 +0000" />
-					<member name="Prestoneous" date="Sun, 05 Mar 2017 22:51:40 +0000" />
-					<member name="Pumpkinhead76" date="Sat, 14 Mar 2015 18:46:17 +0000" />
-					<member name="Purple" date="Fri, 02 May 2014 07:35:12 +0000" />
-					<member name="pYr0rAGE" date="Sun, 01 May 2016 04:56:36 +0000" />
-					<member name="Qbaza" date="Fri, 03 Feb 2012 04:36:08 +0000" />
+		<members count="810" page="14">
+					<member name="Iron_Forge" date="Wed, 21 Aug 2013 17:00:00 +0000" />
+					<member name="Irrlichtsammler" date="Sun, 12 Jan 2020 07:44:44 +0000" />
+					<member name="isabeaubl" date="Tue, 15 Oct 2019 07:10:23 +0000" />
+					<member name="israperrillo" date="Wed, 27 Nov 2013 08:55:55 +0000" />
+					<member name="issaissa" date="Mon, 18 Oct 2021 18:37:19 +0000" />
+					<member name="ivanlonel" date="Tue, 22 Oct 2019 10:43:17 +0000" />
+					<member name="JacobCStephens13" date="Wed, 09 Dec 2020 22:13:29 +0000" />
+					<member name="jader201" date="Thu, 17 Nov 2022 01:12:51 +0000" />
+					<member name="JadtheGerbil" date="Mon, 04 Dec 2017 16:40:57 +0000" />
+					<member name="JaedenStormes" date="Wed, 30 Nov 2016 01:12:32 +0000" />
+					<member name="jaied" date="Tue, 16 Jan 2018 23:03:37 +0000" />
+					<member name="jamesbradt" date="Mon, 09 Nov 2015 01:08:57 +0000" />
+					<member name="Janiv" date="Mon, 23 Jan 2012 03:39:14 +0000" />
+					<member name="jasonwocky" date="Tue, 05 Feb 2019 22:54:02 +0000" />
+					<member name="JavaJoe96" date="Wed, 13 Sep 2017 23:11:09 +0000" />
+					<member name="javipacheco" date="Wed, 03 Feb 2021 12:15:32 +0000" />
+					<member name="jayzen" date="Tue, 24 Nov 2020 14:16:07 +0000" />
+					<member name="jcavalchini" date="Fri, 07 Nov 2014 09:33:01 +0000" />
+					<member name="jclem82" date="Sat, 06 Apr 2013 14:23:13 +0000" />
+					<member name="jdanieel" date="Tue, 26 Jul 2022 20:58:33 +0000" />
+					<member name="JDC_Wolfpack" date="Tue, 19 May 2015 00:12:04 +0000" />
+					<member name="jdludlow" date="Thu, 11 Apr 2013 19:32:31 +0000" />
+					<member name="jeffles2" date="Sun, 28 Sep 2014 20:27:11 +0000" />
+					<member name="jeffwolfe" date="Tue, 22 Oct 2013 21:41:06 +0000" />
+					<member name="JeffyJeff" date="Sun, 22 Jan 2012 16:17:35 +0000" />
 			</members>
 	</guild>

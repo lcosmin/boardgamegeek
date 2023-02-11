@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="3">
-					<member name="Caesar!" date="Thu, 29 Jan 2015 22:37:48 +0000" />
-					<member name="cafeine" date="Wed, 26 Dec 2012 18:59:16 +0000" />
-					<member name="calaban9" date="Tue, 19 Aug 2014 00:10:38 +0000" />
-					<member name="capnhubert" date="Mon, 15 Apr 2013 02:05:15 +0000" />
-					<member name="CaptainJax" date="Tue, 06 Jun 2017 08:05:22 +0000" />
-					<member name="CassetteDeck" date="Sat, 25 Jul 2015 15:37:22 +0000" />
-					<member name="ccmonter" date="Tue, 18 Aug 2015 18:46:57 +0000" />
-					<member name="ccomeaux" date="Tue, 24 Jan 2012 16:01:55 +0000" />
-					<member name="celtboy" date="Sat, 23 Jan 2016 22:27:20 +0000" />
-					<member name="cengel60" date="Sun, 22 Jan 2012 16:21:17 +0000" />
-					<member name="cesco" date="Tue, 21 Feb 2012 22:42:18 +0000" />
-					<member name="Charlesworth" date="Wed, 14 Sep 2016 09:32:55 +0000" />
-					<member name="chazlander" date="Fri, 12 Dec 2014 18:54:00 +0000" />
-					<member name="checcco" date="Tue, 04 Apr 2017 13:31:19 +0000" />
-					<member name="chemberger" date="Mon, 21 Dec 2015 03:27:57 +0000" />
-					<member name="ChipChuck" date="Tue, 19 Jan 2016 14:45:21 +0000" />
-					<member name="christo8989" date="Sat, 08 Feb 2014 20:23:46 +0000" />
-					<member name="ChuckS3" date="Fri, 06 Mar 2015 19:01:43 +0000" />
-					<member name="cjboyett" date="Mon, 25 Apr 2016 17:59:18 +0000" />
-					<member name="cjduncana" date="Tue, 11 Aug 2015 18:18:10 +0000" />
-					<member name="CodeAndReload" date="Fri, 28 Sep 2012 22:23:46 +0000" />
-					<member name="collywobbles" date="Sat, 03 May 2014 11:09:21 +0000" />
-					<member name="comat0se" date="Fri, 12 Dec 2014 00:16:59 +0000" />
-					<member name="corey200" date="Sat, 16 Sep 2017 20:22:40 +0000" />
-					<member name="CoreySanders" date="Tue, 18 Jun 2013 22:36:31 +0000" />
+		<members count="810" page="3">
+					<member name="Audacon" date="Tue, 24 Jul 2012 18:25:49 +0000" />
+					<member name="Aurele" date="Sun, 03 Feb 2013 12:17:50 +0000" />
+					<member name="austropretorian" date="Sat, 01 Aug 2015 08:24:24 +0000" />
+					<member name="Axelock" date="Mon, 16 Apr 2018 17:02:59 +0000" />
+					<member name="badaza" date="Wed, 15 Aug 2018 17:10:36 +0000" />
+					<member name="Bail Organa" date="Sun, 22 Jan 2012 11:58:04 +0000" />
+					<member name="baldgeek" date="Fri, 05 Jan 2018 19:42:56 +0000" />
+					<member name="balesjb1" date="Tue, 01 May 2012 20:21:11 +0000" />
+					<member name="Banemus" date="Thu, 19 Nov 2020 15:58:45 +0000" />
+					<member name="banzayats" date="Tue, 29 Sep 2015 12:03:23 +0000" />
+					<member name="bark" date="Tue, 12 Dec 2017 19:29:12 +0000" />
+					<member name="barnowl713" date="Sun, 30 Jan 2022 00:23:34 +0000" />
+					<member name="baschleicher" date="Sat, 03 Jan 2015 05:08:27 +0000" />
+					<member name="BastionGlogow" date="Mon, 06 Jun 2022 16:10:46 +0000" />
+					<member name="bazooka13" date="Tue, 01 Nov 2016 14:20:52 +0000" />
+					<member name="beefsack" date="Mon, 19 Dec 2016 10:06:25 +0000" />
+					<member name="Beowulf" date="Thu, 06 Jan 2022 18:33:03 +0000" />
+					<member name="Beo_" date="Tue, 21 Sep 2021 16:13:44 +0000" />
+					<member name="berzley" date="Tue, 31 Aug 2021 20:31:39 +0000" />
+					<member name="beth02906" date="Sat, 05 Jan 2019 14:29:02 +0000" />
+					<member name="bgcollectionapp" date="Sun, 04 Oct 2020 19:01:54 +0000" />
+					<member name="bggboris" date="Mon, 06 Jul 2015 22:18:09 +0000" />
+					<member name="bhyeti" date="Wed, 16 Oct 2019 23:47:19 +0000" />
+					<member name="Bien" date="Mon, 15 Feb 2016 17:02:02 +0000" />
+					<member name="BIGcountrySHAKE" date="Sun, 16 Jun 2019 04:54:38 +0000" />
 			</members>
 	</guild>

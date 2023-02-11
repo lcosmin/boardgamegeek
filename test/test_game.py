@@ -7,36 +7,33 @@ import sys
 import time
 
 from _common import *
-from boardgamegeek import BGGError, BGGItemNotFoundError, BGGValueError
-from boardgamegeek.objects.games import BoardGameVideo, BoardGameVersion, BoardGameRank
+from boardgamegeek import BGGError, BGGItemNotFoundError, BGGValueError, BGGChoose
+from boardgamegeek.new_objects.games import BoardGameVideo, BoardGameVersion, BoardGame
+from boardgamegeek.new_objects.stats import BGGRank
 from boardgamegeek.objects.games import PlayerSuggestion
 
 
-def test_get_unknown_game_info(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
+def test_get_unknown_game_info(mocked_bgg: BGGClient):
 
     with pytest.raises(BGGItemNotFoundError):
-        game = bgg.game(TEST_INVALID_GAME_NAME)
+        game = mocked_bgg.game(TEST_INVALID_GAME_NAME)
 
 
-def test_get_game_with_invalid_parameters(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
+def test_get_game_with_invalid_parameters(mocked_bgg: BGGClient):
 
     with pytest.raises(BGGError):
-        bgg.game(name=None, game_id=None)
+        mocked_bgg.game(name=None, game_id=None)
 
     for invalid in [None, ""]:
         with pytest.raises(BGGError):
-            bgg.game(invalid)
+            mocked_bgg.game(invalid)
 
     for invalid in [None, "", "asd"]:
         with pytest.raises(BGGError):
-            bgg.game(None, game_id=invalid)
+            mocked_bgg.game(None, game_id=invalid)
 
 
-def check_game(game):
+def check_game(game: BoardGame):
     assert game is not None
     assert game.name == TEST_GAME_NAME
     assert game.id == TEST_GAME_ID
@@ -120,7 +117,7 @@ def check_game(game):
     # check the ranks of the result, to make sure everything is returned properly
     assert type(game.ranks) == list
     for rank in game.ranks:
-        assert type(rank) == BoardGameRank
+        assert type(rank) == BGGRank
         assert type(rank.type) in STR_TYPES_OR_NONE
 
     # check player suggestions were retrieved
@@ -148,12 +145,9 @@ def check_game(game):
     repr(game)
 
 
-def test_get_known_game_info(bgg, mocker, null_logger):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
+def test_get_known_game_info(mocked_bgg: BGGClient, null_logger):
     # use an older game that's not so likely to change
-    game = bgg.game(TEST_GAME_NAME, videos=True, versions=True)
+    game = mocked_bgg.game(TEST_GAME_NAME, videos=True, versions=True)
 
     check_game(game)
 
@@ -163,42 +157,33 @@ def test_get_known_game_info(bgg, mocker, null_logger):
     assert type(game.data()) == dict
 
 
-def test_get_known_game_info_by_id(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game = bgg.game(None, game_id=TEST_GAME_ID, videos=True, versions=True)
+def test_get_known_game_info_by_id(mocked_bgg: BGGClient):
+    game = mocked_bgg.game(None, game_id=TEST_GAME_ID, videos=True, versions=True)
     check_game(game)
 
 
-def test_get_known_game_info_by_id_list(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game_list = bgg.game_list(game_id_list=[TEST_GAME_ID, TEST_GAME_ID_2],
-                              videos=True, versions=True)
+def test_get_known_game_info_by_id_list(mocked_bgg: BGGClient):
+    game_list = mocked_bgg.game_list(game_id_list=[TEST_GAME_ID, TEST_GAME_ID_2],
+                                     videos=True, versions=True)
     check_game(game_list[0])
 
 
-def test_game_id_with_invalid_params(bgg):
+def test_game_id_with_invalid_params(mocked_bgg: BGGClient):
     with pytest.raises(BGGValueError):
-        bgg.get_game_id(TEST_GAME_NAME, choose="voodoo")
+        mocked_bgg.get_game_id("")
 
 
-def test_get_game_id_by_name(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game_id = bgg.get_game_id(TEST_GAME_NAME)
+def test_get_game_id_by_name(mocked_bgg: BGGClient):
+    game_id = mocked_bgg.get_game_id(TEST_GAME_NAME)
     assert game_id == TEST_GAME_ID
 
     # Use the game "Eclipse" to test the game choosing methods
-    all_eclipse_games = bgg.games("eclipse")
+    all_eclipse_games = mocked_bgg.games("eclipse")
 
-    game_id = bgg.get_game_id("eclipse", choose="first")
+    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.FIRST)
     assert game_id == all_eclipse_games[0].id
 
-    game_id = bgg.get_game_id("eclipse", choose="recent")
+    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.RECENT)
     recent_year = -100000
     recent_id = None
     for g in all_eclipse_games:
@@ -207,7 +192,7 @@ def test_get_game_id_by_name(bgg, mocker):
             recent_year = g.year
     assert game_id == recent_id
 
-    game_id = bgg.get_game_id("eclipse", choose="best-rank")
+    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.BEST_RANK)
     best_rank = 1000000000
     best_id = None
     for g in all_eclipse_games:
@@ -217,11 +202,8 @@ def test_get_game_id_by_name(bgg, mocker):
     assert game_id == best_id
 
 
-def test_get_games_by_name(bgg, mocker, null_logger):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    games = bgg.games("coup")
+def test_get_games_by_name(mocked_bgg: BGGClient, null_logger):
+    games = mocked_bgg.games("coup")
 
     for g in games:
         assert g is not None
@@ -232,11 +214,8 @@ def test_get_games_by_name(bgg, mocker, null_logger):
     assert len(games) > 1
 
 
-def test_implementations(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game = bgg.game(game_id=TEST_GAME_WITH_IMPLEMENTATIONS_ID)
+def test_implementations(mocked_bgg: BGGClient):
+    game = mocked_bgg.game(game_id=TEST_GAME_WITH_IMPLEMENTATIONS_ID)
 
     assert game.id == TEST_GAME_WITH_IMPLEMENTATIONS_ID
     assert len(game.implementations) == 2
@@ -244,11 +223,8 @@ def test_implementations(bgg, mocker):
     assert "Brass: Birmingham" in game.implementations
 
 
-def test_get_expansion(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game = bgg.game(game_id=TEST_GAME_EXPANSION_ID)
+def test_get_expansion(mocked_bgg: BGGClient):
+    game = mocked_bgg.game(game_id=TEST_GAME_EXPANSION_ID)
 
     assert game.id == TEST_GAME_EXPANSION_ID
     assert game.expansion
@@ -259,11 +235,8 @@ def test_get_expansion(bgg, mocker):
     assert 199727 in expanded_game_ids
 
 
-def test_get_accessory(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    game = bgg.game(game_id=TEST_GAME_ACCESSORY_ID)
+def test_get_accessory(mocked_bgg: BGGClient):
+    game = mocked_bgg.game(game_id=TEST_GAME_ACCESSORY_ID)
 
     assert game.id == TEST_GAME_ACCESSORY_ID
     assert game.accessory

@@ -188,7 +188,7 @@ class PlaySession(DictObject):
         return self._data.get("date")
 
     @property
-    def quantity(self):
+    def quantity(self) -> int:
         """
         :return: number of recorded plays
         :rtype: integer
@@ -206,7 +206,7 @@ class PlaySession(DictObject):
         return self._data.get("duration")
 
     @property
-    def incomplete(self):
+    def incomplete(self) -> bool:
         """
         :return: incomplete session
         :rtype: bool

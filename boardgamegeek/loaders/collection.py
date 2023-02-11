@@ -1,10 +1,19 @@
-from ..objects.collection import Collection
+from typing import TYPE_CHECKING, List
+
+from ..new_objects.collections import Collection, CollectionBoardGame
+from ..new_objects.stats import CollectionItemStats, BGGRank
+
 from ..exceptions import BGGApiError, BGGItemNotFoundError
 from ..utils import get_board_game_version_from_element
-from ..utils import xml_subelement_text, xml_subelement_attr
+from ..utils import xml_subelement_text, xml_subelement_attr, optional_int
+from ..consts import BGGRestrictCollectionTo
 
 
-def create_collection_from_xml(xml_root, user_name):
+if TYPE_CHECKING:
+    from xml.etree.ElementTree import Element
+
+
+def create_collection_from_xml(xml_root: "Element"):
 
     # check if there's an error (e.g. invalid username)
     error = xml_root.find(".//error")
@@ -13,14 +22,12 @@ def create_collection_from_xml(xml_root, user_name):
         # TODO: this is probably the invalid user error, but need to find out if there are any other error cases
         raise BGGItemNotFoundError(msg)
 
-    return Collection({"owner": user_name})
+    items: List[CollectionBoardGame] = []
 
+    # Find all items in the collection
+    for item in xml_root.findall("item"):
 
-def add_collection_items_from_xml(collection, xml_root, subtype):
-
-    added_items = False
-
-    for item in xml_root.findall("item[@subtype='{}']".format(subtype)):
+        objtype = item.get("objtype")
 
         # initial data for this collection item
         data = {"name": xml_subelement_text(item, "name"),
@@ -40,28 +47,38 @@ def add_collection_items_from_xml(collection, xml_root, subtype):
         if stats is None:
             raise BGGApiError("missing 'stats'")
 
-        stat_data = {"usersrated": xml_subelement_attr(stats, "usersrated", convert=int, quiet=True),
-                     "average": xml_subelement_attr(stats, "average", convert=float, quiet=True),
-                     "bayesaverage": xml_subelement_attr(stats, "bayesaverage", convert=float, quiet=True),
-                     "stddev": xml_subelement_attr(stats, "stddev", convert=float, quiet=True),
-                     "median": xml_subelement_attr(stats, "median", convert=float, quiet=True),
+
+        rating = stats.find("rating")
+        if rating is None:
+            raise BGGApiError("missing 'rating'")
+
+        stat_data = {"usersrated": xml_subelement_attr(rating, "usersrated", convert=int, quiet=True),
+                     "average": xml_subelement_attr(rating, "average", convert=float, quiet=True),
+                     "bayesaverage": xml_subelement_attr(rating, "bayesaverage", convert=float, quiet=True),
+                     "stddev": xml_subelement_attr(rating, "stddev", convert=float, quiet=True),
+                     "median": xml_subelement_attr(rating, "median", convert=float, quiet=True),
+                     "value": optional_int(rating.attrib.get("value")),
                      "ranks": []}
 
         for rank in stats.findall("ranks/rank"):
-            stat_data["ranks"].append({"type": rank.attrib.get("type"),
-                                       "id": rank.attrib["id"],
-                                       "name": rank.attrib["name"],
-                                       "friendlyname": rank.attrib["friendlyname"],
-                                       "value": rank.attrib.get("value"),
-                                       "bayesaverage": float(rank.attrib.get("bayesaverage", 0.0))})
+            stat_data["ranks"].append(
+                BGGRank(type=rank.attrib.get("type"),
+                        id=int(rank.attrib["id"]),
+                        name=rank.attrib["name"],
+                        friendlyname=rank.attrib["friendlyname"],
+                        value=optional_int(rank.attrib.get("value")),
+                        bayesaverage=float(rank.attrib.get("bayesaverage", 0.0)))
+            )
 
-        data.update({"stats": stat_data,
+        data.update({"stats": CollectionItemStats(**stat_data),
                      "minplayers": int(stats.attrib.get("minplayers", 0)),
                      "maxplayers": int(stats.attrib.get("maxplayers", 0)),
                      "minplaytime": int(stats.attrib.get("minplaytime", 0)),
                      "maxplaytime": int(stats.attrib.get("maxplaytime", 0)),
                      "playingtime": int(stats.attrib.get("playingtime", 0)),
-                     "rating": xml_subelement_attr(stats, "rating", convert=float, quiet=True)})
+                     "numowned": int(stats.attrib.get("numowned", 0))
+                     })
+
 
         # status of the item in the collection
         status = item.find("status")
@@ -88,7 +105,7 @@ def add_collection_items_from_xml(collection, xml_root, subtype):
                 except KeyError:
                     raise BGGApiError("malformed XML element ('version')")
 
-        collection.add_game(data)
-        added_items = True
+        items.append(CollectionBoardGame(**data))
 
-    return added_items
+    return Collection(items=items)
+

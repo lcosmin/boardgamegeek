@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="http://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><guild id="1229" name="Geek Tools" created="Sun, 22 Jan 2012 09:53:47 +0000" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 	<category>hobby</category>
 	<website></website>
 	<manager>Jester</manager>
-	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
+	<description>This guild is set aside for the developer community building apps or tools for BGG and its sister sites, using the XML API or other data from BGG. It also welcomes developers building tools to augment the BGG community experience. &lt;br/&gt;&lt;br/&gt;Questions about BGG API capabilities or design discussions are welcome here. General discussions of technologies that can be brought to bear on BGG-specific solutions are welcome. General purpose coding questions are probably better suited for other venues on the web.</description>
 	<location>
 		<addr1></addr1>
 		<addr2></addr2>
@@ -11,31 +11,31 @@
 		<postalcode></postalcode>
 		<country></country>
 	</location>
-		<members count="483" page="13">
-					<member name="MueveFicha" date="Mon, 26 May 2014 11:11:22 +0000" />
-					<member name="MungSu" date="Wed, 07 Oct 2015 12:44:06 +0000" />
-					<member name="MutantEnemy" date="Wed, 23 Aug 2017 13:41:56 +0000" />
-					<member name="Mwroskam" date="Mon, 18 Dec 2017 18:55:19 +0000" />
-					<member name="MydKnight" date="Tue, 28 Aug 2012 02:49:54 +0000" />
-					<member name="Mystica_love" date="Thu, 21 Apr 2016 08:20:08 +0000" />
-					<member name="N0Tgod" date="Sun, 19 Feb 2017 01:56:45 +0000" />
-					<member name="nagelfar" date="Sat, 16 Jan 2016 00:50:56 +0000" />
-					<member name="natepelzel" date="Sat, 23 Jan 2016 06:38:32 +0000" />
-					<member name="nclavio" date="Wed, 25 Feb 2015 16:20:11 +0000" />
-					<member name="nearx" date="Fri, 29 Apr 2016 15:06:47 +0000" />
-					<member name="netzhuffle" date="Tue, 17 Jun 2014 15:15:19 +0000" />
-					<member name="NickB" date="Tue, 20 Jun 2017 14:24:12 +0000" />
-					<member name="nimdil" date="Thu, 27 Nov 2014 13:37:20 +0000" />
-					<member name="NoodlePDX" date="Wed, 28 Oct 2015 17:01:53 +0000" />
-					<member name="Northburns" date="Fri, 03 Feb 2012 15:52:26 +0000" />
-					<member name="notclive" date="Thu, 30 Mar 2017 23:11:37 +0000" />
-					<member name="NowOrNever88" date="Tue, 18 Nov 2014 02:29:45 +0000" />
-					<member name="nukeu666" date="Thu, 25 Jun 2015 18:03:04 +0000" />
-					<member name="n_and" date="Sun, 22 Jan 2012 11:47:37 +0000" />
-					<member name="Odin_Knight" date="Thu, 29 Mar 2012 13:31:29 +0000" />
-					<member name="oiencp" date="Thu, 12 Oct 2017 20:53:38 +0000" />
-					<member name="OldManJim" date="Sun, 22 Jan 2012 11:46:21 +0000" />
-					<member name="ollybh" date="Sat, 16 Aug 2014 22:53:05 +0000" />
-					<member name="Omertron" date="Sun, 14 Aug 2016 16:03:02 +0000" />
+		<members count="810" page="13">
+					<member name="HanClinto" date="Tue, 23 Oct 2012 16:37:04 +0000" />
+					<member name="hangtime121" date="Mon, 06 May 2019 21:42:15 +0000" />
+					<member name="hardeep" date="Wed, 31 May 2017 02:46:47 +0000" />
+					<member name="haroth9842" date="Wed, 02 Dec 2015 14:43:06 +0000" />
+					<member name="herace" date="Thu, 26 May 2016 17:52:36 +0000" />
+					<member name="hervan" date="Wed, 30 Aug 2017 04:47:27 +0000" />
+					<member name="hexahedron" date="Sun, 10 Jun 2018 00:08:54 +0000" />
+					<member name="Hibou77" date="Tue, 02 Mar 2021 02:43:31 +0000" />
+					<member name="hiimjosh" date="Sun, 25 Dec 2022 12:54:05 +0000" />
+					<member name="HiResch" date="Wed, 06 Nov 2019 10:18:50 +0000" />
+					<member name="Hoffy" date="Fri, 02 Jun 2017 15:19:33 +0000" />
+					<member name="hojoh" date="Tue, 12 Apr 2022 19:45:56 +0000" />
+					<member name="HokieGeek" date="Tue, 25 Nov 2014 13:02:49 +0000" />
+					<member name="holgaard" date="Wed, 27 Apr 2016 16:44:19 +0000" />
+					<member name="HolisticDeveloper" date="Mon, 20 Nov 2017 15:34:29 +0000" />
+					<member name="HortonHearsAWho" date="Fri, 02 Aug 2019 08:17:33 +0000" />
+					<member name="Howdy_McGee" date="Tue, 24 Jan 2023 04:42:49 +0000" />
+					<member name="HQ063" date="Fri, 05 Aug 2016 20:14:30 +0000" />
+					<member name="HtheGamer" date="Thu, 31 Mar 2022 18:34:03 +0000" />
+					<member name="ianne" date="Thu, 05 Jun 2014 21:58:29 +0000" />
+					<member name="igorknop" date="Sun, 17 Jan 2016 19:47:00 +0000" />
+					<member name="iisjreg" date="Mon, 11 Mar 2013 13:53:24 +0000" />
+					<member name="Ilmion" date="Tue, 10 Jan 2017 20:28:03 +0000" />
+					<member name="Inbl" date="Mon, 23 Mar 2015 21:19:13 +0000" />
+					<member name="Incubus" date="Thu, 04 Mar 2021 03:49:01 +0000" />
 			</members>
 	</guild>

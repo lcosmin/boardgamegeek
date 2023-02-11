@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?><items termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"><item type="boardgameexpansion" id="223555">
-         <thumbnail>https://cf.geekdo-images.com/thumb/img/U-VU9r_6-0EhwRSq1Um-02hX93c=/fit-in/200x150/pic3487272.jpg</thumbnail>
-      <image>https://cf.geekdo-images.com/original/img/LH298dHMe4ltRu6bNerlqv2gS0Q=/0x0/pic3487272.jpg</image>
+         <thumbnail>https://cf.geekdo-images.com/kcp2L5EPPr-okBb1jCtxpA__thumb/img/WgVl13rTR8CIJos1iBek5BEbRbc=/fit-in/200x150/filters:strip_icc()/pic3487272.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/kcp2L5EPPr-okBb1jCtxpA__original/img/Z7yDWUewStx7ojT0dXKfuT7KJlc=/0x0/filters:format(jpeg)/pic3487272.jpg</image>
                                      				
 				<name type="primary" sortindex="1" value="Scythe: The Wind Gambit" />
 			
 						                               				
 				<name type="alternate" sortindex="1" value="Scythe: Csapás a fellegekből" />
+			    				
+				<name type="alternate" sortindex="1" value="Scythe: Gambito dos Ventos" />
 			    				
 				<name type="alternate" sortindex="1" value="Scythe: Igrając z Wiatrem" />
 			    				
@@ -17,71 +19,78 @@
 			    				
 				<name type="alternate" sortindex="1" value="Scythe: Vientos de guerra y paz" />
 			    				
+				<name type="alternate" sortindex="1" value="Коса: Вітровий гамбіт" />
+			    				
 				<name type="alternate" sortindex="1" value="Серп. Небесный Гамбит" />
 			    				
 				<name type="alternate" sortindex="1" value="サイズ: 大鎌戦役 – 拡張 風に舞う策謀" />
 			    				
+				<name type="alternate" sortindex="1" value="鐮刀戰爭：風中的詭計" />
+			    				
 				<name type="alternate" sortindex="1" value="镰刀战争:风中的诡计" />
+			    				
+				<name type="alternate" sortindex="1" value="사이드 확장: 윈드 갬빗" />
+			    				
+				<name type="alternate" sortindex="1" value="사이쓰: 윈드 갬빗" />
 			
 						               													<description>Description from the publisher:&amp;#10;&amp;#10;Mankind has long been confined to travel by land and sea, but a new technology has emerged from the greatest minds in Eastern Europa: airships. These steam-driven behemoths sail freely across the sky, aiding their empire's expansion through innovation and confrontation. As the years pass, the world has come to understand that no single faction will rise above the rest for any span of time. In the hope of decreasing the conflict and increasing the peace, leaders of Europa begin to gather each year to declare a new way for the factions to resolve their differences.&amp;#10;&amp;#10;Scythe: The Wind Gambit, an expansion for Scythe, adds two new modules that can be played together or separately at any player count and with either the base game on its own or with other Scythe expansions:&amp;#10;&amp;#10;&amp;bull; Airships: (1 miniature per faction; 16 tiles) An airship is a new type of unit that is distinctly different from characters, mechs, and workers. Unlike those units, airships never control territories. Airships are moved via a Move action, and rivers and lakes do not constrain their movement. Each airship has two randomly combined abilities (1 aggressive and 1 passive ability; same combo for all players).&amp;#10;&amp;#10;&amp;bull; Resolutions: (8 tiles) The resolution module changes the way a game of Scythe ends. If you play with this module, ignore the standard end-game trigger (when a player places their sixth star, everything stops and the game ends). Instead, the resolution tile for the current game will determine when and how the game ends.&amp;#10;&amp;#10;Scythe: The Wind Gambit is now available from retailers worldwide.&amp;#10;&amp;#10;</description>
 										      	               				<yearpublished value="2017" />
 						               				<minplayers value="1" />
 						               				<maxplayers value="7" />
-						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="15">
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="31">
 			
 		<results numplayers="1">		
 					<result value="Best" numvotes="1" />
-					<result value="Recommended" numvotes="6" />
-					<result value="Not Recommended" numvotes="3" />
+					<result value="Recommended" numvotes="14" />
+					<result value="Not Recommended" numvotes="8" />
 				</results>					
 			
 		<results numplayers="2">		
-					<result value="Best" numvotes="2" />
-					<result value="Recommended" numvotes="10" />
-					<result value="Not Recommended" numvotes="2" />
+					<result value="Best" numvotes="3" />
+					<result value="Recommended" numvotes="17" />
+					<result value="Not Recommended" numvotes="7" />
 				</results>					
 			
 		<results numplayers="3">		
-					<result value="Best" numvotes="2" />
-					<result value="Recommended" numvotes="12" />
-					<result value="Not Recommended" numvotes="0" />
+					<result value="Best" numvotes="4" />
+					<result value="Recommended" numvotes="22" />
+					<result value="Not Recommended" numvotes="1" />
 				</results>					
 			
 		<results numplayers="4">		
-					<result value="Best" numvotes="11" />
-					<result value="Recommended" numvotes="3" />
+					<result value="Best" numvotes="19" />
+					<result value="Recommended" numvotes="8" />
 					<result value="Not Recommended" numvotes="0" />
 				</results>					
 			
 		<results numplayers="5">		
-					<result value="Best" numvotes="9" />
-					<result value="Recommended" numvotes="4" />
+					<result value="Best" numvotes="14" />
+					<result value="Recommended" numvotes="9" />
 					<result value="Not Recommended" numvotes="1" />
 				</results>					
 			
 		<results numplayers="6">		
-					<result value="Best" numvotes="3" />
-					<result value="Recommended" numvotes="6" />
-					<result value="Not Recommended" numvotes="5" />
+					<result value="Best" numvotes="4" />
+					<result value="Recommended" numvotes="10" />
+					<result value="Not Recommended" numvotes="9" />
 				</results>					
 			
 		<results numplayers="7">		
-					<result value="Best" numvotes="4" />
-					<result value="Recommended" numvotes="4" />
-					<result value="Not Recommended" numvotes="5" />
+					<result value="Best" numvotes="6" />
+					<result value="Recommended" numvotes="6" />
+					<result value="Not Recommended" numvotes="10" />
 				</results>					
 			
 		<results numplayers="7+">		
 					<result value="Best" numvotes="0" />
 					<result value="Recommended" numvotes="0" />
-					<result value="Not Recommended" numvotes="10" />
+					<result value="Not Recommended" numvotes="18" />
 				</results>					
-	</poll> 
-			               				<playingtime value="140" />
+	</poll> 			               				<playingtime value="140" />
 						               				<minplaytime value="70" />
 						               				<maxplaytime value="140" />
 						               				<minage value="14" />
-						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="3">
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="5">
 			<results>		
 					<result value="2" numvotes="0" />
 					<result value="3" numvotes="0" />
@@ -89,26 +98,23 @@
 					<result value="5" numvotes="0" />
 					<result value="6" numvotes="0" />
 					<result value="8" numvotes="0" />
-					<result value="10" numvotes="0" />
+					<result value="10" numvotes="1" />
 					<result value="12" numvotes="3" />
-					<result value="14" numvotes="0" />
+					<result value="14" numvotes="1" />
 					<result value="16" numvotes="0" />
 					<result value="18" numvotes="0" />
 					<result value="21 and up" numvotes="0" />
 				</results>					
-	</poll> 
-			      			<poll name="language_dependence" title="Language Dependence" totalvotes="2">
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="3">
 			
 		<results>		
 					<result level="1" value="No necessary in-game text" numvotes="0" />
-					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="1" />
+					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="2" />
 					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
 					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
 					<result level="5" value="Unplayable in another language" numvotes="0" />
 				</results>					
-	</poll> 
-			      			 
-			      				
+	</poll> 			      			 			      				
 		 			
 
 			
@@ -132,14 +138,6 @@
 					<link type="boardgamecategory" id="1011" value="Transportation" />
 		
 									
-				
-		 			
-
-			
-		
-					<link type="boardgamecategory" id="1019" value="Wargame" />
-		
-									
 			
 
 			      				
@@ -147,7 +145,7 @@
 
 			
 		
-					<link type="boardgamemechanic" id="2080" value="Area Control / Area Influence" />
+					<link type="boardgamemechanic" id="2080" value="Area Majority / Influence" />
 		
 									
 				
@@ -165,7 +163,7 @@
 
 			
 		
-					<link type="boardgamefamily" id="26464" value="Alternate History" />
+					<link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
 		
 									
 				
@@ -173,7 +171,7 @@
 
 			
 		
-					<link type="boardgamefamily" id="38432" value="Scythe" />
+					<link type="boardgamefamily" id="38432" value="Game: Scythe" />
 		
 									
 				
@@ -181,7 +179,23 @@
 
 			
 		
-					<link type="boardgamefamily" id="5666" value="Solitaire Games" />
+					<link type="boardgamefamily" id="72487" value="Organizations: Automa Factory" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="26464" value="Theme: Alternate History" />
 		
 									
 			
@@ -273,7 +287,7 @@
 
 			
 		
-					<link type="boardgamepublisher" id="3475" value="Arclight" />
+					<link type="boardgamepublisher" id="38809" value="Angry Lion Games" />
 		
 									
 				
@@ -281,7 +295,15 @@
 
 			
 		
-					<link type="boardgamepublisher" id="34522" value="Crowd Games" />
+					<link type="boardgamepublisher" id="3475" value="Arclight Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="34522" value="CrowD Games" />
 		
 									
 				
@@ -305,7 +327,31 @@
 
 			
 		
+					<link type="boardgamepublisher" id="15605" value="Galápagos Jogos" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="45134" value="Geekach Games" />
+		
+									
+				
+		 			
+
+			
+		
 					<link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="8291" value="Korea Boardgames Co., Ltd." />
 		
 									
 				
@@ -340,6 +386,14 @@
 					<link type="boardgamepublisher" id="34744" value="Playfun Games" />
 		
 									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="36763" value="Surfin' Meeple China" />
+		
+									
 			
 
 			
@@ -352,24 +406,24 @@
 	
    		<statistics page="1">
 								<ratings >
-			<usersrated value="2503" />
-			<average value="8.15663" />
-			<bayesaverage value="7.22754" />
+			<usersrated value="6396" />
+			<average value="7.83747" />
+			<bayesaverage value="7.24005" />
 
 			<ranks>
-															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.22754" />
-																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.37281" />
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.24005" />
+																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.33364" />
 												</ranks>
 
-			<stddev value="1.31229" />
+			<stddev value="1.36563" />
 			<median value="0" />
-			<owned value="12684" />
-			<trading value="26" />
-			<wanting value="276" />
-			<wishing value="1423" />
-			<numcomments value="500" />
-			<numweights value="21" />
-			<averageweight value="3.1429" />
+			<owned value="27232" />
+			<trading value="121" />
+			<wanting value="251" />
+			<wishing value="1661" />
+			<numcomments value="1102" />
+			<numweights value="70" />
+			<averageweight value="3.3857" />
 			</ratings>
 								</statistics>
      
