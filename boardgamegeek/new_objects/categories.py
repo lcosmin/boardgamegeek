@@ -1,6 +1,5 @@
-from pydantic import BaseModel
+from .things import Thing
 
 
-class BoardGameCategory(BaseModel):
-    id: int
-    name: str
+class BoardGameCategory(Thing):
+    ...

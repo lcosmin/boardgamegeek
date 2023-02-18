@@ -1,6 +1,5 @@
-from pydantic import BaseModel
+from .things import Thing
 
 
-class BoardGameMechanic(BaseModel):
-    id: int
-    name: str
+class BoardGameMechanic(Thing):
+    ...
