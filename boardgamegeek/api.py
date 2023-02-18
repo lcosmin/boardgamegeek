@@ -312,7 +312,9 @@ class BGGClient(BGGCommon):
 
         return guild
 
-    # TODO: refactor
+
+    # FIXME: add parameters to control fetching all the guilds or buddies or have a lazy behavior
+    @validate_arguments
     def user(
         self,
         name: str,
@@ -357,135 +359,48 @@ class BGGClient(BGGCommon):
             "domain": domain.value,
         }
 
-        root = self._request_and_parse_xml(self._user_api_url, params=params)
+        xml_root = self._request_and_parse_xml(self._user_api_url, params=params)
 
-        # when the user is not found, the API returns an response, but with most fields empty. id is empty too
-        try:
-            data = {"name": root.attrib["name"], "id": int(root.attrib["id"])}
-        except (KeyError, ValueError):
-            raise BGGItemNotFoundError
-
-        for i in [
-            "firstname",
-            "lastname",
-            "avatarlink",
-            "stateorprovince",
-            "country",
-            "webaddress",
-            "xboxaccount",
-            "wiiaccount",
-            "steamaccount",
-            "psnaccount",
-            "traderating",
-        ]:
-            data[i] = xml_subelement_attr(root, i)
-
-        data["yearregistered"] = xml_subelement_attr(
-            root, "yearregistered", convert=int, quiet=True
-        )
-        data["lastlogin"] = xml_subelement_attr(
-            root,
-            "lastlogin",
-            convert=lambda x: datetime.datetime.strptime(x, "%Y-%m-%d"),
-            quiet=True,
-        )
-
-        # TODO: move add_top_item add_hot_item to sepparated files
-        user = User(data)
-
-        # add top items
-        if top:
-            for top_item in root.findall(".//top/item"):
-                user.add_top_item(
-                    {"id": int(top_item.attrib["id"]), "name": top_item.attrib["name"]}
-                )
-
-        # add hot items
-        if hot:
-            for hot_item in root.findall(".//hot/item"):
-                user.add_hot_item(
-                    {"id": int(hot_item.attrib["id"]), "name": hot_item.attrib["name"]}
-                )
+        user = create_user_from_xml(xml_root)
 
         if not buddies and not guilds:
             return user
 
-        total_buddies = 0
-        total_guilds = 0
-
-        buddies_ = root.find("buddies")
-        if buddies_ is not None:
-            total_buddies = int(buddies_.attrib["total"])
-            if total_buddies > 0:
-                # add the buddies from the first page
-                for buddy in buddies_.findall(".//buddy"):
-                    user.add_buddy(
-                        {"name": buddy.attrib["name"], "id": buddy.attrib["id"]}
-                    )
-
-        guilds_ = root.find("guilds")
-        if guilds_ is not None:
-            total_guilds = int(guilds_.attrib["total"])
-            if total_guilds > 0:
-                # add the guilds from the first page
-                for guild in guilds_.findall(".//guild"):
-                    user.add_guild(
-                        {"name": guild.attrib["name"], "id": guild.attrib["id"]}
-                    )
-
-        # It seems that the BGG API can return more results than what's specified in the documentation (they say
-        # page size is 100, but for an user with 114 friends, all buddies are there on the first page).
-        # Therefore, we'll keep fetching pages until we reach the number of items we're expecting or we don't get
-        # any more data
-
-        max_items_to_fetch = max(total_buddies, total_guilds)
-
-        try:
-            call_progress_cb(
-                progress, max(user.total_buddies, user.total_guilds), max_items_to_fetch
-            )
-        except:
+        # If there's nothin more left to fetch (buddies or guilds), return
+        if len(user.buddies) >= user.total_buddies and len(user.guilds) >= user.total_guilds:
             return user
 
+        # start paginating and keep adding until there's no change left
         page = 2
-        while max(user.total_buddies, user.total_guilds) < max_items_to_fetch:
-            added_buddy = False
-            added_guild = False
+
+        while True:
+            log.debug(f"fetching page {page} of buddies/guilds for user '{name}'")
+
             params["page"] = page
-            root = self._request_and_parse_xml(
+            xml_root = self._request_and_parse_xml(
                 self._user_api_url,
                 params=params,
             )
 
-            for buddy in root.findall(".//buddy"):
-                user.add_buddy({"name": buddy.attrib["name"], "id": buddy.attrib["id"]})
-                added_buddy = True
-
-            for guild in root.findall(".//guild"):
-                user.add_guild({"name": guild.attrib["name"], "id": guild.attrib["id"]})
-                added_guild = True
-
-            try:
-                call_progress_cb(
-                    progress,
-                    max(user.total_buddies, user.total_guilds),
-                    max_items_to_fetch,
-                )
-            except:
+            user, added_something = add_user_buddies_and_guilds_from_xml(user, xml_root)
+            if not added_something:
                 break
 
             page += 1
 
-            if not added_buddy and not added_guild:
-                log.debug(
-                    "didn't add any buddy/guild after fetching page {}, stopping here".format(
-                        page
-                    )
-                )
-                break
-
         return user
 
+            # FIXME: preserve callbacks ? allow them to cancel ?
+            # try:
+            #     call_progress_cb(
+            #         progress,
+            #         max(user.total_buddies, user.total_guilds),
+            #         max_items_to_fetch,
+            #     )
+            # except:
+            #     break
+
+    @validate_arguments
     def plays(
         self,
         name: Optional[str] = None,

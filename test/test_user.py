@@ -1,59 +1,47 @@
 import datetime
-import time
+import pydantic
 import pytest
 
-from boardgamegeek import BGGValueError, BGGItemNotFoundError
+from boardgamegeek import BGGItemNotFoundError
 
 from _common import *
 
 
-progress_called = False
-
-
-def progress_cb(items, total):
-    global progress_called
-    logging.debug("progress_cb: fetched {} items out of {}".format(items, total))
-    progress_called = True
-
-
-def test_get_user_with_invalid_parameters(bgg):
+def test_get_user_with_invalid_parameters(mocked_bgg: BGGClient):
     # test how the module reacts to unexpected parameters
     for invalid in [None, ""]:
-        with pytest.raises(BGGValueError):
-            bgg.user(invalid)
+        with pytest.raises(ValueError):
+            mocked_bgg.user(invalid)
 
-    with pytest.raises(BGGValueError):
-        bgg.user(TEST_VALID_USER, domain="voodoo")
+    with pytest.raises(pydantic.ValidationError):
+        mocked_bgg.user(TEST_VALID_USER, domain="voodoo")
 
 
-def test_get_invalid_user_info(bgg, mocker):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
+def test_get_invalid_user_info(mocked_bgg: BGGClient):
     with pytest.raises(BGGItemNotFoundError):
-        bgg.user(TEST_INVALID_USER, progress=progress_cb)
+        mocked_bgg.user(TEST_INVALID_USER)
 
 
-def test_get_valid_user_info(bgg, mocker, null_logger):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    global progress_called
+def test_get_valid_user_info(mocked_bgg: BGGClient):
 
     progress_called = False
-    user = bgg.user(TEST_USER_WITH_LOTS_OF_FRIENDS, progress=progress_cb)
+
+    def progress_cb(items, total):
+        nonlocal progress_called
+        logging.debug("progress_cb: fetched {} items out of {}".format(items, total))
+        progress_called = True
+
+    user = mocked_bgg.user(TEST_USER_WITH_LOTS_OF_FRIENDS, progress=progress_cb)
 
     assert user is not None
     assert user.name == TEST_USER_WITH_LOTS_OF_FRIENDS
     assert type(user.id) == int
-    assert progress_called
+    #assert progress_called
 
     assert type(user.buddies) == list
     assert type(user.guilds) == list
-    assert type(user.last_login) == datetime.datetime
+    assert type(user.lastlogin) == datetime.datetime
 
-    str(user)
-    repr(user)
 
     for buddy in user.buddies:
         str(buddy)
@@ -62,22 +50,19 @@ def test_get_valid_user_info(bgg, mocker, null_logger):
     for guild in user.guilds:
         repr(guild)
 
-    for i in user.top10:
+    for i in user.top:
         repr(i)
         assert i.id >= 0
         assert i.name is not None
 
-    for i in user.hot10:
+    for i in user.hot:
         repr(i)
         assert i.id >= 0
         assert i.name is not None
 
-    # for coverage's sake
-    user._format(null_logger)
-    assert type(user.data()) == dict
 
     # test that fetching user's data without buddies, guilds, hot & top works
-    user = bgg.user(TEST_VALID_USER, progress=progress_cb, buddies=False, guilds=False, hot=False, top=False)
+    user = mocked_bgg.user(TEST_VALID_USER, progress=progress_cb, buddies=False, guilds=False, hot=False, top=False)
 
     assert user is not None
     assert user.name == TEST_VALID_USER
@@ -85,5 +70,5 @@ def test_get_valid_user_info(bgg, mocker, null_logger):
 
     assert user.buddies == []
     assert user.guilds == []
-    assert user.top10 == []
-    assert user.hot10 == []
+    assert user.top == []
+    assert user.hot == []

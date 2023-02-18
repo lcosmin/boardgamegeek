@@ -1,3 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?><user id="818216" name="fagentu007" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
-										<firstname value="cos" />			<lastname value="min" />			<avatarlink value="https://cf.geekdo-static.com/avatars/avatar_id79352.png" />			<yearregistered value="2014" />			<lastlogin value="2023-02-01" />			<stateorprovince value="" />			<country value="Romania" />			<webaddress value="" />			<xboxaccount value="" />			<wiiaccount value="" />			<psnaccount value="" />			<battlenetaccount value="" />			<steamaccount value="" />			<traderating value="0" />	
-				</user>
+<?xml version="1.0" encoding="utf-8"?>
+<user id="818216" name="fagentu007" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+	<firstname value="cos" />
+	<lastname value="min" />
+	<avatarlink value="https://cf.geekdo-static.com/avatars/avatar_id79352.png" />
+	<yearregistered value="2014" />
+	<lastlogin value="2023-02-01" />
+	<stateorprovince value="" />
+	<country value="Romania" />
+	<webaddress value="" />
+	<xboxaccount value="" />
+	<wiiaccount value="" />
+	<psnaccount value="" />
+	<battlenetaccount value="" />
+	<steamaccount value="" />
+	<traderating value="0" />
+</user>
