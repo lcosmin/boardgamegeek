@@ -9,7 +9,6 @@ from .client import MemoryCachedLimiterSession
 # import xml.etree.ElementTree as ET
 
 from .api import BGGCommon
-from .api import BGGValueError
 from .loaders import create_geeklist_from_xml, add_geeklist_items_from_xml
 
 log = logging.getLogger("boardgamegeek.legacy_api")
@@ -41,7 +40,7 @@ class BGGClientLegacy(BGGCommon):
     def geeklist(self, listid, comments=False):
         # Parameter validation
         if not listid:
-            raise BGGValueError("List Id must be specified")
+            raise ValueError("List Id must be specified")
         log.debug("retrieving list {}".format(listid))
 
         params = {}

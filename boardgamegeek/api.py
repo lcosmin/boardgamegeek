@@ -26,7 +26,7 @@ from requests.adapters import Retry, HTTPAdapter
 from .objects.user import User
 from .objects.search import SearchResult
 
-from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError, BGGValueError
+from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
 from .utils import xml_subelement_attr
 
 from .client import MemoryCachedLimiterSession
@@ -212,7 +212,6 @@ class BGGClient(BGGCommon):
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
 
 
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGItemNotFoundError` if the game hasn't been found
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the API response was invalid or couldn't be parsed
@@ -220,7 +219,7 @@ class BGGClient(BGGCommon):
         """
 
         if not name:
-            raise BGGValueError("invalid 'name'")
+            raise ValueError("invalid 'name'")
 
         log.debug("getting game id for '{}'".format(name))
         res = self.search(name, search_type=[BGGRestrictSearchResultsTo.BOARD_GAME], exact=True)
@@ -253,14 +252,9 @@ class BGGClient(BGGCommon):
             progress (Optional[Callable], optional): _description_. Defaults to None.
             members (bool, optional): _description_. Defaults to True.
 
-        Raises:
-            BGGValueError: _description_
-
         Returns:
             Guild: _description_
-        """        """
         """
-
         # """
         # Retrieves details about a guild
 
@@ -270,16 +264,13 @@ class BGGClient(BGGCommon):
         # :return: ``Guild`` object containing the data
         # :return: ``None`` if the information couldn't be retrieved
         # :rtype: :py:class:`boardgamegeek.guild.Guild`
-        # :raises: :py:exc:`BGGValueError` in case of an invalid parameter(s)
         # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
         # :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
         # """
 
-        try:
-            guild_id = int(guild_id)
-        except:
-            raise BGGValueError("invalid guild id")
+        if guild_id < 0:
+            raise ValueError("invalid guild id")
 
         xml_root = self._request_and_parse_xml(
             self._guild_api_url,
@@ -348,7 +339,6 @@ class BGGClient(BGGCommon):
         :return: ``None`` if the user couldn't be found
 
         :raises: `ValueError` in case of invalid parameters
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGItemNotFoundError` if the user wasn't found
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
@@ -356,7 +346,7 @@ class BGGClient(BGGCommon):
         """
 
         if not name:
-            raise BGGValueError("no user name specified")
+            raise ValueError("invalid user name specified")
 
         params = {
             "name": name,
@@ -518,17 +508,16 @@ class BGGClient(BGGCommon):
         :return: object containing all the plays
         :rtype: :py:class:`boardgamegeek.plays.Plays`
         :return: ``None`` if the user/game couldn't be found
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
 
         """
         if not name and not game_id:
-            raise BGGValueError("no user name or game specified")
+            raise ValueError("no user name or game specified")
 
         if name and game_id:
-            raise BGGValueError("can't retrieve by user and by game at the same time")
+            raise ValueError("can't retrieve by user and by game at the same time")
 
 
         params: Dict[str, Union[str, int]] = {"subtype": subtype.value}
@@ -537,22 +526,8 @@ class BGGClient(BGGCommon):
             params["username"] = name
             game_id = None
         elif game_id is not None:
-            try:
-                params["id"] = game_id
-            except ValueError:
-                raise BGGValueError("invalid game id")
 
-        if min_date:
-            try:
-                params["mindate"] = min_date.isoformat()
-            except AttributeError:
-                raise BGGValueError("mindate must be a datetime.date object")
 
-        if max_date:
-            try:
-                params["maxdate"] = max_date.isoformat()
-            except AttributeError:
-                raise BGGValueError("maxdate must be a datetime.date object")
 
         xml_root = self._request_and_parse_xml(
             self._plays_api_url,
@@ -602,14 +577,13 @@ class BGGClient(BGGCommon):
         :rtype: :py:class:`boardgamegeek.hotitems.HotItems`
         :return: ``None`` in case the hot items couldn't be retrieved
 
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after
                   a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
         """
         if item_type not in HOT_ITEM_CHOICES:
-            raise BGGValueError("invalid type specified")
+            raise ValueError("invalid type specified")
 
         params = {"type": item_type}
 
@@ -690,7 +664,6 @@ class BGGClient(BGGCommon):
         :rtype: :py:class:`boardgamegeek.collection.Collection`
         :return: ``None`` if user not found
 
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
@@ -699,13 +672,13 @@ class BGGClient(BGGCommon):
         # Parameter validation
 
         if not user_name:
-            raise BGGValueError("no user name specified")
+            raise ValueError("no user name specified")
 
         params = {"username": user_name, "subtype": subtype.value, "stats": 1}
 
         if exclude_subtype is not None:
             if subtype == exclude_subtype:
-                raise BGGValueError("incompatible 'subtype' and 'exclude_subtype'")
+                raise ValueError("incompatible 'subtype' and 'exclude_subtype'")
 
             params["excludesubtype"] = exclude_subtype.value
 
@@ -733,7 +706,7 @@ class BGGClient(BGGCommon):
             if 1 <= wishlist_prio <= 5:
                 params["wishlishpriority"] = wishlist_prio
             else:
-                raise BGGValueError("invalid 'wishlist_prio'")
+                raise ValueError("invalid 'wishlist_prio'")
 
         if want_to_play is not None:
             params["wanttoplay"] = int(want_to_play)
@@ -754,25 +727,25 @@ class BGGClient(BGGCommon):
             if 1.0 <= min_rating <= 10.0:
                 params["minrating"] = min_rating
             else:
-                raise BGGValueError("invalid 'min_rating'")
+                raise ValueError("invalid 'min_rating', must be between 1.0 and 10.0")
 
         if rating is not None:
             if 1.0 <= rating <= 10.0:
                 params["rating"] = rating
             else:
-                raise BGGValueError("invalid 'rating'")
+                raise ValueError("invalid 'rating', must be between 1.0 and 10.0")
 
         if min_bgg_rating is not None:
             if 1.0 <= min_bgg_rating <= 10.0:
                 params["minbggrating"] = min_bgg_rating
             else:
-                raise BGGValueError("invalid 'bgg_min_rating'")
+                raise ValueError("invalid 'bgg_min_rating', must be between 1.0 and 10.0")
 
         if bgg_rating is not None:
             if 1.0 <= bgg_rating <= 10.0:
                 params["bggrating"] = bgg_rating
             else:
-                raise BGGValueError("invalid 'bgg_rating'")
+                raise ValueError("invalid 'bgg_rating', must be between 1.0 and 10.0")
 
         if collection_id is not None:
             params["collid"] = collection_id
@@ -797,13 +770,12 @@ class BGGClient(BGGCommon):
         :return: list of ``SearchResult``
         :rtype: list of :py:class:`boardgamegeek.search.SearchResult`
 
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGValueError` in case of invalid parameter(s)
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the API response was invalid or couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
         """
         if not query:
-            raise BGGValueError("invalid query string")
+            raise ValueError("invalid query string")
 
         if search_type is None:
             search_type = [BGGRestrictSearchResultsTo.BOARD_GAME]
@@ -817,7 +789,7 @@ class BGGClient(BGGCommon):
                 BGGRestrictSearchResultsTo.BOARD_GAME,
                 BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION,
             ]:
-                raise BGGValueError("invalid search type: {}".format(search_type))
+                raise ValueError("invalid search type: {}".format(search_type))
 
         params["type"] = ",".join(s.value for s in search_type)
 

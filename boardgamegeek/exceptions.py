@@ -10,12 +10,6 @@
 .. moduleauthor:: Cosmin Luță <q4break@gmail.com>
 """
 
-
-class BGGValueError(ValueError):
-    """ invalid parameters """
-    pass
-
-
 class BGGError(Exception):
     pass
 

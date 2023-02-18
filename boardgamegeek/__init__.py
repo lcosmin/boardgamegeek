@@ -9,7 +9,7 @@
 
 from .api import BGGClient, BGGRestrictPlaysTo, BGGRestrictSearchResultsTo, BGGRestrictCollectionTo
 from .legacy_api import BGGClientLegacy
-from .exceptions import BGGError, BGGApiError, BGGApiTimeoutError, BGGValueError, BGGItemNotFoundError
+from .exceptions import BGGError, BGGApiError, BGGApiTimeoutError, BGGItemNotFoundError
 
 from .client import LimiterSession, MemoryCachedLimiterSession, SQLiteCachedLimiterSession
 
@@ -21,7 +21,7 @@ __version__ = version("boardgamegeek")
 
 
 __all__ = ["BGGClient", "BGGChoose", "BGGRestrictSearchResultsTo", "BGGRestrictPlaysTo", "BGGRestrictDomainTo",
-           "BGGRestrictCollectionTo", "BGGError", "BGGValueError", "BGGApiError",
+           "BGGRestrictCollectionTo", "BGGError", "BGGApiError",
            "BGGApiTimeoutError", "BGGItemNotFoundError",
            "LimiterSession", "MemoryCachedLimiterSession", "SQLiteCachedLimiterSession"]
 __all__.extend(["BGGClientLegacy"])
