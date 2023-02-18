@@ -80,6 +80,13 @@ class Collection(BaseModel):
     #     for item in self._items:
     #         yield item
 
-    @property
-    def totalitems(self) -> int:
+    # @property
+    # def totalitems(self) -> int:
+    #     return len(self.items)
+
+    def __len__(self) -> int:
         return len(self.items)
+
+
+    def __iter__(self):
+        return iter(self.items)

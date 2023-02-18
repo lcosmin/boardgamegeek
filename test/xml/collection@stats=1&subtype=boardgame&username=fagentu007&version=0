@@ -1,0 +1,1160 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<items totalitems="42" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse"
+	pubdate="Wed, 15 Feb 2023 17:55:33 +0000">
+	<item objecttype="thing" objectid="147253" subtype="boardgame" collid="34947664">
+		<name sortindex="5">The Ancient World</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/-trgBZRA5P4kk86FQuuI-A__original/img/u6MQJUERFyUq8Bhs8f-PKY-f0Gs=/0x0/filters:format(jpeg)/pic1951629.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/-trgBZRA5P4kk86FQuuI-A__thumb/img/OMIhsFac59AYy7QyiDbsVgFxQHs=/fit-in/200x150/filters:strip_icc()/pic1951629.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="90" maxplaytime="90" playingtime="90"
+			numowned="3235">
+			<rating value="N/A">
+				<usersrated value="2162" />
+				<average value="6.99162" />
+				<bayesaverage value="6.28549" />
+				<stddev value="1.22911" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="1631" bayesaverage="6.28549" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="847" bayesaverage="6.41046" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2016-05-31 22:30:02" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="171623" subtype="boardgame" collid="31205452">
+		<name sortindex="5">Auf den Spuren von Marco Polo</name>
+		<originalname>The Voyages of Marco Polo</originalname>
+		<yearpublished>2015</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/OaCgkutcggMzldgJJQ1pSg__original/img/5GzZ_L0lFG9XhbcjHZOr2ij3U-o=/0x0/filters:format(png)/pic2391452.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/OaCgkutcggMzldgJJQ1pSg__thumb/img/WP80PDlwb_kgpeGYcpUpR-HTEvU=/fit-in/200x150/filters:strip_icc()/pic2391452.png</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="40" maxplaytime="100" playingtime="100"
+			numowned="25606">
+			<rating value="9">
+				<usersrated value="23448" />
+				<average value="7.80844" />
+				<bayesaverage value="7.60848" />
+				<stddev value="1.26472" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="82" bayesaverage="7.60848" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="64" bayesaverage="7.63987" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-07 05:14:20" />
+		<numplays>2</numplays>
+		<version>
+		</version>
+	</item>
+	<item objecttype="thing" objectid="34219" subtype="boardgame" collid="24203808">
+		<name sortindex="1">Biblios</name>
+		<yearpublished>2007</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/w9pHmbMbHEFYtuOUcWcruA__original/img/jOmzNb1JROlzeqEmCDScX_IkHVU=/0x0/filters:format(jpeg)/pic759154.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/w9pHmbMbHEFYtuOUcWcruA__thumb/img/BYid-ptJy9xNI_kK3IDWOGLWJVM=/fit-in/200x150/filters:strip_icc()/pic759154.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="30" maxplaytime="30" playingtime="30"
+			numowned="21259">
+			<rating value="6">
+				<usersrated value="16915" />
+				<average value="7.20058" />
+				<bayesaverage value="7.01464" />
+				<stddev value="1.18151" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="420" bayesaverage="7.01464" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="294" bayesaverage="7.0439" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="89" bayesaverage="7.0633" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-31 07:58:19" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="127060" subtype="boardgame" collid="23891368">
+		<name sortindex="1">Bora Bora</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/9YEjZIVdWVcUVWC7o8aKsQ__original/img/FmxZfRUytUU35lwbNkTetKJT6YM=/0x0/filters:format(jpeg)/pic1542342.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/9YEjZIVdWVcUVWC7o8aKsQ__thumb/img/DvUZLxCdQsrU6uMqXnLU-ksIEJs=/fit-in/200x150/filters:strip_icc()/pic1542342.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="60" maxplaytime="120" playingtime="120"
+			numowned="12480">
+			<rating value="N/A">
+				<usersrated value="9820" />
+				<average value="7.56361" />
+				<bayesaverage value="7.21866" />
+				<stddev value="1.33359" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="253" bayesaverage="7.21866" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="167" bayesaverage="7.30031" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="1" wishlistpriority="4" preordered="0" lastmodified="2014-07-03 07:25:52" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="153938" subtype="boardgame" collid="24200463">
+		<name sortindex="1">Camel Up</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/1ph2jVOD1MudR1fK1nkwwA__original/img/73QLoWe-ejV9mijfd7HWZwns51A=/0x0/filters:format(png)/pic2031446.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/1ph2jVOD1MudR1fK1nkwwA__thumb/img/TVCsLhF3KMZkFs6oLJkS37njE_s=/fit-in/200x150/filters:strip_icc()/pic2031446.png</thumbnail>
+		<stats minplayers="2" maxplayers="8" minplaytime="20" maxplaytime="30" playingtime="30"
+			numowned="32541">
+			<rating value="6">
+				<usersrated value="25620" />
+				<average value="7.0433" />
+				<bayesaverage value="6.90083" />
+				<stddev value="1.23606" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="534" bayesaverage="6.90083" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="141" bayesaverage="6.92388" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-30 23:27:51" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="84876" subtype="boardgame" collid="23892718">
+		<name sortindex="5">The Castles of Burgundy</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/5CFwjd8zTcGYVUnkXh04hw__original/img/N8btACZrnEYK1amBNk26VBdcGwc=/0x0/filters:format(jpeg)/pic1176894.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/5CFwjd8zTcGYVUnkXh04hw__thumb/img/0AG_6zsfYQjqlUHG0-_8lcjp8rc=/fit-in/200x150/filters:strip_icc()/pic1176894.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="30" maxplaytime="90" playingtime="90"
+			numowned="72728">
+			<rating value="N/A">
+				<usersrated value="56216" />
+				<average value="8.1286" />
+				<bayesaverage value="8.00566" />
+				<stddev value="1.23777" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="17" bayesaverage="8.00566" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="16" bayesaverage="8.00414" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-11-16 07:16:42" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="13" subtype="boardgame" collid="23947395">
+		<name sortindex="1">CATAN</name>
+		<yearpublished>1995</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/W3Bsga_uLP9kO91gZ7H8yw__original/img/xV7oisd3RQ8R-k18cdWAYthHXsA=/0x0/filters:format(jpeg)/pic2419375.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/W3Bsga_uLP9kO91gZ7H8yw__thumb/img/8a9HeqFydO7Uun_le9bXWPnidcA=/fit-in/200x150/filters:strip_icc()/pic2419375.jpg</thumbnail>
+		<stats minplayers="3" maxplayers="4" minplaytime="60" maxplaytime="120" playingtime="120"
+			numowned="186345">
+			<rating value="3">
+				<usersrated value="117261" />
+				<average value="7.11248" />
+				<bayesaverage value="6.9418" />
+				<stddev value="1.48683" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="485" bayesaverage="6.9418" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="458" bayesaverage="6.81503" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="153" bayesaverage="6.88633" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2016-01-04 05:09:11" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="102794" subtype="boardgame" collid="23890775">
+		<name sortindex="1">Caverna: The Cave Farmers</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/rz22tqa5PCYvK9oDjIbvxg__original/img/h9il8XnFB0iqHNHsNTPNGxJZWdM=/0x0/filters:format(jpeg)/pic1790789.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/rz22tqa5PCYvK9oDjIbvxg__thumb/img/3Ae-ieYpDv6w0vuNsGjOmXdcCrU=/fit-in/200x150/filters:strip_icc()/pic1790789.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="7" minplaytime="30" maxplaytime="210" playingtime="210"
+			numowned="41363">
+			<rating value="9.5">
+				<usersrated value="32174" />
+				<average value="7.97793" />
+				<bayesaverage value="7.7977" />
+				<stddev value="1.33883" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="41" bayesaverage="7.7977" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="40" bayesaverage="7.81414" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-01-20 10:29:40" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="171" subtype="boardgame" collid="23947408">
+		<name sortindex="1">Chess</name>
+		<yearpublished>1475</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/0-DjGBOko6RV8zg5ejhYIg__original/img/0pn_QgMuWaIJb2Q7aZNfORse0_o=/0x0/filters:format(jpeg)/pic260745.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/0-DjGBOko6RV8zg5ejhYIg__thumb/img/kjtoinSrkYV0HZleXMxkJzZwS8k=/fit-in/200x150/filters:strip_icc()/pic260745.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="2" numowned="48265">
+			<rating value="4">
+				<usersrated value="33617" />
+				<average value="7.17905" />
+				<bayesaverage value="6.99051" />
+				<stddev value="1.84144" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="434" bayesaverage="6.99051" />
+					<rank type="family" id="4666" name="abstracts" friendlyname="Abstract Game Rank"
+						value="48" bayesaverage="6.80578" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-08 04:00:02" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="178900" subtype="boardgame" collid="58934062">
+		<name sortindex="1">Codenames</name>
+		<yearpublished>2015</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/F_KDEu0GjdClml8N7c8Imw__original/img/gcX_EfjsRpB5fI4Ug4XV73G4jGI=/0x0/filters:format(jpeg)/pic2582929.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/F_KDEu0GjdClml8N7c8Imw__thumb/img/yl8iXxSNwguMeg3KkmfFO9SMVVc=/fit-in/200x150/filters:strip_icc()/pic2582929.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="8" minplaytime="15" maxplaytime="15" playingtime="15"
+			numowned="136077">
+			<rating value="N/A">
+				<usersrated value="82788" />
+				<average value="7.56824" />
+				<bayesaverage value="7.47693" />
+				<stddev value="1.30015" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="116" bayesaverage="7.47693" />
+					<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank"
+						value="3" bayesaverage="7.49776" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2019-03-06 08:20:24" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="141423" subtype="boardgame" collid="31321202">
+		<name sortindex="1">Dead Men Tell No Tales</name>
+		<yearpublished>2015</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/_pEgLxT-NQ3O1JR0MQYe8g__original/img/sFzIGhDs41kbycvIKcDFhHjykCk=/0x0/filters:format(png)/pic6314060.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/_pEgLxT-NQ3O1JR0MQYe8g__thumb/img/5Vd23VAJjQ2unZrtFdDbbVzF0Xw=/fit-in/200x150/filters:strip_icc()/pic6314060.png</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="60" maxplaytime="75" playingtime="75"
+			numowned="7086">
+			<rating value="N/A">
+				<usersrated value="3554" />
+				<average value="7.12485" />
+				<bayesaverage value="6.51905" />
+				<stddev value="1.26503" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="1107" bayesaverage="6.51905" />
+					<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank"
+						value="243" bayesaverage="6.71249" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="655" bayesaverage="6.59506" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="1" wishlistpriority="3" preordered="0" lastmodified="2015-11-15 15:53:56" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="72125" subtype="boardgame" collid="21797159">
+		<name sortindex="1">Eclipse</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/cnFppsVNOSTJ-W3APQFuTg__original/img/AbcjscBi-x3tVrsJsBhXq2RxLbc=/0x0/filters:format(jpeg)/pic1974056.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/cnFppsVNOSTJ-W3APQFuTg__thumb/img/X8XQO2_mRl7HRSzzOEgoKrWulj4=/fit-in/200x150/filters:strip_icc()/pic1974056.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="6" minplaytime="60" maxplaytime="180" playingtime="180"
+			numowned="27511">
+			<rating value="N/A">
+				<usersrated value="27658" />
+				<average value="7.85157" />
+				<bayesaverage value="7.6489" />
+				<stddev value="1.49917" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="70" bayesaverage="7.6489" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="61" bayesaverage="7.65798" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="1" wishlistpriority="4" preordered="0" lastmodified="2014-01-07 15:44:10" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="146021" subtype="boardgame" collid="21843402">
+		<name sortindex="1">Eldritch Horror</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/oxdsZKIX5_3ovDo38EIaeg__original/img/vxK08kQAEn5qPbejK2CUTyWOsig=/0x0/filters:format(jpeg)/pic1872452.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/oxdsZKIX5_3ovDo38EIaeg__thumb/img/I1oCwOcGxAOVx2VE2LcXuKWoLvY=/fit-in/200x150/filters:strip_icc()/pic1872452.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="8" minplaytime="120" maxplaytime="240" playingtime="240"
+			numowned="50904">
+			<rating value="9.5">
+				<usersrated value="34090" />
+				<average value="7.76148" />
+				<bayesaverage value="7.52668" />
+				<stddev value="1.53509" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="102" bayesaverage="7.52668" />
+					<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank"
+						value="33" bayesaverage="7.52612" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-06-28 15:10:07" />
+		<numplays>2</numplays>
+	</item>
+	<item objecttype="thing" objectid="154203" subtype="boardgame" collid="34947688">
+		<name sortindex="1">Imperial Settlers</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/pRwsvyfsRJ-lWWwVJCdXNg__original/img/Cw8O-7dOaO1sZRy95QGImdSm7p8=/0x0/filters:format(jpeg)/pic2871265.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/pRwsvyfsRJ-lWWwVJCdXNg__thumb/img/-b7sYBaUVxdZ_a33QRfvJY2ccAk=/fit-in/200x150/filters:strip_icc()/pic2871265.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="4" minplaytime="45" maxplaytime="90" playingtime="90"
+			numowned="31518">
+			<rating value="7">
+				<usersrated value="23403" />
+				<average value="7.34327" />
+				<bayesaverage value="7.17003" />
+				<stddev value="1.30777" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="279" bayesaverage="7.17003" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="214" bayesaverage="7.1837" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2016-06-03 08:48:33" />
+		<numplays>0</numplays>
+		<comment>The fonts and icons on the cards are a bit too small to read comfortably; overall,
+			it feels like a cheap print.</comment>
+	</item>
+	<item objecttype="thing" objectid="148949" subtype="boardgame" collid="24200472">
+		<name sortindex="1">Istanbul</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__original/img/pHIJibqf-DmlOQD3CfT_rAjGmc0=/0x0/filters:format(jpeg)/pic1885326.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__thumb/img/Vzpg3sdeAbCy0IxSAoh1aH9nvDE=/fit-in/200x150/filters:strip_icc()/pic1885326.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="40" maxplaytime="60" playingtime="60"
+			numowned="34513">
+			<rating value="7">
+				<usersrated value="29344" />
+				<average value="7.55398" />
+				<bayesaverage value="7.40304" />
+				<stddev value="1.14322" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="148" bayesaverage="7.40304" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="122" bayesaverage="7.41538" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="21" bayesaverage="7.44013" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-30 23:56:17" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="54043" subtype="boardgame" collid="24275652">
+		<name sortindex="1">Jaipur</name>
+		<yearpublished>2009</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__original/img/zUnAdsgt4dCxvtoRDc_9DHbic0M=/0x0/filters:format(jpeg)/pic5100947.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/_LTujSe_o16nvjDC-J0seA__thumb/img/82vhODfpxIT03BzW4NkisJ5Unzs=/fit-in/200x150/filters:strip_icc()/pic5100947.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="2" minplaytime="30" maxplaytime="30" playingtime="30"
+			numowned="71086">
+			<rating value="6">
+				<usersrated value="46254" />
+				<average value="7.49527" />
+				<bayesaverage value="7.38133" />
+				<stddev value="1.10014" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="158" bayesaverage="7.38133" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="27" bayesaverage="7.39865" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-01-14 02:13:06" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="2452" subtype="boardgame" collid="24394016">
+		<name sortindex="1">Jenga</name>
+		<yearpublished>1983</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/YH5C06snaoJtDqKjwMROPw__original/img/gB1mfMGbSkXgYxU5FA4QWForCZk=/0x0/filters:format(jpeg)/pic5140451.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/YH5C06snaoJtDqKjwMROPw__thumb/img/cSHIiN_mZQEqKMI1G7qRbTMp4nk=/fit-in/200x150/filters:strip_icc()/pic5140451.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="8" minplaytime="20" maxplaytime="20" playingtime="20"
+			numowned="26197">
+			<rating value="6">
+				<usersrated value="14001" />
+				<average value="5.63238" />
+				<bayesaverage value="5.56162" />
+				<stddev value="1.46006" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="10020" bayesaverage="5.56162" />
+					<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank"
+						value="724" bayesaverage="5.44238" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-08-15 02:59:10" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="97842" subtype="boardgame" collid="31382712">
+		<name sortindex="1">Last Will</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/lJ-yg0oUpHLWI6If6Q-JbA__original/img/c14HvRB3EME-flsZmQRIaJa3Nj4=/0x0/filters:format(jpeg)/pic2442432.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/lJ-yg0oUpHLWI6If6Q-JbA__thumb/img/mq1zlPHslpjaHqfXlJY_H-ZNF7Q=/fit-in/200x150/filters:strip_icc()/pic2442432.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="45" maxplaytime="75" playingtime="75"
+			numowned="11569">
+			<rating value="N/A">
+				<usersrated value="9958" />
+				<average value="7.17225" />
+				<bayesaverage value="6.90193" />
+				<stddev value="1.17384" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="532" bayesaverage="6.90193" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="344" bayesaverage="6.96279" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-02 14:08:19" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="119781" subtype="boardgame" collid="23890282">
+		<name sortindex="1">Legacy: Gears of Time</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/cQyPQ7dDhlHwbQSHOVRRQg__original/img/IE_NcUQAAUc49I6ayOjjG9FsYho=/0x0/filters:format(png)/pic1315362.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/cQyPQ7dDhlHwbQSHOVRRQg__thumb/img/C_-qeqs922m6KVYK_IPQKRt2F0k=/fit-in/200x150/filters:strip_icc()/pic1315362.png</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="60" maxplaytime="60" playingtime="60"
+			numowned="1578">
+			<rating value="7">
+				<usersrated value="979" />
+				<average value="6.96403" />
+				<bayesaverage value="5.99966" />
+				<stddev value="1.31355" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="2705" bayesaverage="5.99966" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="1205" bayesaverage="6.12577" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-11-12 09:24:50" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="140620" subtype="boardgame" collid="31376104">
+		<name sortindex="1">Lewis &amp; Clark: The Expedition</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/IiJ1JK6AjlSCKsC8U_DqMw__original/img/4W8ffc5xOvC6sl660XMGCBqkzJ8=/0x0/filters:format(jpeg)/pic5375937.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/IiJ1JK6AjlSCKsC8U_DqMw__thumb/img/sRsfWxhyB9hPjkFVSE1y_W_AiP8=/fit-in/200x150/filters:strip_icc()/pic5375937.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="5" minplaytime="120" maxplaytime="120" playingtime="120"
+			numowned="18062">
+			<rating value="N/A">
+				<usersrated value="14802" />
+				<average value="7.46286" />
+				<bayesaverage value="7.22353" />
+				<stddev value="1.29745" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="251" bayesaverage="7.22353" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="179" bayesaverage="7.27168" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-11 08:16:26" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="110327" subtype="boardgame" collid="21843399">
+		<name sortindex="1">Lords of Waterdeep</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/-hk8f8iGk_DyWyMrfiPBkg__original/img/GWNOhno3y7g0XE00VacKaRxoczk=/0x0/filters:format(jpeg)/pic1116080.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/-hk8f8iGk_DyWyMrfiPBkg__thumb/img/dBqYOO8uLXAumxUGuYtuiRGQ1Y8=/fit-in/200x150/filters:strip_icc()/pic1116080.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="60" maxplaytime="120" playingtime="120"
+			numowned="64932">
+			<rating value="8">
+				<usersrated value="52160" />
+				<average value="7.74033" />
+				<bayesaverage value="7.60532" />
+				<stddev value="1.26844" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="83" bayesaverage="7.60532" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="77" bayesaverage="7.57589" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-08 04:00:37" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="134342" subtype="boardgame" collid="24555886">
+		<name sortindex="1">Lords of Waterdeep: Scoundrels of Skullport</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/ChZSk2MECGjo_WUjuKkfPw__original/img/66YlwLcR1HcfGjVBEKMPcjA7Ih4=/0x0/filters:format(jpeg)/pic1590236.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/ChZSk2MECGjo_WUjuKkfPw__thumb/img/f7adBspmKpTr-g3fq3Xz5BUgUXw=/fit-in/200x150/filters:strip_icc()/pic1590236.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="6" minplaytime="60" maxplaytime="60" playingtime="60"
+			numowned="31089">
+			<rating value="8">
+				<usersrated value="12906" />
+				<average value="8.21432" />
+				<bayesaverage value="7.83158" />
+				<stddev value="1.08083" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="Not Ranked" bayesaverage="7.83158" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.89089" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-01-05 09:35:57" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="312484" subtype="boardgame" collid="88775282">
+		<name sortindex="1">Lost Ruins of Arnak</name>
+		<yearpublished>2020</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__original/img/CXqwimJPonWy1oyXEMgPN_ZVmUI=/0x0/filters:format(jpeg)/pic5674958.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__thumb/img/J8SVmGOJXZGxNjkT3xYNQU7Haxg=/fit-in/200x150/filters:strip_icc()/pic5674958.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="4" minplaytime="30" maxplaytime="120" playingtime="120"
+			numowned="48466">
+			<rating value="N/A">
+				<usersrated value="31579" />
+				<average value="8.09048" />
+				<bayesaverage value="7.88583" />
+				<stddev value="1.21382" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="29" bayesaverage="7.88583" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="25" bayesaverage="7.88985" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="3" bayesaverage="7.92082" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="1"
+			wishlist="1" wishlistpriority="3" preordered="0" lastmodified="2021-12-20 04:20:30" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="129622" subtype="boardgame" collid="24681678">
+		<name sortindex="1">Love Letter</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__original/img/xIAzJY7rl-mtPStRZSqnTVsAr8Y=/0x0/filters:format(jpeg)/pic1401448.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__thumb/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="20" maxplaytime="20" playingtime="20"
+			numowned="104785">
+			<rating value="7">
+				<usersrated value="63647" />
+				<average value="7.22508" />
+				<bayesaverage value="7.13026" />
+				<stddev value="1.346" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="309" bayesaverage="7.13026" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="75" bayesaverage="7.12055" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2016-05-25 04:30:34" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="96848" subtype="boardgame" collid="21796612">
+		<name sortindex="1">Mage Knight Board Game</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__original/img/PDDH38Vf9NEB_4ODURxcJKNBfVQ=/0x0/filters:format(jpeg)/pic1083380.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__thumb/img/0bWDfnjzYebauQZrHmjyHkuUttI=/fit-in/200x150/filters:strip_icc()/pic1083380.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="4" minplaytime="60" maxplaytime="240" playingtime="240"
+			numowned="43513">
+			<rating value="7">
+				<usersrated value="31348" />
+				<average value="8.09117" />
+				<bayesaverage value="7.86546" />
+				<stddev value="1.62726" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="33" bayesaverage="7.86546" />
+					<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank"
+						value="15" bayesaverage="7.85347" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="32" bayesaverage="7.86346" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-09 03:34:49" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="181304" subtype="boardgame" collid="40918451">
+		<name sortindex="1">Mysterium</name>
+		<yearpublished>2015</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/wfeAiLK5n5hD1omhnlYLLA__original/img/uhvKoYDfAsLg-nMkjQcbSJTDFmU=/0x0/filters:format(jpeg)/pic2601683.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/wfeAiLK5n5hD1omhnlYLLA__thumb/img/NAl-NrSAmWvklSVr3hKrSwiszNA=/fit-in/200x150/filters:strip_icc()/pic2601683.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="7" minplaytime="42" maxplaytime="42" playingtime="42"
+			numowned="63883">
+			<rating value="N/A">
+				<usersrated value="39600" />
+				<average value="7.24757" />
+				<bayesaverage value="7.11074" />
+				<stddev value="1.38019" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="334" bayesaverage="7.11074" />
+					<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank"
+						value="112" bayesaverage="7.08804" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="82" bayesaverage="7.10417" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2017-03-02 06:54:26" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="164928" subtype="boardgame" collid="31329922">
+		<name sortindex="1">Orléans</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__original/img/Qn6vlBaTUaHNFsqohIUjd0EA4z0=/0x0/filters:format(jpeg)/pic6228507.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/nagl1li6kYt9elV9jbfVQw__thumb/img/ykeqdM_Naz4IiqOgyB1arzteOiU=/fit-in/200x150/filters:strip_icc()/pic6228507.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="90" maxplaytime="90" playingtime="90"
+			numowned="34812">
+			<rating value="N/A">
+				<usersrated value="28001" />
+				<average value="8.06727" />
+				<bayesaverage value="7.87976" />
+				<stddev value="1.1642" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="30" bayesaverage="7.87976" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="24" bayesaverage="7.9109" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="1" wishlistpriority="4" preordered="0" lastmodified="2015-11-16 05:39:34" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="30549" subtype="boardgame" collid="29012664">
+		<name sortindex="1">Pandemic</name>
+		<yearpublished>2008</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__original/img/IsrvRLpUV1TEyZsO5rC-btXaPz0=/0x0/filters:format(jpeg)/pic1534148.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__thumb/img/oqViRj6nVxK3m36NluTxU1PZkrk=/fit-in/200x150/filters:strip_icc()/pic1534148.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="45" maxplaytime="45" playingtime="45"
+			numowned="185715">
+			<rating value="8.8">
+				<usersrated value="117200" />
+				<average value="7.55919" />
+				<bayesaverage value="7.45489" />
+				<stddev value="1.33114" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="125" bayesaverage="7.45489" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="132" bayesaverage="7.37533" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="22" bayesaverage="7.43935" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-06-28 15:09:10" />
+		<numplays>11</numplays>
+	</item>
+	<item objecttype="thing" objectid="40849" subtype="boardgame" collid="31261959">
+		<name sortindex="1">Pandemic: On the Brink</name>
+		<yearpublished>2009</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/MOsfIJrEqkGMUlo09TL3rw__original/img/cJ2kOhpNeVakyUn4SfzD8kwO6n8=/0x0/filters:format(jpeg)/pic7014070.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/MOsfIJrEqkGMUlo09TL3rw__thumb/img/CSEB6i26tqktFOXyh2IgqtR8zpE=/fit-in/200x150/filters:strip_icc()/pic7014070.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="45" maxplaytime="45" playingtime="45"
+			numowned="48417">
+			<rating value="8">
+				<usersrated value="17312" />
+				<average value="8.0511" />
+				<bayesaverage value="7.75556" />
+				<stddev value="1.11202" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="Not Ranked" bayesaverage="7.75556" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.77059" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-07 05:13:41" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="155873" subtype="boardgame" collid="30765792">
+		<name sortindex="1">Power Grid Deluxe: Europe/North America</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/pTnv3lUWs4Knl3fqer0KnA__original/img/Sna_LGQ8KH3Zz6VjEAn-YQ-8yJw=/0x0/filters:format(jpeg)/pic2056160.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/pTnv3lUWs4Knl3fqer0KnA__thumb/img/lUr_hvOoCfzI9JvplDge3L1Edx4=/fit-in/200x150/filters:strip_icc()/pic2056160.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="6" minplaytime="120" maxplaytime="120" playingtime="120"
+			numowned="7018">
+			<rating value="8">
+				<usersrated value="4230" />
+				<average value="7.96421" />
+				<bayesaverage value="7.19022" />
+				<stddev value="1.26936" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="266" bayesaverage="7.19022" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="147" bayesaverage="7.3492" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-07 05:13:27" />
+		<numplays>8</numplays>
+	</item>
+	<item objecttype="thing" objectid="137776" subtype="boardgame" collid="24281042">
+		<name sortindex="1">Praetor</name>
+		<yearpublished>2014</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/lda6XfSeUyAF3vaqm_L2LQ__original/img/-mdqPjzQwV4xgOZEJaPDP97nbbw=/0x0/filters:format(png)/pic1963503.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/lda6XfSeUyAF3vaqm_L2LQ__thumb/img/kkOs_DVyCMMQwoQ_Z0kpTKr8s9Y=/fit-in/200x150/filters:strip_icc()/pic1963503.png</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="75" maxplaytime="75" playingtime="75"
+			numowned="2544">
+			<rating value="5">
+				<usersrated value="1370" />
+				<average value="6.54894" />
+				<bayesaverage value="5.92518" />
+				<stddev value="1.37931" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="3133" bayesaverage="5.92518" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="1376" bayesaverage="6.01631" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-08-06 14:51:06" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="28143" subtype="boardgame" collid="21820387">
+		<name sortindex="1">Race for the Galaxy</name>
+		<yearpublished>2007</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/-DOqixs8uwKUvvWPKI4f9w__original/img/Vh-DCkTPa8OU45LaJdUywwhiYqE=/0x0/filters:format(jpeg)/pic5261714.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/-DOqixs8uwKUvvWPKI4f9w__thumb/img/xLs-ldTPwaADbvzkOpF0sgWzwck=/fit-in/200x150/filters:strip_icc()/pic5261714.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="30" maxplaytime="60" playingtime="60"
+			numowned="64702">
+			<rating value="8.1">
+				<usersrated value="52266" />
+				<average value="7.75189" />
+				<bayesaverage value="7.64134" />
+				<stddev value="1.47219" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="73" bayesaverage="7.64134" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="63" bayesaverage="7.64216" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-07 05:13:33" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="121921" subtype="boardgame" collid="21815459">
+		<name sortindex="1">Robinson Crusoe: Adventures on the Cursed Island</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/FbFnaTx3aT5dM18K_bR_Pg__original/img/TB2dGHOnuUr54jQYIJZDIMilOJE=/0x0/filters:format(jpeg)/pic3165731.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/FbFnaTx3aT5dM18K_bR_Pg__thumb/img/K1ZUx-QNGg-Kkm2D9iUX4bL0-IM=/fit-in/200x150/filters:strip_icc()/pic3165731.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="4" minplaytime="60" maxplaytime="120" playingtime="120"
+			numowned="63900">
+			<rating value="9.5">
+				<usersrated value="40360" />
+				<average value="7.78219" />
+				<bayesaverage value="7.61123" />
+				<stddev value="1.43591" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="81" bayesaverage="7.61123" />
+					<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank"
+						value="26" bayesaverage="7.60075" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-11-09 23:57:28" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="144733" subtype="boardgame" collid="32076257">
+		<name sortindex="1">Russian Railroads</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/B0oEVgeqs4_rT8oyb1_Juw__original/img/EnBmUkDKSbcBusI6nVRczadYs0M=/0x0/filters:format(jpeg)/pic1772936.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/B0oEVgeqs4_rT8oyb1_Juw__thumb/img/oZkHYUMtcGVwg_gz6OjtuiD3vmU=/fit-in/200x150/filters:strip_icc()/pic1772936.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="90" maxplaytime="120" playingtime="120"
+			numowned="15772">
+			<rating value="9">
+				<usersrated value="17021" />
+				<average value="7.74555" />
+				<bayesaverage value="7.50699" />
+				<stddev value="1.29799" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="109" bayesaverage="7.50699" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="82" bayesaverage="7.56187" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2015-12-28 02:26:31" />
+		<numplays>1</numplays>
+	</item>
+	<item objecttype="thing" objectid="9220" subtype="boardgame" collid="23857389">
+		<name sortindex="1">Saboteur</name>
+		<yearpublished>2004</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/0vJwP6NGa7GHPZKC3gplUw__original/img/TJDCd-PYySXmhQn-LC-y88JPA7U=/0x0/filters:format(jpeg)/pic3989824.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/0vJwP6NGa7GHPZKC3gplUw__thumb/img/B3j-is62fP09eHP34uFG_gsxNQs=/fit-in/200x150/filters:strip_icc()/pic3989824.jpg</thumbnail>
+		<stats minplayers="3" maxplayers="10" minplaytime="30" maxplaytime="30" playingtime="30"
+			numowned="50487">
+			<rating value="8">
+				<usersrated value="30009" />
+				<average value="6.55217" />
+				<bayesaverage value="6.43573" />
+				<stddev value="1.29475" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="1279" bayesaverage="6.43573" />
+					<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank"
+						value="123" bayesaverage="6.38206" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="435" bayesaverage="6.42928" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-08-01 00:03:37" />
+		<numplays>2</numplays>
+	</item>
+	<item objecttype="thing" objectid="91072" subtype="boardgame" collid="23857393">
+		<name sortindex="1">Saboteur 2 (expansion-only editions)</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/PIdFxpXCx_wEwN--Nkt3vQ__original/img/R3qfZEpKR5e5r61iDsi05XD8ItI=/0x0/filters:format(png)/pic3989507.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/PIdFxpXCx_wEwN--Nkt3vQ__thumb/img/qaW_4D5g6mKUA97MFeH080ppkxo=/fit-in/200x150/filters:strip_icc()/pic3989507.png</thumbnail>
+		<stats minplayers="2" maxplayers="12" minplaytime="45" maxplaytime="45" playingtime="45"
+			numowned="14975">
+			<rating value="7">
+				<usersrated value="5140" />
+				<average value="6.94328" />
+				<bayesaverage value="6.48951" />
+				<stddev value="1.35896" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="Not Ranked" bayesaverage="6.48951" />
+					<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank"
+						value="Not Ranked" bayesaverage="6.63713" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-08-01 00:03:34" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="320" subtype="boardgame" collid="23947399">
+		<name sortindex="1">Scrabble</name>
+		<yearpublished>1948</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/mVmmntn2oQd0PfFrWBvwIQ__original/img/11jrKPiOVTNl5NwX83KGtTZEq40=/0x0/filters:format(jpeg)/pic404651.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/mVmmntn2oQd0PfFrWBvwIQ__thumb/img/RUmuGCB40FQH0en0R2nrcsSO7DE=/fit-in/200x150/filters:strip_icc()/pic404651.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="90" maxplaytime="90" playingtime="90"
+			numowned="56842">
+			<rating value="4">
+				<usersrated value="30248" />
+				<average value="6.27073" />
+				<bayesaverage value="6.15149" />
+				<stddev value="1.61111" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="2076" bayesaverage="6.15149" />
+					<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank"
+						value="795" bayesaverage="6.121" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-08 03:58:57" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="182340" subtype="boardgame" collid="30953319">
+		<name sortindex="1">Star Trek: Frontiers</name>
+		<yearpublished>2016</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/c7DbwURIiGQIWKaw4cfT6w__original/img/fEOXKadbWBmkGpPVjVepKgT_Sqo=/0x0/filters:format(jpeg)/pic3008535.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/c7DbwURIiGQIWKaw4cfT6w__thumb/img/1ijCKBwkF1ntci6pBudfDREDVJk=/fit-in/200x150/filters:strip_icc()/pic3008535.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="4" minplaytime="60" maxplaytime="240" playingtime="240"
+			numowned="4553">
+			<rating value="N/A">
+				<usersrated value="1781" />
+				<average value="7.82467" />
+				<bayesaverage value="6.59374" />
+				<stddev value="1.49007" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="969" bayesaverage="6.59374" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="506" bayesaverage="6.7713" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="1" wishlistpriority="3" preordered="0" lastmodified="2015-10-26 06:35:12" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="116998" subtype="boardgame" collid="23885194">
+		<name sortindex="1">Thunderstone Advance: Towers of Ruin</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/vrmT1wjUZ9hPePjPLRsimQ__original/img/CUh9QgD-43k1-h8Pdw74VfddpX8=/0x0/filters:format(jpeg)/pic1196537.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/vrmT1wjUZ9hPePjPLRsimQ__thumb/img/MSATQAPLQq0PntSurFzM8iphLc0=/fit-in/200x150/filters:strip_icc()/pic1196537.jpg</thumbnail>
+		<stats minplayers="1" maxplayers="5" minplaytime="45" maxplaytime="45" playingtime="45"
+			numowned="6981">
+			<rating value="9">
+				<usersrated value="4704" />
+				<average value="7.34034" />
+				<bayesaverage value="6.77982" />
+				<stddev value="1.40655" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="671" bayesaverage="6.77982" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="410" bayesaverage="6.8771" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-09-11 02:25:31" />
+		<numplays>3</numplays>
+	</item>
+	<item objecttype="thing" objectid="102680" subtype="boardgame" collid="35008423">
+		<name sortindex="1">Trajan</name>
+		<yearpublished>2011</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/djdeCr__iNV5rMnGnxNiaQ__original/img/-pxFp0FHDLLZK_hMT5kHG7IAQ7M=/0x0/filters:format(png)/pic4336095.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/djdeCr__iNV5rMnGnxNiaQ__thumb/img/jULoayRVuV3c8cRqKOPsf7oMO5w=/fit-in/200x150/filters:strip_icc()/pic4336095.png</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="60" maxplaytime="120" playingtime="120"
+			numowned="19561">
+			<rating value="N/A">
+				<usersrated value="16682" />
+				<average value="7.75557" />
+				<bayesaverage value="7.50351" />
+				<stddev value="1.35676" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="111" bayesaverage="7.50351" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="83" bayesaverage="7.55752" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2016-06-04 14:13:31" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="126163" subtype="boardgame" collid="21795008">
+		<name sortindex="1">Tzolk&#039;in: The Mayan Calendar</name>
+		<yearpublished>2012</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/kXf7mDyDYuHg6oe8yTUIEA__original/img/f6-Au0KTnNR4nugSu2U-wPNbZCU=/0x0/filters:format(jpeg)/pic4604439.jpg</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/kXf7mDyDYuHg6oe8yTUIEA__thumb/img/or9mAn4ClljY_wO_zvsLJDqs9tU=/fit-in/200x150/filters:strip_icc()/pic4604439.jpg</thumbnail>
+		<stats minplayers="2" maxplayers="4" minplaytime="90" maxplaytime="90" playingtime="90"
+			numowned="42769">
+			<rating value="8">
+				<usersrated value="36344" />
+				<average value="7.8769" />
+				<bayesaverage value="7.72432" />
+				<stddev value="1.26265" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="52" bayesaverage="7.72432" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="48" bayesaverage="7.74301" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-07-03 06:08:24" />
+		<numplays>0</numplays>
+	</item>
+	<item objecttype="thing" objectid="143065" subtype="boardgame" collid="23890809">
+		<name sortindex="1">Tzolk&#039;in: The Mayan Calendar – Tribes &amp; Prophecies</name>
+		<yearpublished>2013</yearpublished>
+		<image>
+			https://cf.geekdo-images.com/MoFm3Gwr2gN4MqtZBGkn1A__original/img/23nzJYRCVGbfTsNQwVVAD8RV_7I=/0x0/filters:format(png)/pic1758469.png</image>
+		<thumbnail>
+			https://cf.geekdo-images.com/MoFm3Gwr2gN4MqtZBGkn1A__thumb/img/TMDB6zd80IBABZUN0FskSv1-A5c=/fit-in/200x150/filters:strip_icc()/pic1758469.png</thumbnail>
+		<stats minplayers="2" maxplayers="5" minplaytime="90" maxplaytime="90" playingtime="90"
+			numowned="12825">
+			<rating value="8">
+				<usersrated value="3845" />
+				<average value="8.13044" />
+				<bayesaverage value="7.24985" />
+				<stddev value="1.18092" />
+				<median value="0" />
+				<ranks>
+					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
+						value="Not Ranked" bayesaverage="7.24985" />
+					<rank type="family" id="5497" name="strategygames"
+						friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.44042" />
+				</ranks>
+			</rating>
+		</stats>
+		<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0"
+			wishlist="0" preordered="0" lastmodified="2014-08-10 10:12:10" />
+		<numplays>0</numplays>
+	</item>
+</items>

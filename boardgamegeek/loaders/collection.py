@@ -1,11 +1,11 @@
 from typing import TYPE_CHECKING, List
 
 from ..new_objects.collections import Collection, CollectionBoardGame
-from ..new_objects.stats import CollectionItemStats, BGGRank
+from ..new_objects.stats import CollectionItemStats, BoardGameRank
 
 from ..exceptions import BGGApiError, BGGItemNotFoundError
-from ..utils import get_board_game_version_from_element
-from ..utils import xml_subelement_text, xml_subelement_attr, optional_int
+from ..utils import get_board_game_version_from_element, xml_int_attr
+from ..utils import xml_subelement_text, xml_subelement_attr, optional_int, fix_url
 from ..consts import BGGRestrictCollectionTo
 
 
@@ -13,7 +13,21 @@ if TYPE_CHECKING:
     from xml.etree.ElementTree import Element
 
 
-def create_collection_from_xml(xml_root: "Element"):
+def create_collection_from_xml(xml_root: "Element") -> Collection:
+    """_summary_
+
+    Args:
+        xml_root (Element): _description_
+
+    Raises:
+        BGGItemNotFoundError: _description_
+        BGGApiError: _description_
+        BGGApiError: _description_
+        BGGApiError: _description_
+
+    Returns:
+        Collection: _description_
+    """
 
     # check if there's an error (e.g. invalid username)
     error = xml_root.find(".//error")
@@ -28,12 +42,13 @@ def create_collection_from_xml(xml_root: "Element"):
     for item in xml_root.findall("item"):
 
         objtype = item.get("objtype")
+        # TODO: check this ? thing?
 
         # initial data for this collection item
         data = {"name": xml_subelement_text(item, "name"),
                 "id": int(item.attrib["objectid"]),
-                "image": xml_subelement_text(item, "image"),
-                "thumbnail": xml_subelement_text(item, "thumbnail"),
+                "image": xml_subelement_text(item, "image", convert=fix_url),
+                "thumbnail": xml_subelement_text(item, "thumbnail", convert=fix_url),
                 "yearpublished": xml_subelement_attr(item,
                                                      "yearpublished",
                                                      default=0,
@@ -60,15 +75,21 @@ def create_collection_from_xml(xml_root: "Element"):
                      "value": optional_int(rating.attrib.get("value")),
                      "ranks": []}
 
+
+        bgg_rank = None
+
         for rank in stats.findall("ranks/rank"):
-            stat_data["ranks"].append(
-                BGGRank(type=rank.attrib.get("type"),
-                        id=int(rank.attrib["id"]),
-                        name=rank.attrib["name"],
-                        friendlyname=rank.attrib["friendlyname"],
-                        value=optional_int(rank.attrib.get("value")),
-                        bayesaverage=float(rank.attrib.get("bayesaverage", 0.0)))
-            )
+            bg_rank = BoardGameRank(type=rank.attrib["type"],
+                                    id=xml_int_attr(rank, "id"),
+                                    name=rank.attrib["name"],
+                                    friendlyname=rank.attrib["friendlyname"],
+                                    value=optional_int(rank.attrib.get("value")),
+                                    bayesaverage=float(rank.attrib.get("bayesaverage", 0.0)))
+
+            if bg_rank.type == "subtype" and bg_rank.id == 1:
+                bgg_rank = bg_rank.value
+
+            stat_data["ranks"].append(rank)
 
         data.update({"stats": CollectionItemStats(**stat_data),
                      "minplayers": int(stats.attrib.get("minplayers", 0)),
@@ -76,7 +97,8 @@ def create_collection_from_xml(xml_root: "Element"):
                      "minplaytime": int(stats.attrib.get("minplaytime", 0)),
                      "maxplaytime": int(stats.attrib.get("maxplaytime", 0)),
                      "playingtime": int(stats.attrib.get("playingtime", 0)),
-                     "numowned": int(stats.attrib.get("numowned", 0))
+                     "numowned": int(stats.attrib.get("numowned", 0)),
+                     "bgg_rank": bgg_rank,
                      })
 
 
@@ -97,6 +119,7 @@ def create_collection_from_xml(xml_root: "Element"):
         # get the version, if any
         version = item.find("version")
         if version is not None:
+            # FIXME: can there be more than 1 version in the collection?
             # This collection item has version information
             ver = version.find("item[@type='boardgameversion']")
             if ver is not None:
