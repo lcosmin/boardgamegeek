@@ -18,7 +18,7 @@ if TYPE_CHECKING:
     from requests import Session
 
 
-API_ENDPOINT='http://www.boardgamegeek.com/xmlapi'
+API_ENDPOINT='https://boardgamegeek.com/xmlapi'
 
 class BGGClientLegacy(BGGCommon):
 
@@ -29,7 +29,7 @@ class BGGClientLegacy(BGGCommon):
         retry: Retry = Retry(total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1),
     ):
         super().__init__(
-            api_endpoint="https://www.boardgamegeek.com/xmlapi",
+            api_endpoint="https://boardgamegeek.com/xmlapi",
             client=client,
             timeout=timeout,
             retry=retry,

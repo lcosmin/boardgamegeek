@@ -160,7 +160,7 @@ class BGGCommon:
 
 class BGGClient(BGGCommon):
     """
-    Python client for www.boardgamegeek.com's XML API 2.
+    Python client for boardgamegeek.com's XML API 2.
 
     Caching for the requests can be used by specifying an URI for the ``cache`` parameter. By default, an in-memory
     cache is used, with sqlite being the other currently supported option.
@@ -190,7 +190,7 @@ class BGGClient(BGGCommon):
         retry: Retry = Retry(total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1),
     ):
         super().__init__(
-            api_endpoint="https://www.boardgamegeek.com/xmlapi2",
+            api_endpoint="https://boardgamegeek.com/xmlapi2",
             client=client,
             timeout=timeout,
             retry=retry,
