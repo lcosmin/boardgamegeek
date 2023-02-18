@@ -145,7 +145,9 @@ class BGGCommon:
         # :raises: :py:class:`BGGApiError` if the response was invalid or couldn't be parsed
         # :raises: :py:class:`BGGApiTimeoutError` if there was a timeout
         # """
-        r = self.client.get(url, params=params)
+
+        log.debug(f"requesting {url}, params={params}")
+        r = self.client.get(url, timeout=self.timeout, params=params)
 
         if not r.headers.get("content-type", "").lower().startswith("text/xml"):
             raise BGGApiError("non-XML reply")
