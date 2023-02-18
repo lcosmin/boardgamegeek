@@ -267,7 +267,7 @@ def create_game_from_xml(xml_root, game_id):
                     result,
                     "result",
                     filter_attr="value",
-                    filter_value="Best",
+                    filter_value="Not Recommended",
                     attribute="numvotes",
                     convert=int,
                     default=0,
