@@ -1,7 +1,7 @@
 import logging
 import html
 import datetime
-from typing import List
+from typing import List, TYPE_CHECKING
 
 
 from ..new_objects.games import BoardGame
@@ -21,7 +21,8 @@ from ..new_objects.mechanics import BoardGameMechanic
 from ..new_objects.artists import BoardGameArtist
 from ..new_objects.designers import BoardGameDesigner
 from ..new_objects.publishers import BoardGamePublisher
-from ..new_objects.stats import BGGRank, BoardGameStats
+from ..new_objects.implementations import BoardGameImplementation
+from ..new_objects.stats import BoardGameRank, BoardGameStats
 
 
 from ..exceptions import BGGApiError
@@ -31,15 +32,21 @@ from ..utils import (
     xml_subelement_attr,
     xml_float_attr,
     xml_int_attr,
+    optional_int,
     get_board_game_version_from_element,
+    fix_url,
 )
 from ..utils import xml_subelement_attr_by_attr
+
+
+if TYPE_CHECKING:
+    from xml.etree.ElementTree import Element
 
 
 log = logging.getLogger("boardgamegeek.loaders.game")
 
 
-def create_game_from_xml(xml_root, game_id):
+def create_game_from_xml(xml_root: "Element", game_id):
     game_type = xml_root.attrib["type"]
     if game_type not in ["boardgame", "boardgameexpansion", "boardgameaccessory"]:
         log.debug("unsupported type {} for item id {}".format(game_type, game_id))
@@ -51,16 +58,13 @@ def create_game_from_xml(xml_root, game_id):
         "alternative_names": xml_subelement_attr_list(
             xml_root, "name[@type='alternate']"
         ),
-        "thumbnail": xml_subelement_text(xml_root, "thumbnail"),
-        "image": xml_subelement_text(xml_root, "image"),
         "expansion": game_type == "boardgameexpansion",  # is this game an expansion?
         "accessory": game_type == "boardgameaccessory",  # is this game an accessory?
-        "implementations": xml_subelement_attr_list(
-            xml_root, "link[@type='boardgameimplementation']"
-        ),
         "description": xml_subelement_text(
             xml_root, "description", convert=html.unescape, quiet=True
         ),
+        "thumbnail": xml_subelement_text(xml_root, "thumbnail", convert=fix_url),
+        "image": xml_subelement_text(xml_root, "image", convert=fix_url),
     }
 
     # categories
@@ -104,6 +108,12 @@ def create_game_from_xml(xml_root, game_id):
     for publisher in xml_root.findall("link[@type='boardgamepublisher']"):
         publishers.append(BoardGamePublisher(id=xml_int_attr(publisher, "id"), name=publisher.attrib["value"]))
     data["publishers"] = publishers
+
+    # implementations
+    implementations: List[BoardGameImplementation] = []
+    for implementation in xml_root.findall("link[@type='boardgameimplementation']"):
+        implementations.append(BoardGameImplementation(id=xml_int_attr(implementation, "id"), name=implementation.attrib["value"]))
+    data["implementations"] = implementations
 
 
     # expands and expandsions
@@ -174,8 +184,7 @@ def create_game_from_xml(xml_root, game_id):
                 # TODO: this is mostly to figure out what data can be missing. Remove after that..
                 log.exception(f"error creating BoardGameVideo: {e}")
 
-        if vid_list:
-            data["videos"] = vid_list
+        data["videos"] = vid_list
 
     # look for the versions
     versions = xml_root.find("versions")
@@ -195,41 +204,38 @@ def create_game_from_xml(xml_root, game_id):
     stats = xml_root.find("statistics/ratings")
     if stats is not None:
         sd = {
-            "usersrated": xml_subelement_attr(
-                stats, "usersrated", convert=int, quiet=True
-            ),
+            "usersrated": xml_subelement_attr(stats, "usersrated", convert=int, quiet=True),
             "average": xml_subelement_attr(stats, "average", convert=float, quiet=True),
-            "bayesaverage": xml_subelement_attr(
-                stats, "bayesaverage", convert=float, quiet=True
-            ),
+            "bayesaverage": xml_subelement_attr(stats, "bayesaverage", convert=float, quiet=True),
             "stddev": xml_subelement_attr(stats, "stddev", convert=float, quiet=True),
             "median": xml_subelement_attr(stats, "median", convert=float, quiet=True),
             "owned": xml_subelement_attr(stats, "owned", convert=int, quiet=True),
             "trading": xml_subelement_attr(stats, "trading", convert=int, quiet=True),
             "wanting": xml_subelement_attr(stats, "wanting", convert=int, quiet=True),
             "wishing": xml_subelement_attr(stats, "wishing", convert=int, quiet=True),
-            "numcomments": xml_subelement_attr(
-                stats, "numcomments", convert=int, quiet=True
-            ),
-            "numweights": xml_subelement_attr(
-                stats, "numweights", convert=int, quiet=True
-            ),
-            "averageweight": xml_subelement_attr(
-                stats, "averageweight", convert=float, quiet=True
-            ),
+            "numcomments": xml_subelement_attr(stats, "numcomments", convert=int, quiet=True),
+            "numweights": xml_subelement_attr(stats, "numweights", convert=int, quiet=True),
+            "averageweight": xml_subelement_attr(stats, "averageweight", convert=float, quiet=True),
             "ranks": [],
         }
 
+        bgg_rank = None
+
         for rank in stats.findall("ranks/rank"):
-            sd["ranks"].append(
-                BGGRank(
-                    id=xml_int_attr(rank, "id"),
+            # Also look for the bgg_rank (aka type == "subtype" and id == 1)
+            bg_rank = BoardGameRank(id=xml_int_attr(rank, "id"),
                     name=rank.attrib["name"],
+                    type=rank.attrib["type"],
                     friendlyname=rank.attrib["friendlyname"],
-                    value=xml_int_attr(rank, "value"),
-                    bayesaverage=xml_float_attr(rank, "bayesaverage"),
-                )
-            )
+                    value=optional_int(rank.attrib["value"]),
+                    bayesaverage=xml_float_attr(rank, "bayesaverage", default=0.0))
+
+            if bg_rank.type == "subtype" and bg_rank.id == 1:
+                bgg_rank = bg_rank.value
+
+            sd["ranks"].append(bg_rank)
+
+        sd["bgg_rank"] = bgg_rank
 
         data["stats"] = sd
 

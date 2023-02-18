@@ -5,20 +5,12 @@
 			https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__thumb/img/GHGdnCfeysoP_34gLnofJcNivW8=/fit-in/200x150/filters:strip_icc()/pic831744.jpg</thumbnail>
 		<image>
 			https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__original/img/toobKoejPiHpfpHk4SYd1UAJafw=/0x0/filters:format(jpeg)/pic831744.jpg</image>
-
 		<name type="primary" sortindex="1" value="Agricola" />
-
-
 		<name type="alternate" sortindex="1" value="Агрикола" />
-
 		<name type="alternate" sortindex="1" value="アグリコラ" />
-
 		<name type="alternate" sortindex="1" value="农场主" />
-
 		<name type="alternate" sortindex="1" value="農家樂" />
-
 		<name type="alternate" sortindex="1" value="아그리콜라" />
-
 		<description>Description from BoardgameNews&amp;#10;&amp;#10;In Agricola, you're a farmer in
 			a wooden shack with your spouse and little else. On a turn, you get to take only two
 			actions, one for you and one for the spouse, from all the possibilities you'll find on a
@@ -48,37 +40,31 @@
 		<minplayers value="1" />
 		<maxplayers value="5" />
 		<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="1915">
-
 			<results numplayers="1">
 				<result value="Best" numvotes="77" />
 				<result value="Recommended" numvotes="797" />
 				<result value="Not Recommended" numvotes="409" />
 			</results>
-
 			<results numplayers="2">
 				<result value="Best" numvotes="352" />
 				<result value="Recommended" numvotes="1056" />
 				<result value="Not Recommended" numvotes="181" />
 			</results>
-
 			<results numplayers="3">
 				<result value="Best" numvotes="976" />
 				<result value="Recommended" numvotes="644" />
 				<result value="Not Recommended" numvotes="31" />
 			</results>
-
 			<results numplayers="4">
 				<result value="Best" numvotes="1083" />
 				<result value="Recommended" numvotes="538" />
 				<result value="Not Recommended" numvotes="39" />
 			</results>
-
 			<results numplayers="5">
 				<result value="Best" numvotes="317" />
 				<result value="Recommended" numvotes="793" />
 				<result value="Not Recommended" numvotes="319" />
 			</results>
-
 			<results numplayers="5+">
 				<result value="Best" numvotes="9" />
 				<result value="Recommended" numvotes="22" />
@@ -106,7 +92,6 @@
 			</results>
 		</poll>
 		<poll name="language_dependence" title="Language Dependence" totalvotes="679">
-
 			<results>
 				<result level="1" value="No necessary in-game text" numvotes="1" />
 				<result level="2" value="Some necessary text - easily memorized or small crib sheet"
@@ -119,264 +104,94 @@
 				<result level="5" value="Unplayable in another language" numvotes="96" />
 			</results>
 		</poll>
-
-
 		<link type="boardgamecategory" id="1089" value="Animals" />
-
-
 		<link type="boardgamecategory" id="1021" value="Economic" />
-
-
 		<link type="boardgamecategory" id="1013" value="Farming" />
-
-
 		<link type="boardgamemechanic" id="2903" value="Automatic Resource Growth" />
-
-
 		<link type="boardgamemechanic" id="2984" value="Closed Drafting" />
-
-
 		<link type="boardgamemechanic" id="2043" value="Enclosure" />
-
-
 		<link type="boardgamemechanic" id="2040" value="Hand Management" />
-
-
 		<link type="boardgamemechanic" id="2914" value="Increase Value of Unchosen Resources" />
-
-
 		<link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
-
-
 		<link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
-
-
 		<link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
-
-
 		<link type="boardgamemechanic" id="2082" value="Worker Placement" />
-
-
 		<link type="boardgamefamily" id="7530" value="Animals: Cattle / Cows" />
-
-
 		<link type="boardgamefamily" id="7523" value="Animals: Horses" />
-
-
 		<link type="boardgamefamily" id="7379" value="Animals: Pigs" />
-
-
 		<link type="boardgamefamily" id="7481" value="Animals: Sheep" />
-
-
 		<link type="boardgamefamily" id="64990" value="Components: Meeples (Animal) / Animeeples" />
-
-
 		<link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
-
-
 		<link type="boardgamefamily" id="70361" value="Digital Implementations: Boiteajeux" />
-
-
 		<link type="boardgamefamily" id="3865" value="Game: Agricola" />
-
-
 		<link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
-
-
 		<link type="boardgamefamily" id="69363" value="Occupation: Farmer" />
-
-
 		<link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
-
-
 		<link type="boardgamefamily" id="3866" value="Series: Harvest (Uwe Rosenberg)" />
-
-
 		<link type="boardgamefamily" id="5841" value="Theme: Food / Cooking" />
-
-
 		<link type="boardgameexpansion" id="59158" value="Agricola CZ-Deck" />
-
-
 		<link type="boardgameexpansion" id="113413" value="Agricola Ereigniskarten" />
-
-
 		<link type="boardgameexpansion" id="38733" value="Agricola X-Deck" />
-
-
 		<link type="boardgameexpansion" id="37235" value="Agricola Z-Deck" />
-
-
 		<link type="boardgameexpansion" id="292850" value="Agricola: Agricola Meets Newdale" />
-
-
 		<link type="boardgameexpansion" id="242392" value="Agricola: Animal trainer" />
-
-
 		<link type="boardgameexpansion" id="131403" value="Agricola: Belgium Deck" />
-
-
 		<link type="boardgameexpansion" id="150732" value="Agricola: Bielefeld Deck" />
-
-
 		<link type="boardgameexpansion" id="132592" value="Agricola: Brakelhühner Promo Card" />
-
-
 		<link type="boardgameexpansion" id="247720" value="Agricola: Bubulcus Deck" />
-
-
 		<link type="boardgameexpansion" id="263965" value="Agricola: Changelings" />
-
-
 		<link type="boardgameexpansion" id="242391" value="Agricola: Clay deposit" />
-
-
 		<link type="boardgameexpansion" id="109012" value="Agricola: De Lage Landen" />
-
-
 		<link type="boardgameexpansion" id="43018" value="Agricola: Farmers of the Moor" />
-
-
 		<link type="boardgameexpansion" id="242390" value="Agricola: Feed pellets" />
-
-
 		<link type="boardgameexpansion" id="166463" value="Agricola: France Deck" />
-
-
 		<link type="boardgameexpansion" id="85704" value="Agricola: Gamers' Deck" />
-
-
 		<link type="boardgameexpansion" id="183316" value="Agricola: Glon­na­cker" />
-
-
 		<link type="boardgameexpansion" id="242388" value="Agricola: Guildmaster" />
-
-
 		<link type="boardgameexpansion" id="39090" value="Agricola: L-Deck" />
-
-
 		<link type="boardgameexpansion" id="103182" value="Agricola: NL-Deck" />
-
-
 		<link type="boardgameexpansion" id="39256" value="Agricola: Ö-Deck" />
-
-
 		<link type="boardgameexpansion" id="242389" value="Agricola: Pelts" />
-
-
 		<link type="boardgameexpansion" id="130847" value="Agricola: Pi-Deck" />
-
-
 		<link type="boardgameexpansion" id="242350" value="Agricola: Rancher" />
-
-
 		<link type="boardgameexpansion" id="240737" value="Agricola: Rozšíření" />
-
-
 		<link type="boardgameexpansion" id="73833" value="Agricola: The Goodies Expansion" />
-
-
 		<link type="boardgameexpansion" id="83697" value="Agricola: The Legen*dairy Forest-Deck" />
-
-
 		<link type="boardgameexpansion" id="38641" value="Agricola: Through the Seasons" />
-
-
 		<link type="boardgameexpansion" id="279703" value="Agricola: Times they are a-changing" />
-
-
 		<link type="boardgameexpansion" id="103183" value="Agricola: World Championship Deck – 2011" />
-
-
 		<link type="boardgameexpansion" id="114557"
 			value="Improved Farming &amp; Disasters (fan expansion for Agricola)" />
-
-
 		<link type="boardgameexpansion" id="73500" value="The MY Deck (fan expansion for Agricola)" />
-
-
 		<link type="boardgameimplementation" id="200680" value="Agricola (Revised Edition)" />
-
-
 		<link type="boardgameimplementation" id="119890"
 			value="Agricola: All Creatures Big and Small" />
-
-
 		<link type="boardgameimplementation" id="255262"
 			value="Agricola: All Creatures Big and Small – The Big Box" />
-
-
 		<link type="boardgameimplementation" id="210625"
 			value="Agricola: Expansion for 5 and 6 Players" />
-
-
 		<link type="boardgameimplementation" id="205418" value="Agricola: Family Edition" />
-
-
 		<link type="boardgameimplementation" id="102794" value="Caverna: The Cave Farmers" />
-
-
 		<link type="boardgamedesigner" id="10" value="Uwe Rosenberg" />
-
-
 		<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 		<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 		<link type="boardgamepublisher" id="267" value="999 Games" />
-
-
 		<link type="boardgamepublisher" id="7162" value="Brain Games" />
-
-
 		<link type="boardgamepublisher" id="14813" value="Compaya.hu: Gamer Café Kft." />
-
-
 		<link type="boardgamepublisher" id="2366" value="Devir" />
-
-
 		<link type="boardgamepublisher" id="5657" value="Filosofia Éditions" />
-
-
 		<link type="boardgamepublisher" id="8832" value="Funforge" />
-
-
 		<link type="boardgamepublisher" id="1391" value="Hobby Japan" />
-
-
 		<link type="boardgamepublisher" id="18852" value="Hobby World" />
-
-
 		<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 		<link type="boardgamepublisher" id="8291" value="Korea Boardgames Co., Ltd." />
-
-
 		<link type="boardgamepublisher" id="5812" value="Lacerta" />
-
-
 		<link type="boardgamepublisher" id="7992" value="MINDOK" />
-
-
 		<link type="boardgamepublisher" id="8313" value="Smart Ltd" />
-
-
 		<link type="boardgamepublisher" id="3888" value="Stratelibri" />
-
-
 		<link type="boardgamepublisher" id="9234" value="Swan Panasia Co., Ltd." />
-
-
 		<link type="boardgamepublisher" id="2861" value="Ystari Games" />
-
-
 		<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 		<videos total="214">
 			<video id="417119" title="Agricola Review | Good Wood" category="review"
 				language="English" link="http://www.youtube.com/watch?v=s8le9f9EKf8"
@@ -432,1186 +247,649 @@
 				link="http://www.youtube.com/watch?v=ff5Trm4HrSk" username="jeddy lee"
 				userid="460040" postdate="2021-10-08T11:14:19-05:00" />
 		</videos>
-
 		<versions>
 			<item type="boardgameversion" id="20720">
 				<thumbnail>
 					https://cf.geekdo-images.com/Vess4uicbB2JFQEa4NrF6A__thumb/img/W0A6mxYfXDOMJR1OonhKsR6mixY=/fit-in/200x150/filters:strip_icc()/pic881417.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/Vess4uicbB2JFQEa4NrF6A__original/img/1nw-7YWNVro-oAOeAYPWOF7VXD4=/0x0/filters:format(jpeg)/pic881417.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="999 Games Dutch first edition 2008" />
-
-
 				<link type="boardgamepublisher" id="267" value="999 Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="999-AGR01" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2183" value="Dutch" />
-
-
 			</item>
 			<item type="boardgameversion" id="165308">
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="999 Games Dutch second edition 2011" />
-
-
 				<link type="boardgamepublisher" id="267" value="999 Games" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2011" />
 				<productcode value="999-AGR01" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2183" value="Dutch" />
-
-
 			</item>
 			<item type="boardgameversion" id="76931">
 				<thumbnail>
 					https://cf.geekdo-images.com/sH_wZfr1eHVrNcD8siNgNg__thumb/img/5HF5yiA3w3uxIu6g4mLdvGi32Ok=/fit-in/200x150/filters:strip_icc()/pic877916.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/sH_wZfr1eHVrNcD8siNgNg__original/img/bsd-MQ8abXkcCKlj_hdKfUhd208=/0x0/filters:format(jpeg)/pic877916.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Brain Games Estonian edition 2010" />
-
-
 				<link type="boardgamepublisher" id="7162" value="Brain Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2010" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2185" value="Estonian" />
-
-
 			</item>
 			<item type="boardgameversion" id="69505">
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Compaya.hu Hungarian edition 2009" />
-
-
 				<link type="boardgamepublisher" id="14813" value="Compaya.hu: Gamer Café Kft." />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2191" value="Hungarian" />
-
-
 			</item>
 			<item type="boardgameversion" id="279688">
 				<thumbnail>
 					https://cf.geekdo-images.com/zIEP5Sz5rPkqdD-GlJqAqA__thumb/img/lMNFSlhozkvUMKexZ5Pn-o98D-Q=/fit-in/200x150/filters:strip_icc()/pic2775635.png</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/zIEP5Sz5rPkqdD-GlJqAqA__original/img/IeHG5X30ySg1REnjmf9z8zH9OJI=/0x0/filters:format(png)/pic2775635.png</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Devir Portuguese edition 2015" />
-
-
 				<link type="boardgamepublisher" id="2366" value="Devir" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2015" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2200" value="Portuguese" />
-
-
 			</item>
 			<item type="boardgameversion" id="301263">
 				<thumbnail>
 					https://cf.geekdo-images.com/zIEP5Sz5rPkqdD-GlJqAqA__thumb/img/lMNFSlhozkvUMKexZ5Pn-o98D-Q=/fit-in/200x150/filters:strip_icc()/pic2775635.png</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/zIEP5Sz5rPkqdD-GlJqAqA__original/img/IeHG5X30ySg1REnjmf9z8zH9OJI=/0x0/filters:format(png)/pic2775635.png</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Devir Spanish edition 2015" />
-
-
 				<link type="boardgamepublisher" id="2366" value="Devir" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2015" />
 				<productcode value="BGHAGRI" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.75591" />
 				<weight value="4.62971" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="233951">
 				<thumbnail>
 					https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__thumb/img/t-LF9HLkpzgsxjnFnBJxjKZjf6Y=/fit-in/200x150/filters:strip_icc()/pic4893612.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/FRKXaZ5OzLWavcYci28zsA__original/img/KSsKQCdlG81GGpkgyzYyHPCzAHc=/0x0/filters:format(jpeg)/pic4893612.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Filosofia French edition 2013" />
-
-
 				<link type="boardgamepublisher" id="5657" value="Filosofia Éditions" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2013" />
 				<productcode value="FIL 00100" />
 				<width value="8.8189" />
 				<length value="12.3622" />
 				<depth value="2.83465" />
 				<weight value="0" />
-
-
 				<link type="language" id="2187" value="French" />
-
-
 			</item>
 			<item type="boardgameversion" id="90393">
 				<thumbnail>
 					https://cf.geekdo-images.com/8a_9kEsdfoYE4qSKjYwE-Q__thumb/img/PuddJ4uCOln58KdkMnFyzyqtvNg=/fit-in/200x150/filters:strip_icc()/pic521331.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/8a_9kEsdfoYE4qSKjYwE-Q__original/img/XgDVWaTatKN2Ea7p0_CqIKiZubM=/0x0/filters:format(jpeg)/pic521331.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Hobby Japan Japanese edition 2009" />
-
-
 				<link type="boardgamepublisher" id="1391" value="Hobby Japan" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="4.63" />
-
-
 				<link type="language" id="2194" value="Japanese" />
-
-
 			</item>
 			<item type="boardgameversion" id="266028">
 				<thumbnail>
 					https://cf.geekdo-images.com/2ML1hKCEEbV-mvcWfDLyHQ__thumb/img/42QCvqrH4TJTc5nrEar159oUguU=/fit-in/200x150/filters:strip_icc()/pic2404779.png</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/2ML1hKCEEbV-mvcWfDLyHQ__original/img/XwuGfLjt15vwWKVunRkZqoAAj0g=/0x0/filters:format(png)/pic2404779.png</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Hobby World Russian first edition" />
-
-
 				<link type="boardgamepublisher" id="18852" value="Hobby World" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2013" />
 				<productcode value="1964" />
 				<width value="8.89764" />
 				<length value="12.4016" />
 				<depth value="2.75591" />
 				<weight value="0" />
-
-
 				<link type="language" id="2202" value="Russian" />
-
-
 			</item>
 			<item type="boardgameversion" id="154731">
 				<thumbnail>
 					https://cf.geekdo-images.com/yMIotRVTBNgV9Eac-KNe7w__thumb/img/meXHVaUShcpfd8gkNSWeyjmhcUc=/fit-in/200x150/filters:strip_icc()/pic366280.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/yMIotRVTBNgV9Eac-KNe7w__original/img/TBgCcOdeqoeu16Gg9Brr5nsKyjI=/0x0/filters:format(jpeg)/pic366280.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="HomoLudicus Spanish edition 2008" />
-
-
 				<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="8.89764" />
 				<length value="12.4803" />
 				<depth value="2.83465" />
 				<weight value="0" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="29502">
 				<thumbnail>
 					https://cf.geekdo-images.com/yMIotRVTBNgV9Eac-KNe7w__thumb/img/meXHVaUShcpfd8gkNSWeyjmhcUc=/fit-in/200x150/filters:strip_icc()/pic366280.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/yMIotRVTBNgV9Eac-KNe7w__original/img/TBgCcOdeqoeu16Gg9Brr5nsKyjI=/0x0/filters:format(jpeg)/pic366280.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="HomoLudicus Spanish first edition 2008" />
-
-
 				<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="212306">
 				<thumbnail>
 					https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__thumb/img/GHGdnCfeysoP_34gLnofJcNivW8=/fit-in/200x150/filters:strip_icc()/pic831744.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__original/img/toobKoejPiHpfpHk4SYd1UAJafw=/0x0/filters:format(jpeg)/pic831744.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="HomoLudicus Spanish fourth edition" />
-
-
 				<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="HL0005" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="70909">
 				<thumbnail>
 					https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__thumb/img/GHGdnCfeysoP_34gLnofJcNivW8=/fit-in/200x150/filters:strip_icc()/pic831744.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/dDDo2Hexl80ucK1IlqTk-g__original/img/toobKoejPiHpfpHk4SYd1UAJafw=/0x0/filters:format(jpeg)/pic831744.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="HomoLudicus Spanish second edition" />
-
-
 				<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="164824">
 				<thumbnail>
 					https://cf.geekdo-images.com/pj355c3NMNw1Yi1OPzkVRw__thumb/img/4GeiIG0-6qKV_DSei9EEPZ1jeS4=/fit-in/200x150/filters:strip_icc()/pic1303616.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/pj355c3NMNw1Yi1OPzkVRw__original/img/gOa4JeLsuy5M7pyRusduh_ysSRg=/0x0/filters:format(jpeg)/pic1303616.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="HomoLudicus Spanish third edition 2011" />
-
-
 				<link type="boardgamepublisher" id="6275" value="HomoLudicus" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2011" />
 				<productcode value="" />
 				<width value="8.66142" />
 				<length value="12.2047" />
 				<depth value="2.75591" />
 				<weight value="0" />
-
-
 				<link type="language" id="2203" value="Spanish" />
-
-
 			</item>
 			<item type="boardgameversion" id="41351">
 				<thumbnail>
 					https://cf.geekdo-images.com/Wp-1Ahqt6N8lvT-xPzk5Gw__thumb/img/9b55rnPY9PaGR71MLmjoLIr--6g=/fit-in/200x150/filters:strip_icc()/pic386206.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/Wp-1Ahqt6N8lvT-xPzk5Gw__original/img/rpOtjML9Fx_un_Rb-eR7-kZV_Pk=/0x0/filters:format(jpeg)/pic386206.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Koreaboardgames Korean edition 2008" />
-
-
 				<link type="boardgamepublisher" id="8291" value="Korea Boardgames Co., Ltd." />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2195" value="Korean" />
-
-
 			</item>
 			<item type="boardgameversion" id="129767">
 				<thumbnail>
 					https://cf.geekdo-images.com/JICnH4IXDSp9K81zn8DF7A__thumb/img/5WEwRhgcU9c4PadzWlesBKDdZnQ=/fit-in/200x150/filters:strip_icc()/pic1111689.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/JICnH4IXDSp9K81zn8DF7A__original/img/tgDMNjQ1LfnPiszcX2Iiv0YDsAk=/0x0/filters:format(jpeg)/pic1111689.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Korean revised second edition 2009" />
-
-
 				<link type="boardgamepublisher" id="8291" value="Korea Boardgames Co., Ltd." />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2195" value="Korean" />
-
-
 			</item>
 			<item type="boardgameversion" id="22673">
 				<thumbnail>
 					https://cf.geekdo-images.com/GlhhkR3rgNhX3NoHdBe9xg__thumb/img/sjCsq8SVjYxOwEGpVG13yMJ9TSQ=/fit-in/200x150/filters:strip_icc()/pic259085.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/GlhhkR3rgNhX3NoHdBe9xg__original/img/XxH1p3zwIhADV_VZBcutKT4teQ0=/0x0/filters:format(jpeg)/pic259085.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Lookout Games German first edition" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2007" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="4.18878" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="64715">
 				<thumbnail>
 					https://cf.geekdo-images.com/pwrc9Gwt3FfN_rlBP0K2sw__thumb/img/55xBCTzTCqOKh8rG8nIpk2oO5fU=/fit-in/200x150/filters:strip_icc()/pic369755.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/pwrc9Gwt3FfN_rlBP0K2sw__original/img/oJxq714VNxNYv8-DtXESv7H4-uI=/0x0/filters:format(jpeg)/pic369755.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Lookout Games German second edition 2008 with animeeples" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="219203">
 				<thumbnail>
 					https://cf.geekdo-images.com/XbOXc_bYHdzIbk2zr-pzhQ__thumb/img/qCR74ZkHxsRsspRCxcdsE5C1pC4=/fit-in/200x150/filters:strip_icc()/pic1771270.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/XbOXc_bYHdzIbk2zr-pzhQ__original/img/4G6PM3IgxmwUmISxXLiYUYexnH8=/0x0/filters:format(jpeg)/pic1771270.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Lookout Games German seventh edition 2012 with DSP and SdJ" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="LOG0028" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="4.321" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="64718">
 				<thumbnail>
 					https://cf.geekdo-images.com/2Jja9kW_G1CZ8V9ThcZooA__thumb/img/Fvf0VRGo0IBKvE7_qSIbhEAuD0I=/fit-in/200x150/filters:strip_icc()/pic902373.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/2Jja9kW_G1CZ8V9ThcZooA__original/img/ndUPpTMGC_tYzQr9QwdnQe7MC5Q=/0x0/filters:format(jpeg)/pic902373.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Lookout Games German third edition 2009 with DSP and SdJ" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="4.321" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="113858">
 				<thumbnail>
 					https://cf.geekdo-images.com/lajsrK9nvvtkqbC7duVaTg__thumb/img/URjyTPtBRDs5Zv5ikPPv3Hc8-pA=/fit-in/200x150/filters:strip_icc()/pic1048266.png</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/lajsrK9nvvtkqbC7duVaTg__original/img/t8GTut7TsUslozvr_Rbwktwqo7M=/0x0/filters:format(png)/pic1048266.png</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Lookout Games Russian first edition 2011" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgamepublisher" id="8313" value="Smart Ltd" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2011" />
 				<productcode value="" />
 				<width value="8.66142" />
 				<length value="12.2047" />
 				<depth value="2.75591" />
 				<weight value="4.40925" />
-
-
 				<link type="language" id="2202" value="Russian" />
-
-
 			</item>
 			<item type="boardgameversion" id="24269">
 				<thumbnail>
 					https://cf.geekdo-images.com/yQ0idkfYcqA4vZOE32QOSA__thumb/img/ePLPSNXAxde5ecfpePjZKEwx28I=/fit-in/200x150/filters:strip_icc()/pic696660.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/yQ0idkfYcqA4vZOE32QOSA__original/img/Yi8l-_uDa7IOxAU5T7CktZOWpUM=/0x0/filters:format(jpeg)/pic696660.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Lookout German edition 2008 with SdJ Komplexes Spiel sticker" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="4250231700217" />
 				<width value="8.93701" />
 				<length value="12.4803" />
 				<depth value="2.87402" />
 				<weight value="4.21083" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="202718">
 				<thumbnail>
 					https://cf.geekdo-images.com/SmGPzzIes3KtgQmg6JoEqw__thumb/img/7DkExnY6z3wu-yGaUANYQLmCjhA=/fit-in/200x150/filters:strip_icc()/pic1593474.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/SmGPzzIes3KtgQmg6JoEqw__original/img/JYCpJaifJApN7zvhyejezDiKIDw=/0x0/filters:format(jpeg)/pic1593474.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Lookout German special edition 2012 including X-Deck" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="LOG0028" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2188" value="German" />
-
-
 			</item>
 			<item type="boardgameversion" id="90394">
 				<thumbnail>
 					https://cf.geekdo-images.com/-XUd7onQThOZCEWOJe5fnw__thumb/img/utZoEJ805f3Ieh7bwf-y1nSVsBc=/fit-in/200x150/filters:strip_icc()/pic494642.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/-XUd7onQThOZCEWOJe5fnw__original/img/B1l7E_WpvyGcxmvm8o_AHsZ3e3Q=/0x0/filters:format(jpeg)/pic494642.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="MINDOK Czech edition" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgamepublisher" id="7992" value="MINDOK" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="8.93701" />
 				<length value="12.4409" />
 				<depth value="2.83465" />
 				<weight value="3.79195" />
-
-
 				<link type="language" id="2180" value="Czech" />
-
-
 			</item>
 			<item type="boardgameversion" id="24739">
 				<thumbnail>
 					https://cf.geekdo-images.com/8pslSLH1wCPlO64Qb963wA__thumb/img/Y0Q9eAEfasZwjLFIjnGc5_Wd_9w=/fit-in/200x150/filters:strip_icc()/pic1918202.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/8pslSLH1wCPlO64Qb963wA__original/img/lerwLTW9sEoOOpuE6NxW5ghjyjI=/0x0/filters:format(jpeg)/pic1918202.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Polish edition" />
-
-
 				<link type="boardgamepublisher" id="5812" value="Lacerta" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2199" value="Polish" />
-
-
 			</item>
 			<item type="boardgameversion" id="27747">
 				<thumbnail>
 					https://cf.geekdo-images.com/W8WhiN9I4wDzXOjeuaQaKA__thumb/img/jjCBzRnbQhIElNW4_RCmFP3cNrE=/fit-in/200x150/filters:strip_icc()/pic1777300.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/W8WhiN9I4wDzXOjeuaQaKA__original/img/bvFWxGBnwccxArX_ltMO-Xfo088=/0x0/filters:format(jpeg)/pic1777300.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Stratelibri Italian first edition" />
-
-
 				<link type="boardgamepublisher" id="3888" value="Stratelibri" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="SL0029" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2193" value="Italian" />
-
-
 			</item>
 			<item type="boardgameversion" id="310376">
 				<thumbnail>
 					https://cf.geekdo-images.com/lKNNOBuuseN9eGVgvDMGZg__thumb/img/c2N80cfhFTjij3SDqI1XecNjMCE=/fit-in/200x150/filters:strip_icc()/pic3013781.png</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/lKNNOBuuseN9eGVgvDMGZg__original/img/DD2pnHYKeBg31KvgucU9YLBNGz4=/0x0/filters:format(png)/pic3013781.png</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Stratelibri Italian second edition" />
-
-
 				<link type="boardgamepublisher" id="3888" value="Stratelibri" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2010" />
 				<productcode value="SL0029/2" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="4.40925" />
-
-
 				<link type="language" id="2193" value="Italian" />
-
-
 			</item>
 			<item type="boardgameversion" id="213788">
 				<thumbnail>
 					https://cf.geekdo-images.com/1-u0BV_LBZuwxX0xddybJA__thumb/img/72y9VIU1Eb9Kn6pCLeLxQSpGEYQ=/fit-in/200x150/filters:strip_icc()/pic1712903.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/1-u0BV_LBZuwxX0xddybJA__original/img/jG2NHPeStEYQDr39s_X7b8h4Ctk=/0x0/filters:format(jpeg)/pic1712903.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Stratelibri Italian third edition" />
-
-
 				<link type="boardgamepublisher" id="3888" value="Stratelibri" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="8034063200123" />
 				<width value="0" />
 				<length value="0" />
 				<depth value="0" />
 				<weight value="0" />
-
-
 				<link type="language" id="2193" value="Italian" />
-
-
 			</item>
 			<item type="boardgameversion" id="81718">
 				<thumbnail>
 					https://cf.geekdo-images.com/iizwkx5MRZGPpjt4ZsqPZg__thumb/img/9PuH40FVMzSHfnW81jVblnmLS-E=/fit-in/200x150/filters:strip_icc()/pic902833.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/iizwkx5MRZGPpjt4ZsqPZg__original/img/sulU-JAT1IakASdzcn7UH1YthpE=/0x0/filters:format(jpeg)/pic902833.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Swan Panasia Chinese edition 2009" />
-
-
 				<link type="boardgamepublisher" id="9234" value="Swan Panasia Co., Ltd." />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2009" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2181" value="Chinese" />
-
-
 			</item>
 			<item type="boardgameversion" id="27305">
 				<thumbnail>
 					https://cf.geekdo-images.com/O9fG679e900C8qFqmSCzhg__thumb/img/cEGjWow4rpuhsv6cbcXaEOVVBc4=/fit-in/200x150/filters:strip_icc()/pic363468.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/O9fG679e900C8qFqmSCzhg__original/img/0Mehl0G5bSeKsFKa6uxpQ3Gm76I=/0x0/filters:format(jpeg)/pic363468.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Ystari French edition 2008" />
-
-
 				<link type="boardgamepublisher" id="2861" value="Ystari Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2187" value="French" />
-
-
 			</item>
 			<item type="boardgameversion" id="588548">
 				<thumbnail>
 					https://cf.geekdo-images.com/lEHwc5bP3HQdw8v6WZJ4zQ__thumb/img/cwOWksSp_28gNcIH_qX39Mplyx8=/fit-in/200x150/filters:strip_icc()/pic6526510.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/lEHwc5bP3HQdw8v6WZJ4zQ__original/img/lAp1PstFmoJxABoWcRJArG31HG8=/0x0/filters:format(jpeg)/pic6526510.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Ystari French edition 2012" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgamepublisher" id="2861" value="Ystari Games" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="" />
 				<width value="8.9" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="5.51156" />
-
-
 				<link type="language" id="2187" value="French" />
-
-
 			</item>
 			<item type="boardgameversion" id="189116">
 				<thumbnail>
 					https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__thumb/img/TpNF65wCIb1n3EGW18eJJ3MlRMo=/fit-in/200x150/filters:strip_icc()/pic1899157.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__original/img/V37KuMJlCzpxAilzN39BzeLvc9Q=/0x0/filters:format(jpeg)/pic1899157.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Z-Man English fourth edition" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2012" />
 				<productcode value="ZMG 7026" />
 				<width value="9" />
 				<length value="12.5984" />
 				<depth value="2.87402" />
 				<weight value="4.4" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 			<item type="boardgameversion" id="191327">
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Z-Man English third edition" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2011" />
 				<productcode value="ZMG 7026" />
 				<width value="8.94" />
 				<length value="12.5" />
 				<depth value="2.81" />
 				<weight value="0" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 			<item type="boardgameversion" id="21333">
 				<thumbnail>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__thumb/img/eqKUlyXutwySYnvZiIHAhyheZHs=/fit-in/200x150/filters:strip_icc()/pic352480.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__original/img/Y0lXwXC965KlxDsF9tFLsJENYYA=/0x0/filters:format(jpeg)/pic352480.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Z-Man first edition" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="ZMG7026" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.75" />
 				<weight value="4.85" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 			<item type="boardgameversion" id="25707">
 				<thumbnail>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__thumb/img/eqKUlyXutwySYnvZiIHAhyheZHs=/fit-in/200x150/filters:strip_icc()/pic352480.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__original/img/Y0lXwXC965KlxDsF9tFLsJENYYA=/0x0/filters:format(jpeg)/pic352480.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1"
 					value="Z-Man Games edition 2008 with Z-Deck and animeeples" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 			<item type="boardgameversion" id="297589">
 				<thumbnail>
 					https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__thumb/img/TpNF65wCIb1n3EGW18eJJ3MlRMo=/fit-in/200x150/filters:strip_icc()/pic1899157.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/3L6ZtOll9W5O6-3-EwSMyw__original/img/V37KuMJlCzpxAilzN39BzeLvc9Q=/0x0/filters:format(jpeg)/pic1899157.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Z-Man Games English fifth edition" />
-
-
 				<link type="boardgamepublisher" id="5657" value="Filosofia Éditions" />
-
-
 				<link type="boardgamepublisher" id="234" value="Lookout Games" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2013" />
 				<productcode value="ZMG 7026" />
 				<width value="9" />
 				<length value="12.5" />
 				<depth value="2.75" />
 				<weight value="0" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 			<item type="boardgameversion" id="174151">
 				<thumbnail>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__thumb/img/eqKUlyXutwySYnvZiIHAhyheZHs=/fit-in/200x150/filters:strip_icc()/pic352480.jpg</thumbnail>
 				<image>
 					https://cf.geekdo-images.com/tjrgH_wk_5dJmzchL9q7pg__original/img/Y0lXwXC965KlxDsF9tFLsJENYYA=/0x0/filters:format(jpeg)/pic352480.jpg</image>
-
-
 				<link type="boardgameversion" id="31260" value="Agricola" inbound="true" />
-
-
 				<name type="primary" sortindex="1" value="Z-Man second edition" />
-
-
 				<link type="boardgamepublisher" id="538" value="Z-Man Games" />
-
-
 				<link type="boardgameartist" id="11507" value="Klemens Franz" />
-
-
 				<yearpublished value="2008" />
 				<productcode value="ZMG7026" />
 				<width value="10.7" />
 				<length value="12.4" />
 				<depth value="2.2" />
 				<weight value="0" />
-
-
 				<link type="language" id="2184" value="English" />
-
-
 			</item>
 		</versions>
-
-
 		<statistics page="1">
 			<ratings>
 				<usersrated value="69307" />
 				<average value="7.90112" />
 				<bayesaverage value="7.77867" />
-
 				<ranks>
 					<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank"
 						value="44" bayesaverage="7.77867" />
 					<rank type="family" id="5497" name="strategygames"
 						friendlyname="Strategy Game Rank" value="45" bayesaverage="7.76492" />
 				</ranks>
-
 				<stddev value="1.54887" />
 				<median value="0" />
 				<owned value="82000" />
@@ -1623,7 +901,5 @@
 				<averageweight value="3.637" />
 			</ratings>
 		</statistics>
-
-
 	</item>
 </items>

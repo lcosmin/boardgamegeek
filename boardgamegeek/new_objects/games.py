@@ -9,6 +9,7 @@ from .comments import BoardGameComment
 from .expansions import BoardGameExpansion, BoardGameExpandee
 from .families import BoardGameFamily
 from .categories import BoardGameCategory
+from .implementations import BoardGameImplementation
 from .mechanics import BoardGameMechanic
 from .designers import BoardGameDesigner
 from .publishers import BoardGamePublisher
@@ -27,18 +28,17 @@ class BaseGame(BaseModel):
     versions: List[BoardGameVersion] = []
     yearpublished: int
 
-    minplayers: int
-    maxplayers: int
-    minplaytime: int
-    maxplaytime: int
-    playingtime: int
+    minplayers: Optional[int] = None
+    maxplayers: Optional[int] = None
+    minplaytime: Optional[int] = None
+    maxplaytime: Optional[int] = None
+    playingtime: Optional[int] = None
 
     # TODO: stats should be in derived classes
 
     # def __init__(self, data):
 
-    #     self._thumbnail = fix_url(data["thumbnail"]) if "thumbnail" in data else None
-    #     self._image = fix_url(data["image"]) if "image" in data else None
+
 
     #     self._versions = []
     #     self._versions_set = set()
@@ -70,7 +70,7 @@ class CollectionBoardGame(BaseGame):
     # TODO: does this need to have a type ?
 
     lastmodified: str   # TODO: datetime.datetime ?
-    versions: List[BoardGameVersion]
+    versions: List[BoardGameVersion] = []
     numplays: int = 0
     own: bool = False
     preordered: bool = False
@@ -79,7 +79,7 @@ class CollectionBoardGame(BaseGame):
     wanttobuy: bool = False
     fortrade: bool = False
     wishlist: bool = False
-    wishlistpriority: int
+    wishlistpriority: Optional[int] = None
     comment: str = ""
 
     # def __init__(self, data):
@@ -112,20 +112,26 @@ class BoardGame(BaseGame):
     families: List[BoardGameFamily]
     expansions: List[BoardGameExpansion]
     expands: List[BoardGameExpandee]
-    implementations: List[str]
-    versions: List[BoardGameVersion]
+    implementations: List[BoardGameImplementation]
+    versions: List[BoardGameVersion] = []
     categories: List[BoardGameCategory]
     mechanics: List[BoardGameMechanic]
     designers: List[BoardGameDesigner]
+    publishers: List[BoardGamePublisher]
     artists: List[BoardGameArtist]
-    videos: List[BoardGameVideo]
+    videos: List[BoardGameVideo] = []
     accessory: bool
     expansion: bool
-    minage: int
+    minage: Optional[int] = None
 
-    suggested_numplayers: SuggestedNumplayersPoll
-    suggested_playerage: SuggestedPlayerAgePoll
-    language_dependence: LanguageDependencePoll
+    suggested_numplayers: Optional[SuggestedNumplayersPoll] = None
+    suggested_playerage: Optional[SuggestedPlayerAgePoll] = None
+    language_dependence: Optional[LanguageDependencePoll] = None
+
+
+    @property
+    def bgg_rank(self) -> Optional[int]:
+        return self.stats.bgg_rank
 
 
     # def __init__(self, data):
