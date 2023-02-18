@@ -285,7 +285,7 @@ class BGGClient(BGGCommon):
         # TODO: lazy loading of members?
 
         # Add the first page of members
-        added_member = add_guild_members_from_xml(guild, xml_root)
+        guild, added_member = add_guild_members_from_xml(guild, xml_root)
 
         try:
             call_progress_cb(progress, len(guild), guild.members_count)
@@ -303,7 +303,7 @@ class BGGClient(BGGCommon):
                 params={"id": guild_id, "members": 1, "page": page},
             )
 
-            added_member = add_guild_members_from_xml(guild, xml_root)
+            guild, added_member = add_guild_members_from_xml(guild, xml_root)
 
             try:
                 call_progress_cb(progress, len(guild), guild.members_count)

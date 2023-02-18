@@ -1,11 +1,11 @@
 import logging
 import html
 
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Tuple
 
-from ..objects.guild import Guild
-from ..exceptions import BGGMalformedResponseError
-from ..utils import xml_subelement_text
+from ..new_objects.guilds import Guild, GuildMember
+from ..exceptions import BGGMalformedResponseError, BGGItemNotFoundError, BGGApiError
+from ..utils import xml_subelement_text, parse_date
 
 
 if TYPE_CHECKING:
@@ -17,8 +17,17 @@ log = logging.getLogger("boardgamegeek.loaders.guild")
 
 def create_guild_from_xml(xml_root: "Element") -> Guild:
 
-    if "name" not in xml_root.attrib:
-        raise BGGMalformedResponseError("'name' not found")
+    # If the guild is not found, the returned XML contains an
+    # <error>...</error> message
+    err_msg = xml_subelement_text(xml_root, "error", quiet=True)
+    if err_msg:
+        if "not found" in err_msg:
+            raise BGGItemNotFoundError
+
+        log.error(f"error returned from the API while processing guild data: {err_msg}")
+
+        # FIXME: make sure the exceptions are consistent
+        raise BGGApiError(err_msg)
 
     try:
         data = {"name": xml_root.attrib["name"],
@@ -31,7 +40,7 @@ def create_guild_from_xml(xml_root: "Element") -> Guild:
                 "description": xml_subelement_text(xml_root, "description", convert=html.unescape, quiet=True)}
     except KeyError as e:
         raise BGGMalformedResponseError(f"'{e}' missing from the XML")
-    except ValueError as e:
+    except Exception as e:
         raise BGGMalformedResponseError(f"invalid XML: {e}")
 
     # Grab location info
@@ -48,10 +57,10 @@ def create_guild_from_xml(xml_root: "Element") -> Guild:
     if members is not None:
         data["member_count"] = int(members.attrib["count"])
 
-    return Guild(data)
+    return Guild(**data)
 
 
-def add_guild_members_from_xml(guild, xml_root):
+def add_guild_members_from_xml(guild: Guild, xml_root: "Element") -> Tuple[Guild, bool]:
     """
     Processes the XML and adds members to ``guild``
     :param guild: the :py:class:`boardgamegeek.Guild` object to add members to
@@ -59,10 +68,17 @@ def add_guild_members_from_xml(guild, xml_root):
     :return: True if at least a member was added, False otherwise
     """
 
-    added_items = False
+    data = guild.dict()
+
+    added_members = False
 
     for member in xml_root.findall(".//member"):
-        guild.add_member(member.attrib["name"])
-        added_items = True
+        added_members = True
+        m = GuildMember(name=member.attrib["name"],
+                        date=parse_date(member.attrib["date"]))
+        data["members"].append(m)
 
-    return added_items
+    if added_members:
+        return Guild(**data), True
+    else:
+        return guild, False
