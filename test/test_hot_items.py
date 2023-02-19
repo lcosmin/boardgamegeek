@@ -1,57 +1,43 @@
-import time
+import pydantic
 import pytest
 
-from boardgamegeek import BGGError, BGGValueError
-from boardgamegeek.objects.hotitems import HotItems, HotItem
+from boardgamegeek import BGGError
+from boardgamegeek.new_objects.hotitems import HotItems, HotItem
+from boardgamegeek.consts import BGGHotItemChoices
 
 from _common import *
 
 
-def test_get_hot_items_invalid_type(bgg):
-    with pytest.raises(BGGValueError):
-        bgg.hot_items("invalid type")
+def test_get_hot_items_invalid_type(mocked_bgg: BGGClient):
+    with pytest.raises(pydantic.ValidationError):
+        mocked_bgg.hot_items("invalid type")
 
 
-def test_get_hot_items_boardgames(bgg, mocker, null_logger):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
+def test_get_hot_items_boardgames(mocked_bgg: BGGClient):
 
-    for item in bgg.hot_items("boardgame"):
+    for item in mocked_bgg.hot_items(BGGHotItemChoices.BOARD_GAME):
         assert type(item.id) == int
-        assert len(item.name) > 0
+        assert item.name
         assert type(item.rank) == int
-        assert type(item.year) in [int, type(None)]
+        assert type(item.yearpublished) == int
         # test that all thumbnails have been fixed (http:// added)
         # note: I guess this could fail if the boardgame has no thumbnail...
         assert item.thumbnail.startswith("https://")
-        item._format(null_logger)
 
 
-def test_get_hot_items_boardgamepersons(bgg, mocker, null_logger):
-    mock_get = mocker.patch("requests.sessions.Session.get")
-    mock_get.side_effect = simulate_bgg
-
-    for item in bgg.hot_items("boardgameperson"):
+def test_get_hot_items_boardgamepersons(mocked_bgg: BGGClient):
+    # The API doesn't return data for this anymore?
+    for item in mocked_bgg.hot_items(BGGHotItemChoices.BOARD_GAME_PERSON):
         assert type(item.id) == int
-        assert len(item.name) > 0
+        assert item.name
         assert type(item.rank) == int
-        assert item.year is None
-
-        item._format(null_logger)
+        assert item.yearpublished is None
 
 
-def test_hot_items_initial_data():
+def test_get_hot_items_rpgcompany(mocked_bgg: BGGClient):
+    for item in mocked_bgg.hot_items(BGGHotItemChoices.RPG_COMPANY):
+        assert type(item.id) == int
+        assert item.name
+        assert type(item.rank) == int
+        assert item.yearpublished is None
 
-    # test that exception is raised if invalid initial data is given when trying to create a HotItems object
-    with pytest.raises(BGGError):
-        HotItems({"items": [{"id": 100, "name": "hotitem"}]})
-
-    h = HotItems({"items": [{"id": 100, "name": "hotitem", "rank": 10}]})
-    with pytest.raises(BGGError):
-        h.add_hot_item({"id": 100, "name": "hotitem"})
-
-    assert type(h[0]) == HotItem
-    assert len(h) == 1
-    assert h[0].id == 100
-    assert h[0].name == "hotitem"
-    assert h[0].rank == 10

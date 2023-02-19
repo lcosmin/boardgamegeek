@@ -484,7 +484,8 @@ class BGGClient(BGGCommon):
 
         return plays
 
-    def hot_items(self, item_type):
+    @validate_arguments
+    def hot_items(self, item_type: BGGHotItemChoices) -> "HotItems":
         """
         Return the list of "Hot Items"
 
@@ -499,20 +500,12 @@ class BGGClient(BGGCommon):
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
         :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
         """
-        if item_type not in HOT_ITEM_CHOICES:
-            raise ValueError("invalid type specified")
+        params = {"type": item_type.value}
 
-        params = {"type": item_type}
+        xml_root = self._request_and_parse_xml(self._hot_api_url, params=params)
 
-        xml_root = self._request_and_parse_xml(
-            self._hot_api_url,
-            params=params,
-        )
+        return create_hot_items_from_xml(xml_root)
 
-        hot_items = create_hot_items_from_xml(xml_root)
-        add_hot_items_from_xml(hot_items, xml_root)
-
-        return hot_items
 
     def collection(
         self,

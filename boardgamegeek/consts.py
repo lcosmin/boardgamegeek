@@ -51,3 +51,14 @@ class BGGRestrictCollectionTo(Enum):
     RPG = "rpgitem"
     RPG_ISSUE = "rpgissue"
     VIDEO_GAME = "videogame"
+
+
+class BGGHotItemChoices(Enum):
+    BOARD_GAME = "boardgame"
+    RPG = "rpg"
+    VIDEO_GAME = "videogame"
+    BOARD_GAME_PERSON = "boardgameperson"
+    RPG_PERSON = "rpgperson"
+    BOARD_GAME_COMPANY = "boardgamecompany"
+    RPG_COMPANY = "rpgcompany"
+    VIDEO_GAME_COMPANY = "videogamecompany"
