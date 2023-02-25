@@ -64,14 +64,14 @@ def xml():
     return ET.fromstring(xml_code)
 
 
-@pytest.fixture
-def bgg():
-    return BGGClient(client=LimiterSession())
+# @pytest.fixture
+# def bgg():
+#     return BGGClient(client=LimiterSession())
 
 
-@pytest.fixture
-def legacy_bgg():
-    return BGGClientLegacy(client=LimiterSession())
+# @pytest.fixture
+# def legacy_bgg():
+#     return BGGClientLegacy(client=LimiterSession())
 
 
 @pytest.fixture
@@ -102,7 +102,7 @@ class MockResponse:
 class MockedBggSession(Session):
     """Simulate a real requests.Session, but returns the response from a file instead
        of actually performing the request."""
-    def get(self, url: str, params: dict):
+    def get(self, url: str, timeout: float, params: dict):
 
         # XML2 API requests are in the following form: https://boargamegeek.com/xmlapi2/<entrypoint>?param1=value1&param2=value2&etc...
         last_slash = url.rindex('/')
