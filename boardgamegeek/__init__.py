@@ -14,14 +14,14 @@ from .exceptions import BGGError, BGGApiError, BGGApiTimeoutError, BGGItemNotFou
 
 from .client import LimiterSession, MemoryCachedLimiterSession, SqliteCachedLimiterSession
 
-from .consts import BGGRestrictDomainTo, BGGChoose
+from .consts import BGGRestrictDomainTo, SearchResultChoice
 
 from importlib.metadata import version
 
 __version__ = version("boardgamegeek")
 
 
-__all__ = ["BGGClient", "BGGChoose", "SearchItemType", "BGGRestrictDomainTo",
+__all__ = ["BGGClient", "SearchResultChoice", "SearchItemType", "BGGRestrictDomainTo",
            "BGGRestrictCollectionTo", "BGGError", "BGGApiError",
            "BGGApiTimeoutError", "BGGItemNotFoundError",
            "LimiterSession", "MemoryCachedLimiterSession", "SqliteCachedLimiterSession"]

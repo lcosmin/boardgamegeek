@@ -46,7 +46,7 @@ from .loaders.users import create_user_from_xml, add_user_buddies_and_guilds_fro
 from .loaders.search import create_search_results_from_xml
 
 
-from .consts import BGGChoose, BGGRestrictDomainTo, BGGRestrictCollectionTo
+from .consts import SearchResultChoice, BGGRestrictDomainTo, BGGRestrictCollectionTo
 from .consts import BGGHotItemChoices
 
 
@@ -191,7 +191,7 @@ class BGGClient(BGGCommon):
         )
 
     @validate_arguments
-    def get_game_id(self, name: str, choose: BGGChoose = BGGChoose.FIRST) -> int:
+    def get_game_id(self, name: str, choose: SearchResultChoice = SearchResultChoice.FIRST) -> int:
         """
         Returns the BGG ID of a game, searching by name
 
@@ -221,10 +221,10 @@ class BGGClient(BGGCommon):
         if not res:
             raise BGGItemNotFoundError("can't find '{}'".format(name))
 
-        if choose == BGGChoose.FIRST:
+        if choose == SearchResultChoice.FIRST:
             return res[0].id
 
-        if choose == BGGChoose.RECENT:
+        if choose == SearchResultChoice.RECENT:
             # choose the result with the biggest year
             return max(res, key=lambda x: x.year if x.year is not None else -300000).id
 
@@ -756,11 +756,12 @@ class BGGClient(BGGCommon):
 
         return game_list
 
+    @validate_arguments
     def game(
         self,
         name: Optional[str] = None,
-        game_id: Optional[int] = None,
-        choose: BGGChoose = BGGChoose.FIRST,
+        game_ids: Optional[Union[int, List[int]]] = None,
+        choose: SearchResultChoice = SearchResultChoice.FIRST,
         versions: bool = False,
         videos: bool = False,
         historical: bool = False,
@@ -793,22 +794,22 @@ class BGGClient(BGGCommon):
         :raises: :py:exc:`boardgamegeek.exceptions.BoardGameGeekTimeoutError` if there was a timeout
         """
 
-        if not name and game_id is None:
+        if not name and game_ids is None:
             raise BGGError("game name or id not specified")
 
-        if game_id is None:
-            game_id = self.get_game_id(name, choose=choose)
-            if game_id is None:
+        if game_ids is None:
+            game_ids = [self.get_game_id(name, choose=choose)]
+            if game_ids is None:
                 raise BGGItemNotFoundError
 
         log.debug(
             "retrieving game id {}{}".format(
-                game_id, " ({})".format(name) if name is not None else ""
+                game_ids, " ({})".format(name) if name is not None else ""
             )
         )
 
         params = {
-            "id": game_id,
+            "id": game_ids,
             "versions": int(versions),
             "videos": int(videos),
             "historical": int(historical),

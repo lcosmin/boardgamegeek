@@ -1,7 +1,7 @@
 from enum import Enum
 
 
-class BGGChoose(Enum):
+class SearchResultChoice(Enum):
     """
     Constants indicating how a game should be chosen when performing a search by name
     """

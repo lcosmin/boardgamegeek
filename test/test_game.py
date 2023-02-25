@@ -7,7 +7,7 @@ import sys
 import time
 
 from _common import *
-from boardgamegeek import BGGError, BGGItemNotFoundError, BGGChoose
+from boardgamegeek import BGGError, BGGItemNotFoundError, SearchResultChoice
 from boardgamegeek.new_objects.games import BoardGameVideo, BoardGameVersion, BoardGame
 from boardgamegeek.new_objects.stats import BoardGameRank
 
@@ -262,10 +262,10 @@ def test_get_game_id_by_name(mocked_bgg: BGGClient):
     # Use the game "Eclipse" to test the game choosing methods
     all_eclipse_games = mocked_bgg.games("eclipse")
 
-    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.FIRST)
+    game_id = mocked_bgg.get_game_id("eclipse", choose=SearchResultChoice.FIRST)
     assert game_id == all_eclipse_games[0].id
 
-    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.RECENT)
+    game_id = mocked_bgg.get_game_id("eclipse", choose=SearchResultChoice.RECENT)
     recent_year = -100000
     recent_id = None
     for g in all_eclipse_games:
@@ -274,7 +274,7 @@ def test_get_game_id_by_name(mocked_bgg: BGGClient):
             recent_year = g.yearpublished
     assert game_id == recent_id
 
-    game_id = mocked_bgg.get_game_id("eclipse", choose=BGGChoose.BEST_RANK)
+    game_id = mocked_bgg.get_game_id("eclipse", choose=SearchResultChoice.BEST_RANK)
     best_rank = 1000000000
     best_id = None
     for g in all_eclipse_games:
