@@ -26,6 +26,7 @@ from requests.adapters import Retry, HTTPAdapter
 
 from .objects.user import User
 from .objects.search import SearchResult
+from .new_objects.plays import PlayItemType, Plays
 from .new_objects.search import SearchResult, SearchItemType
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
@@ -38,6 +39,7 @@ from .loaders import create_plays_from_xml, add_plays_from_xml
 from .loaders import create_hot_items_from_xml, add_hot_items_from_xml
 from .loaders import create_collection_from_xml
 from .loaders import create_game_from_xml, add_game_comments_from_xml
+from .loaders.plays import create_plays_from_xml, add_plays_from_xml
 from .loaders.search import create_search_results_from_xml
 
 
@@ -390,7 +392,7 @@ class BGGClient(BGGCommon):
         progress: Optional[Callable] = None,
         min_date: Optional[datetime.datetime] = None,
         max_date: Optional[datetime.datetime] = None,
-        subtype: BGGRestrictPlaysTo = BGGRestrictPlaysTo.BOARD_GAME,
+        subtype: Optional[PlayItemType] = PlayItemType.BOARD_GAME,
     ):
         if not name and not game_id:
             raise ValueError("no user name or game specified")
@@ -398,36 +400,42 @@ class BGGClient(BGGCommon):
         if name and game_id:
             raise ValueError("can't retrieve by user and by game at the same time")
 
+        params: Dict[str, Union[str, int]] = {}
 
-        params: Dict[str, Union[str, int]] = {"subtype": subtype.value}
+        if subtype is not None:
+            params["subtype"] = subtype.value
 
         if name:
             params["username"] = name
-            game_id = None
         elif game_id is not None:
+            params["id"] = game_id
 
+        if min_date is not None:
+            params["mindate"] = min_date.strftime("%Y-%m-%d")
 
+        if max_date is not None:
+            params["maxdate"] = max_date.strftime("%Y-%m-%d")
 
         xml_root = self._request_and_parse_xml(
             self._plays_api_url,
             params=params,
         )
 
-        plays = create_plays_from_xml(xml_root, game_id)
-        added_plays = add_plays_from_xml(plays, xml_root)
+        plays = create_plays_from_xml(xml_root)
 
         try:
-            call_progress_cb(progress, len(plays), plays.plays_count)
+            call_progress_cb(progress, len(plays.plays), plays.total)
         except:
             return plays
 
         page = 1
 
+        added_plays = len(plays.plays) > 0
         # Since the BGG API doesn't seem to report the total number of plays for games correctly (it's 0), just
         # continue until we can't add anymore
         while added_plays:
             page += 1
-            log.debug("fetching page {} of plays".format(page))
+            log.debug(f"fetching page {page} of plays")
 
             params["page"] = page
 
@@ -437,10 +445,11 @@ class BGGClient(BGGCommon):
                 params=params,
             )
 
-            added_plays = add_plays_from_xml(plays, xml_root)
+            plays, added_plays = add_plays_from_xml(plays, xml_root)
 
             try:
-                call_progress_cb(progress, len(plays), plays.plays_count)
+                # TODO: add __len__ to objects where it makes sense
+                call_progress_cb(progress, len(plays.plays), plays.total)
             except:
                 break
 

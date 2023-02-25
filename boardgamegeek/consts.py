@@ -1,7 +1,6 @@
 from enum import Enum
 
 
-
 class BGGChoose(Enum):
     """
     Constants indicating how a game should be chosen when performing a search by name
@@ -21,15 +20,6 @@ class BGGRestrictDomainTo(Enum):
     RPG = "rpg"
     VIDEO_GAME = "videogame"
 
-
-
-
-class BGGRestrictPlaysTo(Enum):
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXTENSION = "boardgameexpansion"
-    BOARD_GAME_ACCESSORY = "boardgameaccessory"
-    RPG = "rpgitem"
-    VIDEO_GAME = "videogame"
 
 
 class BGGRestrictCollectionTo(Enum):

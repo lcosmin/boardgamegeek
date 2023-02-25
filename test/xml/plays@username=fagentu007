@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plays username="fagentu007" userid="818216" total="33" page="1"
+	termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+	<play id="69239550" date="2023-02-18" quantity="1" length="192" incomplete="1" nowinstats="0"
+		location="DejaVU Cocktail Pub">
+		<item name="Alice is Missing" objecttype="thing" objectid="311654">
+			<subtypes>
+				<subtype value="rpgitem" />
+			</subtypes>
+		</item>
+		<comments>script(&apos;hi&apos;);</comments>
+		<players>
+			<player username="" userid="0" name="" startposition="A" color="" score="123" new="1"
+				rating="0" win="0" />
+		</players>
+	</play>
+	<play id="17162553" date="2016-01-07" quantity="1" length="65" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+		<players>
+			<player username="fagentu007" userid="818216" name="Cos Min" startposition="1"
+				color="Red" score="1028" new="1" rating="10" win="1" />
+			<player username="" userid="0" name="Ion" startposition="A" color="Blue" score="928"
+				new="0" rating="5" win="1" />
+			<player username="" userid="0" name="" startposition="" color="" score="" new="0"
+				rating="0" win="0" />
+		</players>
+	</play>
+	<play id="17163765" date="2016-01-07" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="17054463" date="2016-01-01" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="17036916" date="2015-12-31" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Saboteur" objecttype="thing" objectid="9220">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="17036918" date="2015-12-31" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Saboteur" objecttype="thing" objectid="9220">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16975634" date="2015-12-27" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Russian Railroads" objecttype="thing" objectid="144733">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16952009" date="2015-12-26" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16953642" date="2015-12-26" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16955262" date="2015-12-26" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16938563" date="2015-12-25" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="The Voyages of Marco Polo" objecttype="thing" objectid="171623">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16753679" date="2015-12-06" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="The Voyages of Marco Polo" objecttype="thing" objectid="171623">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16617864" date="2015-11-23" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16618430" date="2015-11-23" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16603235" date="2015-11-22" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Power Grid Deluxe: Europe/North America" objecttype="thing" objectid="155873">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16567231" date="2015-11-19" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16567456" date="2015-11-19" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16568347" date="2015-11-19" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16568710" date="2015-11-19" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16298866" date="2015-10-21" quantity="1" length="240" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Robinson Crusoe: Adventures on the Cursed Island" objecttype="thing"
+			objectid="121921">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="15210592" date="2015-06-28" quantity="4" length="60" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16177644" date="2015-06-28" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="16177645" date="2015-06-28" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Pandemic" objecttype="thing" objectid="30549">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="13727199" date="2015-01-19" quantity="1" length="75" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Caverna: The Cave Farmers" objecttype="thing" objectid="102794">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+		<players>
+			<player username="fagentu007" userid="818216" name="cos" startposition="" color=""
+				score="50" new="0" rating="0" win="1" />
+			<player username="" userid="0" name="vio" startposition="" color="" score="32" new="0"
+				rating="0" win="0" />
+		</players>
+	</play>
+	<play id="12671517" date="2014-09-14" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Thunderstone Advance: Towers of Ruin" objecttype="thing" objectid="116998">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12680692" date="2014-09-14" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="Ludic">
+		<item name="Thunderstone Advance: Towers of Ruin" objecttype="thing" objectid="116998">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12649971" date="2014-09-10" quantity="1" length="80" incomplete="1" nowinstats="0"
+		location="">
+		<item name="Thunderstone Advance: Towers of Ruin" objecttype="thing" objectid="116998">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12441518" date="2014-08-13" quantity="1" length="200" incomplete="0" nowinstats="0"
+		location="DejaVU Cocktail Pub">
+		<item name="Eldritch Horror" objecttype="thing" objectid="146021">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12414780" date="2014-08-10" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Eldritch Horror" objecttype="thing" objectid="146021">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12385967" date="2014-08-06" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Praetor" objecttype="thing" objectid="137776">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12338427" date="2014-07-30" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="DejaVU Cocktail Pub">
+		<item name="Camel Up" objecttype="thing" objectid="153938">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12338446" date="2014-07-30" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Istanbul" objecttype="thing" objectid="148949">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12186824" date="2014-07-09" quantity="1" length="0" incomplete="0" nowinstats="0"
+		location="">
+		<item name="Lords of Waterdeep" objecttype="thing" objectid="110327">
+			<subtypes>
+				<subtype value="boardgame" />
+			</subtypes>
+		</item>
+		<players>
+			<player username="fagentu007" userid="818216" name="cosmin" startposition="1"
+				color="blue" score="123" new="0" rating="9" win="1" />
+			<player username="" userid="0" name="dummy" startposition="2" color="red" score="56"
+				new="1" rating="0" win="0" />
+		</players>
+	</play>
+</plays>

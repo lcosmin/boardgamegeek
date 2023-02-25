@@ -1,1046 +1,1197 @@
-<?xml version="1.0" encoding="utf-8"?><plays total="129" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
-<play id="60805789" userid="67999" date="2022-05-13" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="58744219" userid="728093" date="2022-02-26" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="58396992" userid="8179" date="2022-02-13" quantity="1" length="300" incomplete="0" nowinstats="0" location="Basement">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>1940 scenario solo; German tactical victory</comments>
-									<players>
-									<player username="SnowWarrior" userid="8179" name="Jonathan Snowden" startposition="" color="" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="58397024" userid="8179" date="2022-02-12" quantity="1" length="120" incomplete="1" nowinstats="0" location="Basement">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>1940 scenario solitaire; big German loss - took too long to take France</comments>
-									<players>
-									<player username="SnowWarrior" userid="8179" name="Jonathan Snowden" startposition="" color="" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="53825470" userid="2894970" date="2021-08-26" quantity="4" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="53308646" userid="1050" date="2021-08-02" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="52595132" userid="2096441" date="2021-07-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="50527742" userid="735542" date="2021-04-07" quantity="5" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="47908984" userid="266999" date="2020-12-28" quantity="1" length="120" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Solo 1940 scenario. Allied decisive victory.</comments>
-								</play>
-	<play id="46609834" userid="228673" date="2020-10-30" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="45218583" userid="505965" date="2020-08-24" quantity="1" length="1500" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>With a &quot;peace strategy&quot; from the German, the Allied won in summer 1945. I was the German, and Russia was about to surrender two times ( 0 pt on the surrender list !  )
-But when Italy fall, all my south exploded and the allied raced to Berlin.
-A Great game !</comments>
-								</play>
-	<play id="42750794" userid="2522749" date="2020-04-30" quantity="6" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="42698231" userid="131908" date="2020-04-27" quantity="15" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="41897106" userid="171971" date="2020-03-24" quantity="2" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="42026791" userid="8179" date="2020-03-01" quantity="1" length="840" incomplete="0" nowinstats="0" location="Temple, TX">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>‘41 scenario. I was Western Allies.</comments>
-								</play>
-	<play id="40038695" userid="304209" date="2019-12-29" quantity="1" length="360" incomplete="1" nowinstats="0" location="Craig&apos;s">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-									<players>
-									<player username="pete6982" userid="304209" name="Peter Hansen" startposition="" color="" score="" new="0" rating="0" win="0" />
-						<player username="Craig Ceja" userid="185271" name="Craig Ceja" startposition="" color="" score="" new="0" rating="0" win="0" />
-						<player username="Seabass93" userid="1302479" name="Michael Bass" startposition="" color="" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="39839544" userid="304209" date="2019-12-26" quantity="1" length="180" incomplete="1" nowinstats="0" location="Meta-Games Unlimited">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="38440900" userid="439755" date="2019-10-24" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="33941271" userid="506595" date="2019-02-17" quantity="1" length="360" incomplete="1" nowinstats="1" location="De Bello Ludico (Cerveteri - RM)">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-									<players>
-									<player username="Riccardo Rigillo" userid="506595" name="Riccardo Rigillo" startposition="" color="URSS/France" score="" new="1" rating="0" win="0" />
-						<player username="" userid="0" name="Maurizio Catacchini" startposition="" color="Germany/Italy" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Marco Lombardi" startposition="" color="Britain/USA" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="30768892" userid="1936745" date="2018-08-27" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="27812863" userid="8179" date="2018-02-24" quantity="1" length="1080" incomplete="0" nowinstats="0" location="Temple, TX">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="26836446" userid="1128673" date="2018-01-04" quantity="2" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="33532682" userid="28459" date="2018-01-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="24624951" userid="523013" date="2017-08-13" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="24196405" userid="1610903" date="2017-07-15" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="23572725" userid="1580623" date="2017-06-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="23572737" userid="1580623" date="2017-06-01" quantity="53" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="21887741" userid="417191" date="2017-02-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20996901" userid="21780" date="2016-12-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20685921" userid="228673" date="2016-11-10" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20641397" userid="266999" date="2016-11-06" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20512206" userid="266999" date="2016-10-27" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20122158" userid="663310" date="2016-09-22" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="20021703" userid="858959" date="2016-09-12" quantity="3" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="19719271" userid="378866" date="2016-08-16" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="18712896" userid="1309820" date="2016-05-17" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="18712901" userid="1309820" date="2016-05-17" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="18638022" userid="5310" date="2016-05-10" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="17849440" userid="421411" date="2016-03-02" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="15979062" userid="94078" date="2015-09-13" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="15893027" userid="228673" date="2015-09-07" quantity="3" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="15837147" userid="1014677" date="2015-09-02" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="14556213" userid="135936" date="2015-04-16" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Played pre-BGG</comments>
-								</play>
-	<play id="14149080" userid="199514" date="2015-03-04" quantity="5" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="13757151" userid="378866" date="2015-01-19" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="15429020" userid="66008" date="2014-11-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="12788016" userid="240730" date="2014-10-02" quantity="10" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="13090925" userid="70407" date="2014-09-11" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Axis ekes out marginal victory with 28 objective hexes at end of winter 1944.</comments>
-								</play>
-	<play id="12554939" userid="378866" date="2014-08-28" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="11833219" userid="23955" date="2014-05-18" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="11359982" userid="146547" date="2014-03-11" quantity="15" length="600" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>So much plays, as of this date. Still running games with friends, alternating sides from game to game.</comments>
-								</play>
-	<play id="13604545" userid="438985" date="2014-01-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>8th play
-Dble move allies Fall 39/II &amp; Winter 39/I
-(Allied error !!!)
-double move axis:winter 39/II &amp; Spring 40/I 
-aXIS FAILED IN  USING THAT !!!
-
-Fr conquered Fall 40/II
-Germany conquered Summer 42/II
-
-same mistake of Axis as in game  five:
-North germany not defended enough: invasion by wilhelmshaven and berlin, essen and leipzig conquered by GB/US !!!
-</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="GB/US" score="Decisive" new="0" rating="0" win="1" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR" score="Decisive" new="0" rating="0" win="1" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color="Axis" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="12194831" userid="913265" date="2013-12-31" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="10377478" userid="369547" date="2013-10-25" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="10360852" userid="159357" date="2013-10-21" quantity="1" length="180" incomplete="1" nowinstats="0" location="Warren&apos;s Place">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>This was really just a tutorial to introduce Vinny and Warren to the game, in preparation of playing AWAW.</comments>
-									<players>
-									<player username="Gwfalcon" userid="159357" name="George" startposition="" color="Tutor" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Vinny" startposition="" color="Axis" score="" new="1" rating="0" win="0" />
-						<player username="mindphaser1" userid="130259" name="Warren" startposition="" color="Allies" score="" new="1" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="10301048" userid="159357" date="2013-10-11" quantity="1" length="360" incomplete="0" nowinstats="0" location="Falconer Common">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Played with Darryl despite having just one evening to play and Darryl new to the game, wow. We played until winter 41 with a low winter roll (a two) and Papa Hoth one hex from Moscow and Gorki. German airborne had taken Malta and Mussallini had just driven tanks in behind Alexandria, almost closing the canal. I love getting games like this in. </comments>
-									<players>
-									<player username="dadam" userid="414731" name="Darryl" startposition="" color="Allies" score="Looking Rough" new="1" rating="0" win="0" />
-						<player username="Gwfalcon" userid="159357" name="George" startposition="" color="Axis" score="Looking Good" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="9922105" userid="47110" date="2013-08-06" quantity="5" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="9851943" userid="159357" date="2013-07-25" quantity="1" length="300" incomplete="1" nowinstats="0" location="Falconer Common">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Played a solo just for the heck of it. Went with a fairly normal strategy. It worked very well, the Germans were a bit ahead in Fall 43. Posted a cool shot from this game.</comments>
-									<players>
-									<player username="Gwfalcon" userid="159357" name="George" startposition="" color="" score="Germans Strong" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="9463795" userid="66809" date="2013-05-16" quantity="1" length="0" incomplete="0" nowinstats="0" location="Vilafranca">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Ended Autumn 1942
-
-Axis (Alex and Marià) surrendered after successful US-UK (Pere T and Pere M) invasion of France and Netherlands which resulted in a weak position for the Axis in the Western theater.
-
-Axis control of Mediterranean-North African-Eastern theater (from Gibraltar, Spain and Morocco to Lebanon, except Tunisia and Egypt). Non-invaded USRR quickly controlled Finland.</comments>
-								</play>
-	<play id="9344623" userid="66809" date="2013-04-18" quantity="1" length="0" incomplete="0" nowinstats="0" location="Vilafranca">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Ended Summer 1941
-
-Allied-USSR (Pere T, Pere M and Teri) surrendered after decisive Axis (Alex and Marià) victories in France, Yugoslavia, Egypt, Turkey and Near East colonies.</comments>
-								</play>
-	<play id="9227976" userid="66809" date="2013-04-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="Vilafranca">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Introductory game</comments>
-									<players>
-									<player username="" userid="0" name="Alex" startposition="" color="Germany" score="" new="0" rating="0" win="0" />
-						<player username="Pitarque" userid="66809" name="Marià" startposition="" color="Italy" score="" new="1" rating="0" win="0" />
-						<player username="" userid="0" name="Pere M." startposition="" color="France - USA" score="" new="1" rating="0" win="0" />
-						<player username="Kingpri" userid="145563" name="Pere T." startposition="" color="UK" score="" new="0" rating="0" win="0" />
-						<player username="PereIII" userid="299249" name="Teri" startposition="" color="URSS" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="11370839" userid="438985" date="2013-03-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>7th Play
-FR Surrender Fall 40/II
-USSR surrender summer 43/I
-</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="FR/USSR" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="Axis" score="Tactical" new="0" rating="0" win="1" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color="GB/US" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="8492594" userid="2357" date="2012-12-05" quantity="14" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="8492595" userid="2357" date="2012-12-05" quantity="14" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="9018270" userid="438985" date="2012-11-28" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>6th play
-FR surrender Fall 41/II !!!
-germany give up fall 43 (really germany could have been conquered Winter 43
-&quot;tripple shot gun: double allied moves winter 42/II &amp; Spring 43/I + allied Variant N°23 general strike in italy for spring 43/II
-Italy surrender spring 43/I
-</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="GB/US" score="Decisive" new="0" rating="0" win="1" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR" score="decisive" new="0" rating="0" win="1" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="" color="Axis" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="7759733" userid="199241" date="2012-07-08" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="8408740" userid="70407" date="2012-06-16" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="23903483" userid="505965" date="2012-06-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="9018271" userid="438985" date="2012-05-30" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>5th Play
-Fr surrender Fall 40/II
-USSR Surrender Fall 42/II !!!
-Germany surrender Winter 42/II !!!!
-(invasion north germany: Hamburg)
-Published in forum session: Churchill&apos;s dream
-https://boardgamegeek.com/thread/1172258/churchills-dream
-
-
-</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="Axis" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR" score="" new="0" rating="0" win="0" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color="GB/US" score="Decisive" new="0" rating="0" win="1" />
-						</players>
-					</play>
-	<play id="9018274" userid="438985" date="2012-05-16" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>4th play
-
-Stalemate
-
-Rome taken by allies in winter 39/I and by Axis Winter 39/II.
-we decide to nullify that game and start another one</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="Axis" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR" score="" new="0" rating="0" win="0" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color="" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="44954925" userid="505965" date="2012-05-08" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="7313956" userid="266999" date="2012-04-06" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="7272609" userid="39386" date="2012-03-28" quantity="3" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="11370812" userid="438985" date="2012-03-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>3rd play
-FR surrender Fall 40
-USSR surrender Winter 42, US/GB Give up    
-
-
-      </comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="Campaign" color="GB/US" score="" new="0" rating="0" win="0" />
-						<player username="" userid="0" name="Henri" startposition="Campaign" color="Axis" score="Decisive" new="0" rating="0" win="1" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color="FR/USSR" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="6799446" userid="286637" date="2011-12-28" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="7757029" userid="438985" date="2011-12-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="Paris">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>2nd play
-axis surrender: Summer 44
-(Russian conquered Berlin, and  Leipzig, Us/Gb Essen)</comments>
-									<players>
-									<player username="A3R4" userid="438985" name="Armand" startposition="campaign" color="FR/USSR" score="decisive" new="0" rating="0" win="1" />
-						<player username="" userid="0" name="Henri" startposition="campaign" color="US/GB" score="decisive" new="0" rating="0" win="1" />
-						<player username="jlelrd" userid="146547" name="Jean" startposition="campaign" color="Axis" score="" new="0" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="26228512" userid="263925" date="2010-12-02" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="4800703" userid="159357" date="2010-09-20" quantity="1" length="1800" incomplete="0" nowinstats="1" location="George&apos;s Place">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Played solo, couldn&apos;t resist. Worked fantastic, went with a Med stratagy, never hurt Russia enough. Germany fell hard in Summer/45 after they had BRP collapse (hadn&apos;t increased the base by but 6 brp&apos;s), could have had a one-to-one on Berlin in spring.</comments>
-									<players>
-									<player username="Gwfalcon" userid="159357" name="George" startposition="" color="" score="" new="1" rating="0" win="0" />
-						</players>
-					</play>
-	<play id="4763622" userid="70835" date="2010-09-11" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="4680467" userid="314483" date="2009-07-18" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="4680463" userid="314483" date="2009-05-22" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2652958" userid="124753" date="2009-02-19" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-						<comments>Cumulative to date.</comments>
-								</play>
-	<play id="2593758" userid="16531" date="2009-02-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2593759" userid="16531" date="2009-02-04" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2593760" userid="16531" date="2009-02-04" quantity="10" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2422446" userid="118536" date="2008-12-20" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2419901" userid="15687" date="2008-12-07" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="2373620" userid="15687" date="2008-11-24" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1947311" userid="64522" date="2008-07-01" quantity="32" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1766656" userid="27166" date="2008-04-08" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1678876" userid="27166" date="2008-03-07" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="27653009" userid="178187" date="2008-02-17" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1573166" userid="5078" date="2008-01-21" quantity="2" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1488246" userid="5510" date="2007-12-22" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1270360" userid="23198" date="2007-09-02" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="1252861" userid="46016" date="2007-08-23" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="4067533" userid="58737" date="2007-08-10" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="977169" userid="67699" date="2007-03-21" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="966127" userid="85654" date="2007-03-14" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	<play id="833498" userid="46637" date="2007-01-01" quantity="1" length="0" incomplete="0" nowinstats="0" location="">
-			<item name="Advanced Third Reich" objecttype="thing" objectid="283">
-				<subtypes>
-										<subtype value="boardgame" />
-										<subtype value="boardgameimplementation" />
-										<subtype value="boardgameintegration" />
-									</subtypes>
-			</item>
-								</play>
-	</plays>
+<?xml version="1.0" encoding="utf-8"?>
+<plays total="129" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+	<play id="60805789" userid="67999" date="2022-05-13" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="58744219" userid="728093" date="2022-02-26" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="58396992" userid="8179" date="2022-02-13" quantity="1" length="300" incomplete="0"
+		nowinstats="0" location="Basement">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>1940 scenario solo; German tactical victory</comments>
+		<players>
+			<player username="SnowWarrior" userid="8179" name="Jonathan Snowden" startposition=""
+				color="" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="58397024" userid="8179" date="2022-02-12" quantity="1" length="120" incomplete="1"
+		nowinstats="0" location="Basement">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>1940 scenario solitaire; big German loss - took too long to take France</comments>
+		<players>
+			<player username="SnowWarrior" userid="8179" name="Jonathan Snowden" startposition=""
+				color="" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="53825470" userid="2894970" date="2021-08-26" quantity="4" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="53308646" userid="1050" date="2021-08-02" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="52595132" userid="2096441" date="2021-07-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="50527742" userid="735542" date="2021-04-07" quantity="5" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="47908984" userid="266999" date="2020-12-28" quantity="1" length="120" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Solo 1940 scenario. Allied decisive victory.</comments>
+	</play>
+	<play id="46609834" userid="228673" date="2020-10-30" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="45218583" userid="505965" date="2020-08-24" quantity="1" length="1500" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>With a &quot;peace strategy&quot; from the German, the Allied won in summer 1945.
+			I was the German, and Russia was about to surrender two times ( 0 pt on the surrender
+			list ! )
+			But when Italy fall, all my south exploded and the allied raced to Berlin.
+			A Great game !</comments>
+	</play>
+	<play id="42750794" userid="2522749" date="2020-04-30" quantity="6" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="42698231" userid="131908" date="2020-04-27" quantity="15" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="41897106" userid="171971" date="2020-03-24" quantity="2" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="42026791" userid="8179" date="2020-03-01" quantity="1" length="840" incomplete="0"
+		nowinstats="0" location="Temple, TX">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>‘41 scenario. I was Western Allies.</comments>
+	</play>
+	<play id="40038695" userid="304209" date="2019-12-29" quantity="1" length="360" incomplete="1"
+		nowinstats="0" location="Craig&apos;s">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<players>
+			<player username="pete6982" userid="304209" name="Peter Hansen" startposition=""
+				color="" score="" new="0" rating="0" win="0" />
+			<player username="Craig Ceja" userid="185271" name="Craig Ceja" startposition=""
+				color="" score="" new="0" rating="0" win="0" />
+			<player username="Seabass93" userid="1302479" name="Michael Bass" startposition=""
+				color="" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="39839544" userid="304209" date="2019-12-26" quantity="1" length="180" incomplete="1"
+		nowinstats="0" location="Meta-Games Unlimited">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="38440900" userid="439755" date="2019-10-24" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="33941271" userid="506595" date="2019-02-17" quantity="1" length="360" incomplete="1"
+		nowinstats="1" location="De Bello Ludico (Cerveteri - RM)">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<players>
+			<player username="Riccardo Rigillo" userid="506595" name="Riccardo Rigillo"
+				startposition="" color="URSS/France" score="" new="1" rating="0" win="0" />
+			<player username="" userid="0" name="Maurizio Catacchini" startposition=""
+				color="Germany/Italy" score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Marco Lombardi" startposition=""
+				color="Britain/USA" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="30768892" userid="1936745" date="2018-08-27" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="27812863" userid="8179" date="2018-02-24" quantity="1" length="1080" incomplete="0"
+		nowinstats="0" location="Temple, TX">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="26836446" userid="1128673" date="2018-01-04" quantity="2" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="33532682" userid="28459" date="2018-01-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="24624951" userid="523013" date="2017-08-13" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="24196405" userid="1610903" date="2017-07-15" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="23572725" userid="1580623" date="2017-06-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="23572737" userid="1580623" date="2017-06-01" quantity="53" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="21887741" userid="417191" date="2017-02-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20996901" userid="21780" date="2016-12-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20685921" userid="228673" date="2016-11-10" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20641397" userid="266999" date="2016-11-06" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20512206" userid="266999" date="2016-10-27" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20122158" userid="663310" date="2016-09-22" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="20021703" userid="858959" date="2016-09-12" quantity="3" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="19719271" userid="378866" date="2016-08-16" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="18712896" userid="1309820" date="2016-05-17" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="18712901" userid="1309820" date="2016-05-17" quantity="1" length="60" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="18638022" userid="5310" date="2016-05-10" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="17849440" userid="421411" date="2016-03-02" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="15979062" userid="94078" date="2015-09-13" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="15893027" userid="228673" date="2015-09-07" quantity="3" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="15837147" userid="1014677" date="2015-09-02" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="14556213" userid="135936" date="2015-04-16" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Played pre-BGG</comments>
+	</play>
+	<play id="14149080" userid="199514" date="2015-03-04" quantity="5" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="13757151" userid="378866" date="2015-01-19" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="15429020" userid="66008" date="2014-11-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="12788016" userid="240730" date="2014-10-02" quantity="10" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="13090925" userid="70407" date="2014-09-11" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Axis ekes out marginal victory with 28 objective hexes at end of winter 1944.</comments>
+	</play>
+	<play id="12554939" userid="378866" date="2014-08-28" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="11833219" userid="23955" date="2014-05-18" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="11359982" userid="146547" date="2014-03-11" quantity="15" length="600" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>So much plays, as of this date. Still running games with friends, alternating
+			sides from game to game.</comments>
+	</play>
+	<play id="13604545" userid="438985" date="2014-01-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>8th play
+			Dble move allies Fall 39/II &amp; Winter 39/I
+			(Allied error !!!)
+			double move axis:winter 39/II &amp; Spring 40/I
+			aXIS FAILED IN USING THAT !!!
+			Fr conquered Fall 40/II
+			Germany conquered Summer 42/II
+			same mistake of Axis as in game five:
+			North germany not defended enough: invasion by wilhelmshaven and berlin, essen and
+			leipzig conquered by GB/US !!!
+		</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="GB/US" score="Decisive" new="0" rating="0" win="1" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR"
+				score="Decisive" new="0" rating="0" win="1" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign"
+				color="Axis" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="12194831" userid="913265" date="2013-12-31" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="10377478" userid="369547" date="2013-10-25" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="10360852" userid="159357" date="2013-10-21" quantity="1" length="180" incomplete="1"
+		nowinstats="0" location="Warren&apos;s Place">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>This was really just a tutorial to introduce Vinny and Warren to the game, in
+			preparation of playing AWAW.</comments>
+		<players>
+			<player username="Gwfalcon" userid="159357" name="George" startposition="" color="Tutor"
+				score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Vinny" startposition="" color="Axis" score=""
+				new="1" rating="0" win="0" />
+			<player username="mindphaser1" userid="130259" name="Warren" startposition=""
+				color="Allies" score="" new="1" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="10301048" userid="159357" date="2013-10-11" quantity="1" length="360" incomplete="0"
+		nowinstats="0" location="Falconer Common">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Played with Darryl despite having just one evening to play and Darryl new to the
+			game, wow. We played until winter 41 with a low winter roll (a two) and Papa Hoth one
+			hex from Moscow and Gorki. German airborne had taken Malta and Mussallini had just
+			driven tanks in behind Alexandria, almost closing the canal. I love getting games like
+			this in. </comments>
+		<players>
+			<player username="dadam" userid="414731" name="Darryl" startposition="" color="Allies"
+				score="Looking Rough" new="1" rating="0" win="0" />
+			<player username="Gwfalcon" userid="159357" name="George" startposition="" color="Axis"
+				score="Looking Good" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="9922105" userid="47110" date="2013-08-06" quantity="5" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="9851943" userid="159357" date="2013-07-25" quantity="1" length="300" incomplete="1"
+		nowinstats="0" location="Falconer Common">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Played a solo just for the heck of it. Went with a fairly normal strategy. It
+			worked very well, the Germans were a bit ahead in Fall 43. Posted a cool shot from this
+			game.</comments>
+		<players>
+			<player username="Gwfalcon" userid="159357" name="George" startposition="" color=""
+				score="Germans Strong" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="9463795" userid="66809" date="2013-05-16" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Vilafranca">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Ended Autumn 1942
+			Axis (Alex and Marià) surrendered after successful US-UK (Pere T and Pere M) invasion of
+			France and Netherlands which resulted in a weak position for the Axis in the Western
+			theater.
+			Axis control of Mediterranean-North African-Eastern theater (from Gibraltar, Spain and
+			Morocco to Lebanon, except Tunisia and Egypt). Non-invaded USRR quickly controlled
+			Finland.</comments>
+	</play>
+	<play id="9344623" userid="66809" date="2013-04-18" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Vilafranca">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Ended Summer 1941
+			Allied-USSR (Pere T, Pere M and Teri) surrendered after decisive Axis (Alex and Marià)
+			victories in France, Yugoslavia, Egypt, Turkey and Near East colonies.</comments>
+	</play>
+	<play id="9227976" userid="66809" date="2013-04-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Vilafranca">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Introductory game</comments>
+		<players>
+			<player username="" userid="0" name="Alex" startposition="" color="Germany" score=""
+				new="0" rating="0" win="0" />
+			<player username="Pitarque" userid="66809" name="Marià" startposition="" color="Italy"
+				score="" new="1" rating="0" win="0" />
+			<player username="" userid="0" name="Pere M." startposition="" color="France - USA"
+				score="" new="1" rating="0" win="0" />
+			<player username="Kingpri" userid="145563" name="Pere T." startposition="" color="UK"
+				score="" new="0" rating="0" win="0" />
+			<player username="PereIII" userid="299249" name="Teri" startposition="" color="URSS"
+				score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="11370839" userid="438985" date="2013-03-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>7th Play
+			FR Surrender Fall 40/II
+			USSR surrender summer 43/I
+		</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="FR/USSR" score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="Axis"
+				score="Tactical" new="0" rating="0" win="1" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign"
+				color="GB/US" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="8492594" userid="2357" date="2012-12-05" quantity="14" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="8492595" userid="2357" date="2012-12-05" quantity="14" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="9018270" userid="438985" date="2012-11-28" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>6th play
+			FR surrender Fall 41/II !!!
+			germany give up fall 43 (really germany could have been conquered Winter 43
+			&quot;tripple shot gun: double allied moves winter 42/II &amp; Spring 43/I + allied
+			Variant N°23 general strike in italy for spring 43/II
+			Italy surrender spring 43/I
+		</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="GB/US" score="Decisive" new="0" rating="0" win="1" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR"
+				score="decisive" new="0" rating="0" win="1" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="" color="Axis"
+				score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="7759733" userid="199241" date="2012-07-08" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="8408740" userid="70407" date="2012-06-16" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="23903483" userid="505965" date="2012-06-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="9018271" userid="438985" date="2012-05-30" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>5th Play
+			Fr surrender Fall 40/II
+			USSR Surrender Fall 42/II !!!
+			Germany surrender Winter 42/II !!!!
+			(invasion north germany: Hamburg)
+			Published in forum session: Churchill&apos;s dream
+			https://boardgamegeek.com/thread/1172258/churchills-dream
+		</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="Axis" score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR"
+				score="" new="0" rating="0" win="0" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign"
+				color="GB/US" score="Decisive" new="0" rating="0" win="1" />
+		</players>
+	</play>
+	<play id="9018274" userid="438985" date="2012-05-16" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>4th play
+			Stalemate
+			Rome taken by allies in winter 39/I and by Axis Winter 39/II.
+			we decide to nullify that game and start another one</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="Axis" score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="FR/USSR"
+				score="" new="0" rating="0" win="0" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign" color=""
+				score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="44954925" userid="505965" date="2012-05-08" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="7313956" userid="266999" date="2012-04-06" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="7272609" userid="39386" date="2012-03-28" quantity="3" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="11370812" userid="438985" date="2012-03-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>3rd play
+			FR surrender Fall 40
+			USSR surrender Winter 42, US/GB Give up
+		</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="Campaign"
+				color="GB/US" score="" new="0" rating="0" win="0" />
+			<player username="" userid="0" name="Henri" startposition="Campaign" color="Axis"
+				score="Decisive" new="0" rating="0" win="1" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="Campaign"
+				color="FR/USSR" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="6799446" userid="286637" date="2011-12-28" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="7757029" userid="438985" date="2011-12-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="Paris">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>2nd play
+			axis surrender: Summer 44
+			(Russian conquered Berlin, and Leipzig, Us/Gb Essen)</comments>
+		<players>
+			<player username="A3R4" userid="438985" name="Armand" startposition="campaign"
+				color="FR/USSR" score="decisive" new="0" rating="0" win="1" />
+			<player username="" userid="0" name="Henri" startposition="campaign" color="US/GB"
+				score="decisive" new="0" rating="0" win="1" />
+			<player username="jlelrd" userid="146547" name="Jean" startposition="campaign"
+				color="Axis" score="" new="0" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="26228512" userid="263925" date="2010-12-02" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="4800703" userid="159357" date="2010-09-20" quantity="1" length="1800" incomplete="0"
+		nowinstats="1" location="George&apos;s Place">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Played solo, couldn&apos;t resist. Worked fantastic, went with a Med stratagy,
+			never hurt Russia enough. Germany fell hard in Summer/45 after they had BRP collapse
+			(hadn&apos;t increased the base by but 6 brp&apos;s), could have had a one-to-one on
+			Berlin in spring.</comments>
+		<players>
+			<player username="Gwfalcon" userid="159357" name="George" startposition="" color=""
+				score="" new="1" rating="0" win="0" />
+		</players>
+	</play>
+	<play id="4763622" userid="70835" date="2010-09-11" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="4680467" userid="314483" date="2009-07-18" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="4680463" userid="314483" date="2009-05-22" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2652958" userid="124753" date="2009-02-19" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+		<comments>Cumulative to date.</comments>
+	</play>
+	<play id="2593758" userid="16531" date="2009-02-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2593759" userid="16531" date="2009-02-04" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2593760" userid="16531" date="2009-02-04" quantity="10" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2422446" userid="118536" date="2008-12-20" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2419901" userid="15687" date="2008-12-07" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="2373620" userid="15687" date="2008-11-24" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1947311" userid="64522" date="2008-07-01" quantity="32" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1766656" userid="27166" date="2008-04-08" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1678876" userid="27166" date="2008-03-07" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="27653009" userid="178187" date="2008-02-17" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1573166" userid="5078" date="2008-01-21" quantity="2" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1488246" userid="5510" date="2007-12-22" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1270360" userid="23198" date="2007-09-02" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="1252861" userid="46016" date="2007-08-23" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="4067533" userid="58737" date="2007-08-10" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="977169" userid="67699" date="2007-03-21" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="966127" userid="85654" date="2007-03-14" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+	<play id="833498" userid="46637" date="2007-01-01" quantity="1" length="0" incomplete="0"
+		nowinstats="0" location="">
+		<item name="Advanced Third Reich" objecttype="thing" objectid="283">
+			<subtypes>
+				<subtype value="boardgame" />
+				<subtype value="boardgameimplementation" />
+				<subtype value="boardgameintegration" />
+			</subtypes>
+		</item>
+	</play>
+</plays>
