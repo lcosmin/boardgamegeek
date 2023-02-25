@@ -25,6 +25,7 @@ from requests.adapters import Retry, HTTPAdapter
 
 from .objects.user import User
 from .objects.search import SearchResult
+from .new_objects.search import SearchResult, SearchItemType
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
 from .utils import xml_subelement_attr
@@ -36,6 +37,7 @@ from .loaders import create_plays_from_xml, add_plays_from_xml
 from .loaders import create_hot_items_from_xml, add_hot_items_from_xml
 from .loaders import create_collection_from_xml
 from .loaders import create_game_from_xml, add_game_comments_from_xml
+from .loaders.search import create_search_results_from_xml
 
 
 from .consts import BGGChoose, BGGRestrictDomainTo, BGGRestrictSearchResultsTo, BGGRestrictCollectionTo, BGGRestrictPlaysTo
@@ -224,29 +226,30 @@ class BGGClient(BGGCommon):
             raise ValueError("invalid 'name'")
 
         log.debug("getting game id for '{}'".format(name))
-        res = self.search(name, search_type=[BGGRestrictSearchResultsTo.BOARD_GAME], exact=True)
+        res = self.search(name, search_type=[SearchItemType.BOARD_GAME], exact=True)
 
         if not res:
             raise BGGItemNotFoundError("can't find '{}'".format(name))
 
         if choose == BGGChoose.FIRST:
             return res[0].id
-        elif choose == BGGChoose.RECENT:
+
+        if choose == BGGChoose.RECENT:
             # choose the result with the biggest year
             return max(res, key=lambda x: x.year if x.year is not None else -300000).id
-        else:
-            # getting the best rank requires fetching the data of all games returned
-            game_data = [self.game(game_id=r.id) for r in res]
-            # ...and selecting the one with the best ranking
-            return min(
-                game_data,
-                key=lambda x: x.boardgame_rank
-                if x.boardgame_rank is not None
-                else 10000000000,
-            ).id
 
+        # getting the best rank requires fetching the data of all games returned
+        game_data = [self.game(game_id=r.id) for r in res]
+        # ...and selecting the one with the best ranking
+        return min(
+            game_data,
+            key=lambda x: x.bgg_rank if x.bgg_rank is not None else 10000000000,
+        ).id
 
-    def guild(self, guild_id: int, progress: Optional[Callable] = None, members: bool = True) -> "Guild":
+    @validate_arguments
+    def guild(
+        self, guild_id: int, progress: Optional[Callable] = None, members: bool = True
+    ) -> "Guild":
         """_summary_
 
         Args:
@@ -670,7 +673,13 @@ class BGGClient(BGGCommon):
 
         return create_collection_from_xml(xml_root)
 
-    def search(self, query: str, search_type: Optional[List[BGGRestrictSearchResultsTo]] = None, exact: bool = False):
+    @validate_arguments
+    def search(
+        self,
+        query: str,
+        search_type: Optional[List[SearchItemType]] = None,
+        exact: bool = False,
+    ):
         """
         Search for a game
 
@@ -688,45 +697,23 @@ class BGGClient(BGGCommon):
             raise ValueError("invalid query string")
 
         if search_type is None:
-            search_type = [BGGRestrictSearchResultsTo.BOARD_GAME]
+            search_type = [SearchItemType.BOARD_GAME]
 
-        params: Dict[str, Union[str, int]] = {"query": query}
-
-        for s in search_type:
-            if s not in [
-                BGGRestrictSearchResultsTo.RPG,
-                BGGRestrictSearchResultsTo.VIDEO_GAME,
-                BGGRestrictSearchResultsTo.BOARD_GAME,
-                BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION,
-            ]:
-                raise ValueError("invalid search type: {}".format(search_type))
-
-        params["type"] = ",".join(s.value for s in search_type)
+        params: Dict[str, Union[str, int]] = {
+            "query": query,
+            "type": ",".join(s.value for s in search_type),
+        }
 
         if exact:
             params["exact"] = 1
 
-        root = self._request_and_parse_xml(
+        xml_root = self._request_and_parse_xml(
             self._search_api_url,
             params=params,
         )
 
-        results = []
-        for item in root.findall("item"):
-            kwargs = {
-                "id": item.attrib["id"],
-                "name": xml_subelement_attr(item, "name"),
-                "yearpublished": xml_subelement_attr(
-                    item, "yearpublished", default=0, convert=int, quiet=True
-                ),
-                "type": item.attrib["type"],
-            }
-
-            results.append(SearchResult(kwargs))
-
-        return results
-
-
+        # TODO: is pagination possible? dont think so
+        return create_search_results_from_xml(xml_root)
 
     def game_list(
         self,

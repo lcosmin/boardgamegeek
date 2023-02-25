@@ -24,18 +24,6 @@ class BGGRestrictDomainTo(Enum):
 
 
 
-class BGGRestrictSearchResultsTo(Enum):
-    """
-    Item types that should be included in search results
-    """
-
-    RPG = "rpgitem"
-    VIDEO_GAME = "videogame"
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXPANSION = "boardgameexpansion"
-
-
-
 class BGGRestrictPlaysTo(Enum):
     BOARD_GAME = "boardgame"
     BOARD_GAME_EXTENSION = "boardgameexpansion"
