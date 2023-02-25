@@ -20,6 +20,7 @@ from typing import Callable, Optional, Dict, Any, TYPE_CHECKING, Union, List
 import xml.etree.ElementTree as ET
 from xml.etree.ElementTree import ParseError as ETParseError
 
+from pydantic import validate_arguments
 from requests.adapters import Retry, HTTPAdapter
 
 
@@ -47,29 +48,8 @@ if TYPE_CHECKING:
     from requests import Session
     from xml.etree.ElementTree import Element
 
-    from .objects.guild import Guild
 
 log = logging.getLogger("boardgamegeek.api")
-
-HOT_ITEM_CHOICES = [
-    "boardgame",
-    "rpg",
-    "videogame",
-    "boardgameperson",
-    "rpgperson",
-    "boardgamecompany",
-    "rpgcompany",
-    "videogamecompany",
-]
-
-COLLECTION_SUBTYPES = [
-    "boardgame",
-    "boardgameexpansion",
-    "boardgameaccessory",
-    "rpgitem",
-    "rpgissue",
-    "videogame",
-]
 
 
 def call_progress_cb(progress_cb: Optional[Callable], current, total):
@@ -120,7 +100,6 @@ class BGGCommon:
         self.client.mount("http://", adapter)
         self.client.mount("https://", adapter)
 
-
     def _request_and_parse_xml(
         self,
         url: str,
@@ -135,7 +114,6 @@ class BGGCommon:
         Returns:
             _type_: _description_
         """
-
 
         # """
         # Downloads an XML from the specified url, parses it and returns the xml Element.
@@ -317,7 +295,6 @@ class BGGClient(BGGCommon):
 
         return guild
 
-
     # FIXME: add parameters to control fetching all the guilds or buddies or have a lazy behavior
     @validate_arguments
     def user(
@@ -329,7 +306,7 @@ class BGGClient(BGGCommon):
         hot: bool = True,
         top: bool = True,
         domain: BGGRestrictDomainTo = BGGRestrictDomainTo.BOARD_GAME,
-    ):
+    ) -> "User":
         """
         Retrieves details about an user
 
@@ -395,15 +372,15 @@ class BGGClient(BGGCommon):
 
         return user
 
-            # FIXME: preserve callbacks ? allow them to cancel ?
-            # try:
-            #     call_progress_cb(
-            #         progress,
-            #         max(user.total_buddies, user.total_guilds),
-            #         max_items_to_fetch,
-            #     )
-            # except:
-            #     break
+        # FIXME: preserve callbacks ? allow them to cancel ?
+        # try:
+        #     call_progress_cb(
+        #         progress,
+        #         max(user.total_buddies, user.total_guilds),
+        #         max_items_to_fetch,
+        #     )
+        # except:
+        #     break
 
     @validate_arguments
     def plays(
@@ -415,24 +392,6 @@ class BGGClient(BGGCommon):
         max_date: Optional[datetime.datetime] = None,
         subtype: BGGRestrictPlaysTo = BGGRestrictPlaysTo.BOARD_GAME,
     ):
-        """
-        Retrieves the plays for an user (if using ``name``) or for a game (if using ``game_id``)
-
-        :param str name: user name to retrieve the plays for
-        :param integer game_id: game id to retrieve the plays for
-        :param callable progress: an optional callable for reporting progress, taking two integers (``current``,
-                                  ``total``) as arguments
-        :param datetime.date min_date: return only plays of the specified date or later
-        :param datetime.date max_date: return only plays of the specified date or earlier
-        :param str subtype: limit plays results to the specified subtype.
-        :return: object containing all the plays
-        :rtype: :py:class:`boardgamegeek.plays.Plays`
-        :return: ``None`` if the user/game couldn't be found
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiRetryError` if this request should be retried after a short delay
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiError` if the response couldn't be parsed
-        :raises: :py:exc:`boardgamegeek.exceptions.BGGApiTimeoutError` if there was a timeout
-
-        """
         if not name and not game_id:
             raise ValueError("no user name or game specified")
 
