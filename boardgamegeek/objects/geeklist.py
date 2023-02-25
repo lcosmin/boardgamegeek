@@ -2,6 +2,7 @@ from ..utils import DictObject
 from ..exceptions import BGGError
 from .things import Thing
 
+
 class GeekListComment(DictObject):
     """
     Object containing details about a comment in a geeklist

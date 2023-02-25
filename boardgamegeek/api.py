@@ -24,27 +24,30 @@ from pydantic import validate_arguments
 from requests.adapters import Retry, HTTPAdapter
 
 
-from .objects.user import User
-from .objects.search import SearchResult
+from .new_objects.users import User
+from .new_objects.guilds import Guild
 from .new_objects.hotitems import HotItems
+from .new_objects.collections import Collection
 from .new_objects.plays import PlayItemType, Plays
+
 from .new_objects.search import SearchResult, SearchItemType
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
-from .utils import xml_subelement_attr
+from .utils import xml_subelement_attr, fix_unsigned_negative, xml_subelement_attr_int
 
 from .client import MemoryCachedLimiterSession
 
-from .loaders import create_guild_from_xml, add_guild_members_from_xml
-from .loaders import create_plays_from_xml, add_plays_from_xml
-from .loaders import create_collection_from_xml
-from .loaders import create_game_from_xml, add_game_comments_from_xml
+from .loaders.guild import create_guild_from_xml, add_guild_members_from_xml
 from .loaders.plays import create_plays_from_xml, add_plays_from_xml
 from .loaders.hotitems import create_hot_items_from_xml
+from .loaders.collection import create_collection_from_xml
+from .loaders.game import create_game_from_xml, add_game_comments_from_xml
+from .loaders.users import create_user_from_xml, add_user_buddies_and_guilds_from_xml
 from .loaders.search import create_search_results_from_xml
 
 
-from .consts import BGGChoose, BGGRestrictDomainTo, BGGRestrictSearchResultsTo, BGGRestrictCollectionTo, BGGRestrictPlaysTo
+from .consts import BGGChoose, BGGRestrictDomainTo, BGGRestrictCollectionTo
+from .consts import BGGHotItemChoices
 
 
 if TYPE_CHECKING:
@@ -129,13 +132,17 @@ class BGGCommon:
         # :raises: :py:class:`BGGApiTimeoutError` if there was a timeout
         # """
 
-        log.debug(f"requesting {url}, params={params}")
+        log.debug(
+            f"request_and_parse_xml {url}, timeout={self.timeout}, params={params}"
+        )
         r = self.client.get(url, timeout=self.timeout, params=params)
 
         if not r.headers.get("content-type", "").lower().startswith("text/xml"):
             raise BGGApiError("non-XML reply")
 
         try:
+            # FIXME: check for the special error message when the data is being prepared
+
             # FIXME: use defusedxml
             return ET.fromstring(r.text)
         except ETParseError as e:
@@ -170,9 +177,11 @@ class BGGClient(BGGCommon):
 
     def __init__(
         self,
-        client: "Session" = MemoryCachedLimiterSession(),
+        client: "Session" = MemoryCachedLimiterSession(per_minute=30),
         timeout: float = 15,
-        retry: Retry = Retry(total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1),
+        retry: Retry = Retry(
+            total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1
+        ),
     ):
         super().__init__(
             api_endpoint="https://boardgamegeek.com/xmlapi2",
@@ -181,7 +190,7 @@ class BGGClient(BGGCommon):
             retry=retry,
         )
 
-
+    @validate_arguments
     def get_game_id(self, name: str, choose: BGGChoose = BGGChoose.FIRST) -> int:
         """
         Returns the BGG ID of a game, searching by name
@@ -259,8 +268,7 @@ class BGGClient(BGGCommon):
             raise ValueError("invalid guild id")
 
         xml_root = self._request_and_parse_xml(
-            self._guild_api_url,
-            params={"id": guild_id, "members": int(members)}
+            self._guild_api_url, params={"id": guild_id, "members": int(members)}
         )
 
         guild = create_guild_from_xml(xml_root)
@@ -352,7 +360,10 @@ class BGGClient(BGGCommon):
             return user
 
         # If there's nothin more left to fetch (buddies or guilds), return
-        if len(user.buddies) >= user.total_buddies and len(user.guilds) >= user.total_guilds:
+        if (
+            len(user.buddies) >= user.total_buddies
+            and len(user.guilds) >= user.total_guilds
+        ):
             return user
 
         # start paginating and keep adding until there's no change left
@@ -478,13 +489,13 @@ class BGGClient(BGGCommon):
 
         return create_hot_items_from_xml(xml_root)
 
-
+    @validate_arguments
     def collection(
         self,
         user_name: str,
         subtype: BGGRestrictCollectionTo = BGGRestrictCollectionTo.BOARD_GAME,
         exclude_subtype: Optional[BGGRestrictCollectionTo] = None,
-        ids=None,
+        ids: Optional[List[int]] = None,
         version: Optional[bool] = None,
         own: Optional[bool] = None,
         rated: Optional[bool] = None,
@@ -508,7 +519,7 @@ class BGGClient(BGGCommon):
         max_plays: Optional[int] = None,
         collection_id: Optional[int] = None,
         modified_since: Optional[datetime.datetime] = None,
-    ):
+    ) -> "Collection":
         """
         Returns an user's game collection
 
@@ -621,7 +632,9 @@ class BGGClient(BGGCommon):
             if 1.0 <= min_bgg_rating <= 10.0:
                 params["minbggrating"] = min_bgg_rating
             else:
-                raise ValueError("invalid 'bgg_min_rating', must be between 1.0 and 10.0")
+                raise ValueError(
+                    "invalid 'bgg_min_rating', must be between 1.0 and 10.0"
+                )
 
         if bgg_rating is not None:
             if 1.0 <= bgg_rating <= 10.0:
@@ -633,7 +646,9 @@ class BGGClient(BGGCommon):
             params["collid"] = collection_id
 
         if modified_since is not None:
-            params["modifiedsince"] = modified_since
+            # TODO: add option to allow seconds?
+            # modified since format: YY-MM-DD or "YY-MM-DD HH:MM:SS"
+            params["modifiedsince"] = modified_since.strftime("%y-%m-%d")
 
         xml_root = self._request_and_parse_xml(
             self._collection_api_url,
@@ -725,10 +740,7 @@ class BGGClient(BGGCommon):
             "stats": 1,
         }
 
-        xml_root = self._request_and_parse_xml(
-            url=self._thing_api_url,
-            params=params
-        )
+        xml_root = self._request_and_parse_xml(url=self._thing_api_url, params=params)
 
         xml_root = xml_root.findall("item")
         if xml_root is None:

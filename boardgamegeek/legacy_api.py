@@ -5,9 +5,6 @@ from requests.adapters import Retry
 
 
 from .client import MemoryCachedLimiterSession
-
-# import xml.etree.ElementTree as ET
-
 from .api import BGGCommon
 from .loaders import create_geeklist_from_xml, add_geeklist_items_from_xml
 
@@ -24,7 +21,7 @@ class BGGClientLegacy(BGGCommon):
 
     def __init__(
         self,
-        client: "Session" = MemoryCachedLimiterSession(),
+        client: "Session" = MemoryCachedLimiterSession(per_minute=30),
         timeout: float = 15,
         retry: Retry = Retry(total=5, status_forcelist=[202], allowed_methods=["GET"], backoff_factor=1),
     ):

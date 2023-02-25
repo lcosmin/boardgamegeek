@@ -10,7 +10,7 @@ boardgamegeek - A Python API for boardgamegeek.com
 Development status: **unmaintained**
 
 
-    To everybody sending PRs and issues: thank you for the interest in the project! Unfortunately, as it can be seen from my lack of interaction with you, I don't have the time     or energy to work on it anymore. I don't exclude coming back at some point but as of now it's pretty unlikely. Sorry. If anyone of you would like to continue, 
+    To everybody sending PRs and issues: thank you for the interest in the project! Unfortunately, as it can be seen from my lack of interaction with you, I don't have the time     or energy to work on it anymore. I don't exclude coming back at some point but as of now it's pretty unlikely. Sorry. If anyone of you would like to continue,
     feel free to fork.
 
 
@@ -33,4 +33,4 @@ Documentation is available at http://lcosmin.github.io/boardgamegeek
       :target: https://travis-ci.org/lcosmin/boardgamegeek
 
 .. |coveralls-boardgamegeek2| image:: https://coveralls.io/repos/lcosmin/boardgamegeek/badge.png?branch=develop
-      :target: https://coveralls.io/r/lcosmin/boardgamegeek?branch=develop      
+      :target: https://coveralls.io/r/lcosmin/boardgamegeek?branch=develop
