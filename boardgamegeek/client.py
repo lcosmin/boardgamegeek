@@ -1,5 +1,6 @@
 import logging
-from typing import Optional, Union, Any, Dict, TYPE_CHECKING
+import inspect
+from typing import Optional, Union, Iterable, TYPE_CHECKING
 
 
 from requests import Session
@@ -9,64 +10,49 @@ from requests_cache.backends.sqlite import SQLiteCache
 from requests_ratelimiter import LimiterMixin
 
 
-from .exceptions import BGGApiError, BGGApiTimeoutError
-
-
 log = logging.getLogger("boardgamegeek2.client")
 
 if TYPE_CHECKING:
     import xml
     from pathlib import Path
-
-
-"""
-        if non_retriable_codes is None:
-            non_retriable_codes = [200, 404]
-
-        # Create a new retry policy. This will control how the request will be retried in case of failures
-        retry_policy = self.retry_policy_factory()
-        keep_retrying = True
-
-        last_exc: Optional[Exception] = None
-
-        while keep_retrying:
-            try:
-                log.debug(f"sending GET request, args: {args}, kw {kw}")
-                res = self.client.get(*args, **kw)
-
-                http_status = res.status_code
-                log.debug(f"API returned status {http_status}")
-
-                if http_status in non_retriable_codes:
-                    return res
-
-                keep_retrying = retry_policy.delay(http_status_code=http_status)
-
-            except requests.exceptions.Timeout as e:
-                last_exc = BGGApiTimeoutError()
-                log.error(f"timeout while performing request: {e}")
-                keep_retrying = retry_policy.delay()
-
-            except Exception as e:
-                last_exc = BGGApiError(f"unexpected error: {e}")
-                log.error(f"unexpected error while performing request: {e}")
-                keep_retrying = retry_policy.delay()
-
-        if last_exc:
-            raise last_exc
-
-        # This point shouldn't be reached
-        raise Exception("unable to fetch an answer from the API")
-
-
-"""
+    from requests_ratelimiter import Limiter
 
 
 class LimiterSession(LimiterMixin, Session):
     """A requests Session with rate limiting support."""
 
-    def __init__(self, per_minute: float = 60, **kwargs):  # FIXME: define constant
-        super().__init__(per_minute=per_minute, **kwargs)
+    def __init__(
+        self,
+        per_second: float = 0,
+        per_minute: float = 0,
+        per_hour: float = 0,
+        per_day: float = 0,
+        per_month: float = 0,
+        burst: float = 1,
+        limiter: "Limiter" = None,
+        max_delay: Union[int, float] = None,
+        per_host: bool = True,
+        limit_statuses: Iterable[int] = (202, 429,),
+        **kwargs,
+    ):
+        frame = inspect.currentframe()
+        args, _, _, vals = inspect.getargvalues(frame)
+        msg = ",".join([f"{arg}={vals[arg]}" for arg in args])
+        log.debug(f"LimiterSession.__init__({msg})")
+
+        super().__init__(
+            per_second=per_second,
+            per_minute=per_minute,
+            per_hour=per_hour,
+            per_day=per_day,
+            per_month=per_month,
+            burst=burst,
+            limiter=limiter,
+            max_delay=max_delay,
+            per_host=per_host,
+            limit_statuses=limit_statuses,
+            **kwargs,
+        )
 
 
 class MemoryCachedLimiterSession(CacheMixin, LimiterSession):
@@ -80,11 +66,11 @@ class MemoryCachedLimiterSession(CacheMixin, LimiterSession):
         )
 
 
-class SQLiteCachedLimiterSession(CacheMixin, LimiterSession):
+class SqliteCachedLimiterSession(CacheMixin, LimiterSession):
     def __init__(
         self,
         cache_path: Union["Path", str],
-        expire_after_seconds: int =  24 * 60 * 60,       # 1 day
+        expire_after_seconds: int = 24 * 60 * 60,  # 1 day
         **kwargs,
     ):
         super().__init__(
@@ -94,4 +80,3 @@ class SQLiteCachedLimiterSession(CacheMixin, LimiterSession):
             allowable_methods=["GET"],
             **kwargs,
         )
-
