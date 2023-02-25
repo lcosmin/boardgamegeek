@@ -26,6 +26,7 @@ from requests.adapters import Retry, HTTPAdapter
 
 from .objects.user import User
 from .objects.search import SearchResult
+from .new_objects.hotitems import HotItems
 from .new_objects.plays import PlayItemType, Plays
 from .new_objects.search import SearchResult, SearchItemType
 
@@ -36,10 +37,10 @@ from .client import MemoryCachedLimiterSession
 
 from .loaders import create_guild_from_xml, add_guild_members_from_xml
 from .loaders import create_plays_from_xml, add_plays_from_xml
-from .loaders import create_hot_items_from_xml, add_hot_items_from_xml
 from .loaders import create_collection_from_xml
 from .loaders import create_game_from_xml, add_game_comments_from_xml
 from .loaders.plays import create_plays_from_xml, add_plays_from_xml
+from .loaders.hotitems import create_hot_items_from_xml
 from .loaders.search import create_search_results_from_xml
 
 
