@@ -11,8 +11,9 @@
 
 """
 import logging
+import datetime
 import urllib.parse as urlparse
-from typing import TYPE_CHECKING, Optional, Any
+from typing import TYPE_CHECKING, Optional, Any, Callable
 
 from .exceptions import BGGApiError, BGGError, BGGApiTimeoutError, BGGItemNotFoundError
 
@@ -103,13 +104,51 @@ def xml_subelement_attr_by_attr(
     return default
 
 
+def xml_subelement_attr_str(
+    xml_element: "Element",
+    subelement: str,
+    attribute: str = "value",
+    default: str = "",
+    convert: Callable = str,
+    quiet: bool = False,
+) -> str:
+    return str(
+        xml_subelement_attr(
+            xml_element=xml_element,
+            subelement=subelement,
+            attribute=attribute,
+            default=default,
+            convert=convert,
+            quiet=quiet,
+        )
+    )
+
+
+def xml_subelement_attr_int(
+    xml_element: "Element",
+    subelement: str,
+    attribute: str = "value",
+    default: int = 0,
+    quiet: bool = False,
+) -> int:
+    return int(
+        xml_subelement_attr(
+            xml_element=xml_element,
+            subelement=subelement,
+            attribute=attribute,
+            default=default,
+            convert=int,
+            quiet=quiet)
+    )
+
+
 def xml_subelement_attr(
     xml_element: "Element",
     subelement: str,
-    convert=None,
+    convert: Optional[Callable] = None,
     attribute: str = "value",
-    default=None,
-    quiet: bool = False
+    default: Optional[Any] = None,
+    quiet: bool = False,
 ):
     """
     Search for a sub-element and return the value of its attribute.
@@ -131,46 +170,33 @@ def xml_subelement_attr(
     :param attribute: name of the attribute to get
     :param default: default value if the subelement or attribute is not found
     :param quiet: if True, don't raise exception from conversions, return default instead
-    :return: value of the attribute or ``None`` in error cases
+    :return: value of the attribute
 
     """
-    if xml_element is None or not subelement:
-        return None
+    if xml_element is None:
+        raise TypeError("invalid xml_element")
+
+    if not subelement:
+        return default
 
     subel = xml_element.find(subelement)
     if subel is None:
-        value = default
-    else:
-        value = subel.attrib.get(attribute)
-        if value is None:
-            value = default
-        elif convert:
-            try:
-                value = convert(value)
-            except:
-                if quiet:
-                    value = default
-                else:
-                    raise
+        return default
+
+    value = subel.attrib.get(attribute)
+
+    if value is None:
+        return default
+
+    if convert:
+        try:
+            value = convert(value)
+        except:
+            if quiet:
+                return default
+            raise
+
     return value
-
-
-def xml_subelement_attr_int(xml_element: "Element",
-        subelement: str,
-        attribute: str = "value",
-        default: Optional[int] = None,
-        quiet: bool = False) -> Optional[int]:
-
-    res = xml_subelement_attr(xml_element=xml_element,
-                                subelement=subelement,
-                                convert=int,
-                                attribute=attribute,
-                                default=default,
-                                quiet=quiet)
-
-
-    return None if res is None else int(res)         # for type hint checking
-
 
 
 def xml_subelement_attr_list(
@@ -179,7 +205,7 @@ def xml_subelement_attr_list(
     convert=None,
     attribute: str = "value",
     default=None,
-    quiet: bool = False
+    quiet: bool = False,
 ):
     """
     Search for sub-elements and return a list of the specified attribute.
@@ -229,8 +255,8 @@ def xml_subelement_text(
     subelement: str,
     convert=None,
     default=None,
-    quiet: bool = False
-):
+    quiet: bool = False,
+) -> Optional[str]:
     """
     Return the text of the specified subelement
 
@@ -272,10 +298,9 @@ def xml_subelement_text(
     return text
 
 
-def xml_int_attr(xml_element: "Element",
-    attribute: str,
-    default: Optional[int] = None) -> int:
-
+def xml_int_attr(
+    xml_element: "Element", attribute: str, default: Optional[int] = None
+) -> int:
     try:
         return int(xml_element.attrib[attribute])
     except (ValueError, KeyError):
@@ -283,16 +308,23 @@ def xml_int_attr(xml_element: "Element",
             return default
         raise
 
-def xml_float_attr(xml_element: "Element",
-    attribute: str,
-    default: Optional[float] = None) -> float:
 
+def xml_float_attr(
+    xml_element: "Element", attribute: str, default: Optional[float] = None
+) -> float:
     try:
         return float(xml_element.attrib[attribute])
     except (ValueError, KeyError):
         if default is not None:
             return default
         raise
+
+
+def xml_date_attr(xml_element: "Element", attribute: str) -> datetime.datetime:
+    try:
+        return datetime.datetime.strptime(xml_element.attrib[attribute], "%Y-%m-%d")
+    except:
+        return datetime.datetime.strptime("0001-01-01", "%Y-%m-%d")
 
 
 def optional_int(s: Any) -> Optional[int]:
@@ -310,9 +342,22 @@ def fix_url(url: str) -> str:
     :param url: the url to fix
     :return: the fixed url
     """
-    if url and url.startswith("//"):
-        url = "http:{}".format(url)
+    if url:
+        url = url.strip()
+        # FIXME: is this still needed?
+        if url.startswith("//"):
+            url = "http:{}".format(url)
     return url
+
+
+def parse_date(str_date: str) -> datetime.datetime:
+    try:
+        return datetime.datetime.strptime(
+            str_date[:-6], "%a, %d %b %Y %H:%M:%S"
+        )  # Ignoring the timezone specifier. TODO: This is only valid as long as dates are provided in UTC time zones?
+        # example: Sat, 02 Feb 2019 15:13:54 +0000
+    except:
+        raise ValueError(f"invalid date {str_date}")
 
 
 def fix_unsigned_negative(value: int) -> int:
@@ -327,25 +372,38 @@ def get_board_game_version_from_element(xml_elem: "Element") -> dict:
     data = {
         "id": xml_int_attr(xml_elem, "id"),
         "yearpublished": fix_unsigned_negative(
-            xml_subelement_attr_int(xml_element=xml_elem, subelement="yearpublished", default=0, quiet=True)
+            xml_subelement_attr_int(
+                xml_element=xml_elem, subelement="yearpublished", default=0, quiet=True
+            )
         ),
-        "language": xml_subelement_attr_by_attr(xml_element=xml_elem,
-                                                subelement="link",
-                                                filter_attr="type",
-                                                filter_value="language"),
-        "publisher": xml_subelement_attr_by_attr(xml_element=xml_elem,
-        subelement="link",
-        filter_attr="type",
-        filter_value="boardgamepublisher"),
-        "artist": xml_subelement_attr_by_attr(xml_element=xml_elem,
-        subelement="link",
-        filter_attr="type",
-        filter_value="boardgameartist"
+        "language": xml_subelement_attr_by_attr(
+            xml_element=xml_elem,
+            subelement="link",
+            filter_attr="type",
+            filter_value="language",
         ),
-        "thumbnail": xml_subelement_text(xml_element=xml_elem, subelement="thumbnail"),
-        "image": xml_subelement_text(xml_element=xml_elem, subelement="image"),
+        "publisher": xml_subelement_attr_by_attr(
+            xml_element=xml_elem,
+            subelement="link",
+            filter_attr="type",
+            filter_value="boardgamepublisher",
+        ),
+        "artist": xml_subelement_attr_by_attr(
+            xml_element=xml_elem,
+            subelement="link",
+            filter_attr="type",
+            filter_value="boardgameartist",
+        ),
+        "thumbnail": xml_subelement_text(
+            xml_element=xml_elem, subelement="thumbnail", convert=fix_url
+        ),
+        "image": xml_subelement_text(
+            xml_element=xml_elem, subelement="image", convert=fix_url
+        ),
         "name": xml_subelement_attr(xml_element=xml_elem, subelement="name"),
-        "productcode": xml_subelement_attr(xml_element=xml_elem, subelement="productcode"),
+        "productcode": xml_subelement_attr(
+            xml_element=xml_elem, subelement="productcode"
+        ),
     }
 
     for item in ["width", "length", "depth", "weight"]:
