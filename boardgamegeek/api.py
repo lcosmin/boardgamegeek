@@ -226,7 +226,7 @@ class BGGClient(BGGCommon):
 
         if choose == SearchResultChoice.RECENT:
             # choose the result with the biggest year
-            return max(res, key=lambda x: x.year if x.year is not None else -300000).id
+            return max(res, key=lambda x: x.yearpublished if x.yearpublished is not None else -300000).id
 
         # getting the best rank requires fetching the data of all games returned
         game_data = [self.game(game_id=r.id) for r in res]
