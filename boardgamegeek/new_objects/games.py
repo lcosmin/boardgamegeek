@@ -1,4 +1,5 @@
 from typing import List, Optional
+from enum import Enum
 
 from pydantic import BaseModel
 
@@ -16,6 +17,18 @@ from .publishers import BoardGamePublisher
 from .polls import SuggestedNumplayersPoll, SuggestedPlayerAgePoll, LanguageDependencePoll
 from .polls import NumplayersPollResult, PollResult, LanguageDependencePollResult
 from .videos import BoardGameVideo
+
+
+
+
+class ItemType(Enum):
+    BOARD_GAME = "boardgame"
+    BOARD_GAME_EXPANSION = "boardgameexpansion"
+    BOARD_GAME_ACCESSORY = "boardgameaccessory"
+    RPG = "rpgitem"
+    RPG_ISSUE = "rpgissue"
+    VIDEO_GAME = "videogame"
+
 
 
 class BaseGame(BaseModel):

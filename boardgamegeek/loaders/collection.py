@@ -6,7 +6,7 @@ from ..new_objects.stats import CollectionItemStats, BoardGameRank
 from ..exceptions import BGGApiError, BGGItemNotFoundError
 from ..utils import get_board_game_version_from_element, xml_int_attr
 from ..utils import xml_subelement_text, xml_subelement_attr, optional_int, fix_url
-from ..consts import BGGRestrictCollectionTo
+
 
 
 if TYPE_CHECKING:

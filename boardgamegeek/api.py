@@ -29,7 +29,7 @@ from .new_objects.guilds import Guild
 from .new_objects.hotitems import HotItems
 from .new_objects.collections import Collection
 from .new_objects.plays import PlayItemType, Plays
-
+from .new_objects.games import ItemType
 from .new_objects.search import SearchResult, SearchItemType
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
@@ -46,7 +46,7 @@ from .loaders.users import create_user_from_xml, add_user_buddies_and_guilds_fro
 from .loaders.search import create_search_results_from_xml
 
 
-from .consts import SearchResultChoice, BGGRestrictDomainTo, BGGRestrictCollectionTo
+from .consts import SearchResultChoice, BGGRestrictDomainTo
 from .consts import BGGHotItemChoices
 
 
@@ -701,11 +701,11 @@ class BGGClient(BGGCommon):
 
     def game_list(
         self,
-        game_id_list,
-        versions=False,
-        videos=False,
-        historical=False,
-        marketplace=False,
+        game_id_list: List[int],
+        versions: bool = False,
+        videos: bool = False,
+        historical: bool = False,
+        marketplace: bool = False,
     ):
         """
         Get list of games by from a list of ids.
@@ -760,7 +760,7 @@ class BGGClient(BGGCommon):
     def game(
         self,
         name: Optional[str] = None,
-        game_ids: Optional[Union[int, List[int]]] = None,
+        game_id: Optional[int] = None,
         choose: SearchResultChoice = SearchResultChoice.FIRST,
         versions: bool = False,
         videos: bool = False,
@@ -794,22 +794,25 @@ class BGGClient(BGGCommon):
         :raises: :py:exc:`boardgamegeek.exceptions.BoardGameGeekTimeoutError` if there was a timeout
         """
 
-        if not name and game_ids is None:
-            raise BGGError("game name or id not specified")
-
-        if game_ids is None:
-            game_ids = [self.get_game_id(name, choose=choose)]
-            if game_ids is None:
+        if name:
+            # FIXME: validate_arguments does type coercion... 
+            game_id = self.get_game_id(name, choose=choose)
+            if game_id is None:
                 raise BGGItemNotFoundError
+
+        elif game_id is not None:
+            pass
+        else:
+            raise ValueError("game name or id not specified")
 
         log.debug(
             "retrieving game id {}{}".format(
-                game_ids, " ({})".format(name) if name is not None else ""
+                game_id, " ({})".format(name) if name is not None else ""
             )
         )
 
         params = {
-            "id": game_ids,
+            "id": game_id,
             "versions": int(versions),
             "videos": int(videos),
             "historical": int(historical),

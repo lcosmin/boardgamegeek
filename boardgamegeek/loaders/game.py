@@ -4,7 +4,7 @@ import datetime
 from typing import List, TYPE_CHECKING
 
 
-from ..new_objects.games import BoardGame
+from ..new_objects.games import BoardGame, ItemType
 from ..new_objects.polls import SuggestedNumplayersPoll, SuggestedPlayerAgePoll
 from ..new_objects.polls import LanguageDependencePoll
 from ..new_objects.polls import (
@@ -46,20 +46,24 @@ if TYPE_CHECKING:
 log = logging.getLogger("boardgamegeek.loaders.game")
 
 
-def create_game_from_xml(xml_root: "Element", game_id):
-    game_type = xml_root.attrib["type"]
-    if game_type not in ["boardgame", "boardgameexpansion", "boardgameaccessory"]:
-        log.debug("unsupported type {} for item id {}".format(game_type, game_id))
+def create_game_from_xml(xml_root: "Element", game_id: int):
+    try:
+        game_type = ItemType(xml_root.attrib["type"])
+    except KeyError:
+        raise BGGApiError("missing item type")
+    except ValueError:
         raise BGGApiError("item has an unsupported type")
 
     data = {
-        "id": game_id,
+        # "id": game_id,
+        "id": xml_int_attr(xml_root, "id"),
         "name": xml_subelement_attr(xml_root, "name[@type='primary']"),
         "alternative_names": xml_subelement_attr_list(
             xml_root, "name[@type='alternate']"
         ),
-        "expansion": game_type == "boardgameexpansion",  # is this game an expansion?
-        "accessory": game_type == "boardgameaccessory",  # is this game an accessory?
+        "expansion": game_type == ItemType.BOARD_GAME_EXPANSION,
+        "accessory": game_type
+        == ItemType.BOARD_GAME_ACCESSORY,  # is this game an accessory?
         "description": xml_subelement_text(
             xml_root, "description", convert=html.unescape, quiet=True
         ),
@@ -70,7 +74,11 @@ def create_game_from_xml(xml_root: "Element", game_id):
     # categories
     categories: List[BoardGameCategory] = []
     for category in xml_root.findall("link[@type='boardgamecategory']"):
-        categories.append(BoardGameCategory(id=xml_int_attr(category, "id"), name=category.attrib["value"]))
+        categories.append(
+            BoardGameCategory(
+                id=xml_int_attr(category, "id"), name=category.attrib["value"]
+            )
+        )
     data["categories"] = categories
 
     # families
@@ -78,43 +86,58 @@ def create_game_from_xml(xml_root: "Element", game_id):
 
     for family in xml_root.findall("link[@type='boardgamefamily']"):
         families.append(
-            BoardGameFamily(
-                id=xml_int_attr(family, "id"), name=family.attrib["value"]
-            )
+            BoardGameFamily(id=xml_int_attr(family, "id"), name=family.attrib["value"])
         )
     data["families"] = families
 
     # mechanics
     mechanics: List[BoardGameMechanic] = []
     for mechanic in xml_root.findall("link[@type='boardgamemechanic']"):
-        mechanics.append(BoardGameMechanic(id=xml_int_attr(mechanic, "id"), name=mechanic.attrib["value"]))
+        mechanics.append(
+            BoardGameMechanic(
+                id=xml_int_attr(mechanic, "id"), name=mechanic.attrib["value"]
+            )
+        )
     data["mechanics"] = mechanics
 
     # artists
     artists: List[BoardGameArtist] = []
     for artist in xml_root.findall("link[@type='boardgameartist']"):
-        artists.append(BoardGameArtist(id=xml_int_attr(artist, "id"), name=artist.attrib["value"]))
+        artists.append(
+            BoardGameArtist(id=xml_int_attr(artist, "id"), name=artist.attrib["value"])
+        )
     data["artists"] = artists
 
     # designers
     designers: List[BoardGameDesigner] = []
     for designer in xml_root.findall("link[@type='boardgamedesigner']"):
-        designers.append(BoardGameDesigner(id=xml_int_attr(designer, "id"), name=designer.attrib["value"]))
+        designers.append(
+            BoardGameDesigner(
+                id=xml_int_attr(designer, "id"), name=designer.attrib["value"]
+            )
+        )
     data["designers"] = designers
-
 
     # publishers
     publishers: List[BoardGamePublisher] = []
     for publisher in xml_root.findall("link[@type='boardgamepublisher']"):
-        publishers.append(BoardGamePublisher(id=xml_int_attr(publisher, "id"), name=publisher.attrib["value"]))
+        publishers.append(
+            BoardGamePublisher(
+                id=xml_int_attr(publisher, "id"), name=publisher.attrib["value"]
+            )
+        )
     data["publishers"] = publishers
 
     # implementations
     implementations: List[BoardGameImplementation] = []
     for implementation in xml_root.findall("link[@type='boardgameimplementation']"):
-        implementations.append(BoardGameImplementation(id=xml_int_attr(implementation, "id"), name=implementation.attrib["value"]))
+        implementations.append(
+            BoardGameImplementation(
+                id=xml_int_attr(implementation, "id"),
+                name=implementation.attrib["value"],
+            )
+        )
     data["implementations"] = implementations
-
 
     # expands and expandsions
     expands: List[BoardGameExpandee] = []
@@ -204,18 +227,28 @@ def create_game_from_xml(xml_root: "Element", game_id):
     stats = xml_root.find("statistics/ratings")
     if stats is not None:
         sd = {
-            "usersrated": xml_subelement_attr(stats, "usersrated", convert=int, quiet=True),
+            "usersrated": xml_subelement_attr(
+                stats, "usersrated", convert=int, quiet=True
+            ),
             "average": xml_subelement_attr(stats, "average", convert=float, quiet=True),
-            "bayesaverage": xml_subelement_attr(stats, "bayesaverage", convert=float, quiet=True),
+            "bayesaverage": xml_subelement_attr(
+                stats, "bayesaverage", convert=float, quiet=True
+            ),
             "stddev": xml_subelement_attr(stats, "stddev", convert=float, quiet=True),
             "median": xml_subelement_attr(stats, "median", convert=float, quiet=True),
             "owned": xml_subelement_attr(stats, "owned", convert=int, quiet=True),
             "trading": xml_subelement_attr(stats, "trading", convert=int, quiet=True),
             "wanting": xml_subelement_attr(stats, "wanting", convert=int, quiet=True),
             "wishing": xml_subelement_attr(stats, "wishing", convert=int, quiet=True),
-            "numcomments": xml_subelement_attr(stats, "numcomments", convert=int, quiet=True),
-            "numweights": xml_subelement_attr(stats, "numweights", convert=int, quiet=True),
-            "averageweight": xml_subelement_attr(stats, "averageweight", convert=float, quiet=True),
+            "numcomments": xml_subelement_attr(
+                stats, "numcomments", convert=int, quiet=True
+            ),
+            "numweights": xml_subelement_attr(
+                stats, "numweights", convert=int, quiet=True
+            ),
+            "averageweight": xml_subelement_attr(
+                stats, "averageweight", convert=float, quiet=True
+            ),
             "ranks": [],
         }
 
@@ -223,12 +256,14 @@ def create_game_from_xml(xml_root: "Element", game_id):
 
         for rank in stats.findall("ranks/rank"):
             # Also look for the bgg_rank (aka type == "subtype" and id == 1)
-            bg_rank = BoardGameRank(id=xml_int_attr(rank, "id"),
-                    name=rank.attrib["name"],
-                    type=rank.attrib["type"],
-                    friendlyname=rank.attrib["friendlyname"],
-                    value=optional_int(rank.attrib["value"]),
-                    bayesaverage=xml_float_attr(rank, "bayesaverage", default=0.0))
+            bg_rank = BoardGameRank(
+                id=xml_int_attr(rank, "id"),
+                name=rank.attrib["name"],
+                type=rank.attrib["type"],
+                friendlyname=rank.attrib["friendlyname"],
+                value=optional_int(rank.attrib["value"]),
+                bayesaverage=xml_float_attr(rank, "bayesaverage", default=0.0),
+            )
 
             if bg_rank.type == "subtype" and bg_rank.id == 1:
                 bgg_rank = bg_rank.value

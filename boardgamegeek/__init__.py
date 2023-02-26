@@ -7,7 +7,7 @@
 .. moduleauthor:: Cosmin Luță <q4break@gmail.com>
 """
 
-from .api import BGGClient, BGGRestrictCollectionTo
+from .api import BGGClient
 from .new_objects.search import SearchItemType
 from .legacy_api import BGGClientLegacy
 from .exceptions import BGGError, BGGApiError, BGGApiTimeoutError, BGGItemNotFoundError
@@ -22,7 +22,7 @@ __version__ = version("boardgamegeek")
 
 
 __all__ = ["BGGClient", "SearchResultChoice", "SearchItemType", "BGGRestrictDomainTo",
-           "BGGRestrictCollectionTo", "BGGError", "BGGApiError",
+          "BGGError", "BGGApiError",
            "BGGApiTimeoutError", "BGGItemNotFoundError",
            "LimiterSession", "MemoryCachedLimiterSession", "SqliteCachedLimiterSession"]
 __all__.extend(["BGGClientLegacy"])

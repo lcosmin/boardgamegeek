@@ -1,13 +1,13 @@
 # coding: utf-8
 import datetime
-import mock
+import pydantic
 import requests
 import pytest
 import sys
 import time
 
 from _common import *
-from boardgamegeek import BGGError, BGGItemNotFoundError, SearchResultChoice
+from boardgamegeek import BGGApiError, BGGItemNotFoundError, SearchResultChoice
 from boardgamegeek.new_objects.games import BoardGameVideo, BoardGameVersion, BoardGame
 from boardgamegeek.new_objects.stats import BoardGameRank
 
@@ -18,16 +18,19 @@ def test_get_unknown_game_info(mocked_bgg: BGGClient):
 
 
 def test_get_game_with_invalid_parameters(mocked_bgg: BGGClient):
-    with pytest.raises(BGGError):
+    with pytest.raises(ValueError):
         mocked_bgg.game(name=None, game_id=None)
 
-    for invalid in [None, ""]:
-        with pytest.raises(BGGError):
-            mocked_bgg.game(invalid)
 
-    for invalid in [None, "", "asd"]:
-        with pytest.raises(BGGError):
-            mocked_bgg.game(None, game_id=invalid)
+    with pytest.raises(ValueError):
+        mocked_bgg.game(name=None)
+
+    for invalid in ["", "asd"]:
+        with pytest.raises(pydantic.ValidationError):
+            mocked_bgg.game(name=None, game_id=invalid)
+
+    with pytest.raises(ValueError):
+        mocked_bgg.game(name=None, game_id=None)
 
 
 def check_game(game: BoardGame):
