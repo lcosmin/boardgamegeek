@@ -26,6 +26,7 @@ class SearchItemType(Enum):
     RPG = "rpgitem"
     VIDEO_GAME = "videogame"
     BOARD_GAME = "boardgame"
+    BOARD_GAME_ACCESSORY = "boardgameaccessory"
     BOARD_GAME_EXPANSION = "boardgameexpansion"
 
 
@@ -35,7 +36,7 @@ class SearchResult(Thing):
     """
     yearpublished: Optional[int] = None
     type: SearchItemType
-    name_type: str 
+    name_type: str
 
     # def __init__(self, data):
     #     self._yearpublished = None
