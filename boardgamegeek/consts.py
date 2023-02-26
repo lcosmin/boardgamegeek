@@ -21,16 +21,6 @@ class BGGRestrictDomainTo(Enum):
     VIDEO_GAME = "videogame"
 
 
-
-class BGGRestrictCollectionTo(Enum):
-    BOARD_GAME = "boardgame"
-    BOARD_GAME_EXTENSION = "boardgameexpansion"
-    BOARD_GAME_ACCESSORY = "boardgameaccessory"
-    RPG = "rpgitem"
-    RPG_ISSUE = "rpgissue"
-    VIDEO_GAME = "videogame"
-
-
 class BGGHotItemChoices(Enum):
     BOARD_GAME = "boardgame"
     RPG = "rpg"

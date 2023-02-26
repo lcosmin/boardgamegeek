@@ -493,8 +493,8 @@ class BGGClient(BGGCommon):
     def collection(
         self,
         user_name: str,
-        subtype: BGGRestrictCollectionTo = BGGRestrictCollectionTo.BOARD_GAME,
-        exclude_subtype: Optional[BGGRestrictCollectionTo] = None,
+        subtype: ItemType = ItemType.BOARD_GAME,
+        exclude_subtype: Optional[ItemType] = None,
         ids: Optional[List[int]] = None,
         version: Optional[bool] = None,
         own: Optional[bool] = None,
@@ -617,6 +617,7 @@ class BGGClient(BGGCommon):
             params["wantparts"] = int(want_parts)
 
         if min_rating is not None:
+            # FIXME: pydantic validation for the range?
             if 1.0 <= min_rating <= 10.0:
                 params["minrating"] = min_rating
             else:
@@ -880,6 +881,7 @@ class BGGClient(BGGCommon):
 
         return game
 
+    @validate_arguments
     def games(self, name: str) -> list:
         """
         Return a list containing all games with the given name
@@ -895,8 +897,8 @@ class BGGClient(BGGCommon):
             for s in self.search(
                 name,
                 search_type=[
-                    BGGRestrictSearchResultsTo.BOARD_GAME,
-                    BGGRestrictSearchResultsTo.BOARD_GAME_EXPANSION,
+                    SearchItemType.BOARD_GAME,
+                    SearchItemType.BOARD_GAME_EXPANSION,
                 ],
                 exact=True,
             )
