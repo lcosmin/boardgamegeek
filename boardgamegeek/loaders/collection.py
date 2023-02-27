@@ -78,7 +78,7 @@ def create_collection_from_xml(xml_root: "Element") -> Collection:
 
         bgg_rank = None
 
-        for rank in stats.findall("ranks/rank"):
+        for rank in stats.findall(".//ranks/rank"):
             bg_rank = BoardGameRank(type=rank.attrib["type"],
                                     id=xml_int_attr(rank, "id"),
                                     name=rank.attrib["name"],
