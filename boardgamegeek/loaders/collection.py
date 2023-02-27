@@ -89,7 +89,7 @@ def create_collection_from_xml(xml_root: "Element") -> Collection:
             if bg_rank.type == "subtype" and bg_rank.id == 1:
                 bgg_rank = bg_rank.value
 
-            stat_data["ranks"].append(rank)
+            stat_data["ranks"].append(bg_rank)
 
         data.update({"stats": CollectionItemStats(**stat_data),
                      "minplayers": int(stats.attrib.get("minplayers", 0)),
