@@ -2,7 +2,7 @@ import pydantic
 import pytest
 
 from boardgamegeek import BGGError
-from boardgamegeek.new_objects.hotitems import HotItems, HotItem
+from boardgamegeek.objects.hotitems import HotItems, HotItem
 from boardgamegeek.consts import BGGHotItemChoices
 
 from _common import *

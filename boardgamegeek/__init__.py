@@ -8,7 +8,7 @@
 """
 
 from .api import BGGClient
-from .new_objects.search import SearchItemType
+from .objects.search import SearchItemType
 from .legacy_api import BGGClientLegacy
 from .exceptions import BGGError, BGGApiError, BGGApiTimeoutError, BGGItemNotFoundError
 

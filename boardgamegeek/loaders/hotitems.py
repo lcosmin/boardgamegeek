@@ -1,6 +1,6 @@
 from typing import TYPE_CHECKING, List
 
-from ..new_objects.hotitems import HotItems, HotItem
+from ..objects.hotitems import HotItems, HotItem
 from ..utils import (
     xml_subelement_attr_str,
     xml_subelement_attr,

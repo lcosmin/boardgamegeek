@@ -4,9 +4,9 @@ import pytest
 
 from _common import *
 from boardgamegeek import BGGError, BGGItemNotFoundError
-from boardgamegeek.new_objects.collections import CollectionBoardGame, Collection
-from boardgamegeek.new_objects.games import BoardGameVersion
-from boardgamegeek.new_objects.stats import BoardGameRank
+from boardgamegeek.objects.collections import CollectionBoardGame, Collection
+from boardgamegeek.objects.games import BoardGameVersion
+from boardgamegeek.objects.stats import BoardGameRank
 import time
 
 

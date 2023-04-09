@@ -13,7 +13,7 @@
 from typing import List, Optional
 from pydantic import BaseModel
 
-from ..new_objects.things import Thing
+from ..objects.things import Thing
 from ..exceptions import BGGError
 from ..utils import fix_url
 

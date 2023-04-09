@@ -2,7 +2,7 @@ import logging
 import datetime
 from typing import TYPE_CHECKING, List, Tuple
 
-from ..new_objects.users import User, UserBuddy, UserGuild, UserHotItem, UserTopItem
+from ..objects.users import User, UserBuddy, UserGuild, UserHotItem, UserTopItem
 
 from ..exceptions import BGGApiError, BGGItemNotFoundError
 from ..utils import xml_int_attr

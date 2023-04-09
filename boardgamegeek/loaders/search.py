@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING, List
 from ..utils import xml_int_attr, xml_subelement_attr_int
 from ..utils import xml_subelement_attr, fix_unsigned_negative
 from ..exceptions import BGGApiError
-from ..new_objects.search import SearchResult, SearchItemType
+from ..objects.search import SearchResult, SearchItemType
 
 
 if TYPE_CHECKING:

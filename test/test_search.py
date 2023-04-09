@@ -2,7 +2,7 @@ import pydantic
 import pytest
 
 from _common import *
-from boardgamegeek.new_objects.search import SearchItemType
+from boardgamegeek.objects.search import SearchItemType
 
 
 def test_search(mocked_bgg: BGGClient):

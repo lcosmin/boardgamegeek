@@ -3,7 +3,7 @@ import html
 
 from typing import TYPE_CHECKING, Tuple
 
-from ..new_objects.guilds import Guild, GuildMember
+from ..objects.guilds import Guild, GuildMember
 from ..exceptions import BGGMalformedResponseError, BGGItemNotFoundError, BGGApiError
 from ..utils import xml_subelement_text, parse_date
 

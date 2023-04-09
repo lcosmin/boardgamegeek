@@ -4,7 +4,7 @@ import pytest
 
 from _common import *
 from boardgamegeek import BGGError, BGGItemNotFoundError
-from boardgamegeek.new_objects.plays import Play, Plays, PlayItemType
+from boardgamegeek.objects.plays import Play, Plays, PlayItemType
 
 
 def test_get_plays_with_invalid_parameters(mocked_bgg: BGGClient):

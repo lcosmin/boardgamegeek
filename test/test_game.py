@@ -8,8 +8,8 @@ import time
 
 from _common import *
 from boardgamegeek import BGGApiError, BGGItemNotFoundError, SearchResultChoice
-from boardgamegeek.new_objects.games import BoardGameVideo, BoardGameVersion, BoardGame
-from boardgamegeek.new_objects.stats import BoardGameRank
+from boardgamegeek.objects.games import BoardGameVideo, BoardGameVersion, BoardGame
+from boardgamegeek.objects.stats import BoardGameRank
 
 
 def test_get_unknown_game_info(mocked_bgg: BGGClient):

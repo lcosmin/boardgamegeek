@@ -1,7 +1,7 @@
 from typing import TYPE_CHECKING, List
 
-from ..new_objects.collections import Collection, CollectionBoardGame
-from ..new_objects.stats import CollectionItemStats, BoardGameRank
+from ..objects.collections import Collection, CollectionBoardGame
+from ..objects.stats import CollectionItemStats, BoardGameRank
 
 from ..exceptions import BGGApiError, BGGItemNotFoundError
 from ..utils import get_board_game_version_from_element, xml_int_attr

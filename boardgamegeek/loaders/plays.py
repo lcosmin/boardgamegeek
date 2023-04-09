@@ -3,7 +3,7 @@ import datetime
 import html
 from typing import TYPE_CHECKING, Optional, List, Tuple
 
-from ..new_objects.plays import (
+from ..objects.plays import (
     Plays,
     Play,
     PlayItem,

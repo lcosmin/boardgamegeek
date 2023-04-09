@@ -24,13 +24,13 @@ from pydantic import validate_arguments
 from requests.adapters import Retry, HTTPAdapter
 
 
-from .new_objects.users import User
-from .new_objects.guilds import Guild
-from .new_objects.hotitems import HotItems
-from .new_objects.collections import Collection
-from .new_objects.plays import PlayItemType, Plays
-from .new_objects.games import ItemType
-from .new_objects.search import SearchResult, SearchItemType
+from .objects.users import User
+from .objects.guilds import Guild
+from .objects.hotitems import HotItems
+from .objects.collections import Collection
+from .objects.plays import PlayItemType, Plays
+from .objects.games import ItemType
+from .objects.search import SearchResult, SearchItemType
 
 from .exceptions import BGGApiError, BGGError, BGGItemNotFoundError
 from .utils import xml_subelement_attr, fix_unsigned_negative, xml_subelement_attr_int
@@ -796,7 +796,7 @@ class BGGClient(BGGCommon):
         """
 
         if name:
-            # FIXME: validate_arguments does type coercion... 
+            # FIXME: validate_arguments does type coercion...
             game_id = self.get_game_id(name, choose=choose)
             if game_id is None:
                 raise BGGItemNotFoundError

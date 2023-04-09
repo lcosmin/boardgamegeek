@@ -4,25 +4,25 @@ import datetime
 from typing import List, TYPE_CHECKING
 
 
-from ..new_objects.games import BoardGame, ItemType
-from ..new_objects.polls import SuggestedNumplayersPoll, SuggestedPlayerAgePoll
-from ..new_objects.polls import LanguageDependencePoll
-from ..new_objects.polls import (
+from ..objects.games import BoardGame, ItemType
+from ..objects.polls import SuggestedNumplayersPoll, SuggestedPlayerAgePoll
+from ..objects.polls import LanguageDependencePoll
+from ..objects.polls import (
     NumplayersPollResult,
     PollResult,
     LanguageDependencePollResult,
 )
-from ..new_objects.families import BoardGameFamily
-from ..new_objects.expansions import BoardGameExpandee, BoardGameExpansion
-from ..new_objects.videos import BoardGameVideo
-from ..new_objects.versions import BoardGameVersion
-from ..new_objects.categories import BoardGameCategory
-from ..new_objects.mechanics import BoardGameMechanic
-from ..new_objects.artists import BoardGameArtist
-from ..new_objects.designers import BoardGameDesigner
-from ..new_objects.publishers import BoardGamePublisher
-from ..new_objects.implementations import BoardGameImplementation
-from ..new_objects.stats import BoardGameRank, BoardGameStats
+from ..objects.families import BoardGameFamily
+from ..objects.expansions import BoardGameExpandee, BoardGameExpansion
+from ..objects.videos import BoardGameVideo
+from ..objects.versions import BoardGameVersion
+from ..objects.categories import BoardGameCategory
+from ..objects.mechanics import BoardGameMechanic
+from ..objects.artists import BoardGameArtist
+from ..objects.designers import BoardGameDesigner
+from ..objects.publishers import BoardGamePublisher
+from ..objects.implementations import BoardGameImplementation
+from ..objects.stats import BoardGameRank, BoardGameStats
 
 
 from ..exceptions import BGGApiError

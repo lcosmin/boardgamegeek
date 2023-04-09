@@ -7,7 +7,7 @@ import sys
 
 import boardgamegeek.utils as bggutil
 from _common import *
-from boardgamegeek.new_objects.things import Thing
+from boardgamegeek.objects.things import Thing
 
 from boardgamegeek import LimiterSession, MemoryCachedLimiterSession
 from requests_ratelimiter import Limiter, RequestRate, Duration

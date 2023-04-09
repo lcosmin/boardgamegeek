@@ -14,7 +14,7 @@ from typing import Optional, List
 from pydantic import BaseModel
 import datetime
 
-from ..new_objects.things import Thing
+from ..objects.things import Thing
 
 
 class UserBuddy(Thing):
