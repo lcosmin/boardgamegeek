@@ -168,11 +168,7 @@ def create_game_from_xml(xml_root: "Element", game_id: int):
         "maxplaytime",
         "minage",
     ]:
-        try:
-            data[i] = xml_subelement_attr(xml_root, i, convert=int, quiet=False)
-        except Exception as e:
-            log.error(f"error converting board game field '{i}' to int: {e}")
-            data[i] = None
+        data[i] = xml_subelement_attr(xml_root, i, convert=int, quiet=True)
 
     # Look for the videos
     # TODO: The BGG API doesn't take the page=NNN parameter into account for videos; when it does, paginate them too
@@ -203,9 +199,6 @@ def create_game_from_xml(xml_root: "Element", game_id: int):
                 vid_list.append(video)
             except KeyError:
                 raise BGGApiError("malformed XML element ('video')")
-            except Exception as e:
-                # TODO: this is mostly to figure out what data can be missing. Remove after that..
-                log.exception(f"error creating BoardGameVideo: {e}")
 
         data["videos"] = vid_list
 
@@ -254,7 +247,7 @@ def create_game_from_xml(xml_root: "Element", game_id: int):
 
         bgg_rank = None
 
-        for rank in stats.findall("ranks/rank"):
+        for rank in stats.findall(".//ranks/rank"):
             # Also look for the bgg_rank (aka type == "subtype" and id == 1)
             bg_rank = BoardGameRank(
                 id=xml_int_attr(rank, "id"),
