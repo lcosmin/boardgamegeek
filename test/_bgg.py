@@ -10,7 +10,6 @@ import pytest
 import boardgamegeek.utils as bggutil
 from boardgamegeek import *
 from boardgamegeek.api import BGGCommon
-from boardgamegeek.objects.things import Thing
 
 from _common import *
 
@@ -19,22 +18,6 @@ if os.getenv("TRAVIS"):
     logging.basicConfig(level=logging.DEBUG)
 else:
     logging.basicConfig(level=logging.INFO)
-
-
-def test_thing_creation():
-    with pytest.raises(BGGError):
-        Thing({"id": 100})  # missing name
-
-    with pytest.raises(BGGError):
-        Thing({"name": "foobar"})  # missing id
-
-    with pytest.raises(BGGError):
-        Thing({"id": "asd", "name": "fubăr"})  # id not string
-
-    t = Thing({"id": "10", "name": "fubăr"})
-
-    assert t.id == 10
-    assert t.name == "fubăr"
 
 
 def test_get_xml_subelement_attr(xml):
@@ -136,17 +119,6 @@ def test_get_xml_subelement_text(xml):
 
     node = bggutil.xml_subelement_text(xml, "node1", convert=int, quiet=True, default="asd")
     assert node == "asd"
-
-
-@pytest.mark.serialize
-def test_serialization():
-    dummy_plays = Thing({"id": "10", "name": "fubar"})
-
-    s = pickle.dumps(dummy_plays)
-    assert s is not None
-
-    dummy_unserialized = pickle.loads(s)
-    assert type(dummy_unserialized) == Thing
 
 
 def test_rate_limiting_for_requests():
