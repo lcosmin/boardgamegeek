@@ -1,3 +1,5 @@
+from pydantic import BaseModel
+
 from ..utils import DictObject
 from ..exceptions import BGGError
 from .things import Thing
@@ -22,10 +24,11 @@ class GeekListComment(DictObject):
         log.info("  text         : {}".format(self.text))
 
 
-class GeekList(Thing):
-    """
-    Object containing information about a geeklist
-    """
+class GeekList(BaseModel):
+
+
+
+
     def __init__(self, data):
         self._comments = []
         self._items = []
