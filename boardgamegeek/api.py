@@ -15,9 +15,11 @@ objects.
 from __future__ import unicode_literals
 
 import datetime
+import itertools
 import logging
 import sys
 import warnings
+import urllib.parse
 
 from .objects.user import User
 from .objects.search import SearchResult
@@ -102,6 +104,7 @@ class BGGCommon(object):
     :param int retries: how many retries to perform in special cases
     :param float retry_delay: delay between retries, in seconds
     """
+    batchSize = 20
     def __init__(self, api_endpoint, cache, timeout, retries, retry_delay, requests_per_minute):
         self._search_api_url = api_endpoint + "/search"
         self._thing_api_url = api_endpoint + "/thing"
@@ -110,6 +113,7 @@ class BGGCommon(object):
         self._plays_api_url = api_endpoint + "/plays"
         self._hot_api_url = api_endpoint + "/hot"
         self._collection_api_url = api_endpoint + "/collection"
+        self._login_url = urllib.parse.urljoin(api_endpoint, "/login/api/v1")
         try:
             self._timeout = float(timeout)
             self._retries = int(retries)
@@ -224,6 +228,36 @@ class BGGCommon(object):
                 break
 
         return guild
+
+    def log_in(self, user_name, password):
+        """
+		Logs in to site.
+
+        :param str user_name: user name to log-in as
+        :param str password: secret password for user
+        :retval str: error message if log-in failed.
+        :retval None: if log-in successful.
+        """
+        body = {'credentials': {'username': user_name, 'password': password}}
+        # will set authentication cookies on self.requests_session
+        response = self.requests_session.post(self._login_url, json=body)
+        if response.status_code >= 400:
+            if 'application/json' == response.headers['Content-Type']:
+                response.cooked = response.json()
+                response.error = response.cooked['errors']['message']
+            else:
+                response.error = response.text
+            if response.status_code >= 500:
+                # server error
+                pass
+            else:
+                # client error; likely invalid credentials
+                pass
+            return response.error
+        else:
+            return None
+
+    sign_in = log_in
 
     # TODO: refactor
     def user(self, name, progress=None, buddies=True, guilds=True, hot=True, top=True, domain=BGGRestrictDomainTo.BOARD_GAME):
@@ -503,7 +537,7 @@ class BGGCommon(object):
                    version=None, own=None, rated=None, played=None, commented=None, trade=None, want=None, wishlist=None,
                    wishlist_prio=None, preordered=None, want_to_play=None, want_to_buy=None, prev_owned=None,
                    has_parts=None, want_parts=None, min_rating=None, rating=None, min_bgg_rating=None, bgg_rating=None,
-                   min_plays=None, max_plays=None, collection_id=None, modified_since=None):
+                   min_plays=None, max_plays=None, private=None, collection_id=None, modified_since=None):
         """
         Returns an user's game collection
 
@@ -533,6 +567,7 @@ class BGGCommon(object):
         :param double rating: return items rated by the user with a maximum of ``rating``
         :param double min_bgg_rating : return items rated on BGG with a minimum of ``min_bgg_rating``
         :param double bgg_rating: return items rated on BGG with a maximum of ``bgg_rating``
+		:param bool private: include private game info in results. Only works when viewing your own collection and you are logged in.
         :param int collection_id: restrict results to the collection specified by this id
         :param str modified_since: restrict results to those whose status (own, want, etc.) has been changed/added since ``modified_since``. Format: ``YY-MM-DD`` or ``YY-MM-DD HH:MM:SS``
 
@@ -625,6 +660,9 @@ class BGGCommon(object):
                 params["bggrating"] = bgg_rating
             else:
                 raise BGGValueError("invalid 'bgg_rating'")
+
+        if private is not None and private:
+            params["showprivate"] = 1
 
         if collection_id is not None:
             params["collid"] = collection_id
@@ -733,6 +771,23 @@ class BGGClient(BGGCommon):
                                         retry_delay=retry_delay,
                                         requests_per_minute=requests_per_minute)
 
+    def _request_by_batch(self, ids, params, tag, batchsize=BGGCommon.batchSize):
+        """
+        The XML APIs limit responses to 20 items. This method breaks requests into multiple batches and combines the results, hiding the limitation.
+        """
+        items = []
+        ids = itertools.batched(ids, batchsize)
+        for some_ids in ids:
+            params['id'] = ",".join([str(id) for id in some_ids])
+            batch = request_and_parse_xml(self.requests_session,
+                                          self._thing_api_url,
+                                          params=params,
+                                          timeout=self._timeout,
+                                          retries=self._retries,
+                                          retry_delay=self._retry_delay)
+            items += batch.findall(tag)
+        return items
+
     def get_game_id(self, name, choose=BGGChoose.FIRST):
         """
         Returns the BGG ID of a game, searching by name
@@ -781,21 +836,13 @@ class BGGClient(BGGCommon):
                   "historical": int(historical),
                   "marketplace": int(marketplace),
                   "stats": 1}
-
-        xml_root = request_and_parse_xml(self.requests_session,
-                                         self._thing_api_url,
-                                         params=params,
-                                         timeout=self._timeout,
-                                         retries=self._retries,
-                                         retry_delay=self._retry_delay)
-
-        xml_root = xml_root.findall("item")
-        if xml_root is None:
+        items = self._request_by_batch(game_id_list, params, 'item')
+        if items is None:
             msg = "invalid data for game ids: {}".format(game_id_list,)
             raise BGGApiError(msg)
 
         game_list = []
-        for i, game_root in enumerate(xml_root):
+        for i, game_root in enumerate(items):
             game = create_game_from_xml(game_root,
                                         game_id=game_id_list[i])
             game_list.append(game)

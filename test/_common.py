@@ -6,10 +6,14 @@ import io
 import pytest
 import sys
 import re
+import glob
+import inspect
 import xml.etree.ElementTree as ET
 
 
 from boardgamegeek import BGGClient, BGGClientLegacy, CacheBackendNone
+from boardgamegeek.objects.collection import Collection
+from collections import abc
 
 
 # Kinda hard to test without having a "test" user
@@ -47,6 +51,7 @@ else:
 
 # The top level directory for our XML files
 XML_PATH = os.path.join(os.path.dirname(__file__), "xml")
+TEXT_PATH = os.path.join(os.path.dirname(__file__), "text")
 STATUS_PATH = os.path.join(os.path.dirname(__file__), "status")
 
 @pytest.fixture
@@ -64,6 +69,92 @@ def xml():
     </root>
     """
     return ET.fromstring(xml_code)
+
+def glob_xml_name(filepat, allowAny=False):
+    """
+    Get the name (or raise an exception) of an XML sample in ``XML_PATH`` matching a glob pattern.
+
+    :param str filepat: glob pattern to use for search
+    :param bool allowAny: If multiple files match the pattern, controls whether an exception is thrown (if ``False``) or one of the multiple files is picked & used (if ``True``).
+    :retval str: the pathname of a matching file
+    :raises FileNotFoundError: if no file matches the given pattern
+    :raises FileExistsError: if multiple files match the given pattern and ``allowAny`` is ``False``
+    ::
+    """
+    filenames = glob.glob(os.path.join(XML_PATH, os.path.basename(filepat)))
+    if 1 == len(filenames) or (filenames and allowAny):
+        return filenames[0]
+    elif filenames:
+        raise FileExistsError(f"Found multiple XML samples matching '{filepat}'")
+    else:
+        raise FileNotFoundError(f"No XML samples matching: '{filepat}'")
+
+def glob_xml_contents(filepat, allowAny=False):
+    """
+    Get the content (or raise an exception) of an XML sample in ``XML_PATH`` matching a glob pattern.
+
+    :param str filepat: glob pattern to use for search
+    :param bool allowAny: If multiple files match the pattern, controls whether an exception is thrown (if ``False``) or one of the multiple files is picked & used (if ``True``).
+    :retval str: the contents of a matching file
+    :raises FileNotFoundError: if no file matches the given pattern
+    :raises FileExistsError: if multiple files match the given pattern and ``allowAny`` is ``False``
+    ::
+    """
+    filename = glob_xml_name(filepat, allowAny=allowAny)
+    with open(filename) as xml_file:
+        xml = xml_file.read()
+    return xml
+
+def open_and_parse_xml(which_xml, params=None, allowAny=False):
+    """
+    Get an XML sample and return the parsed result.
+
+    :param str which_xml: partial URL endpoint or glob pattern for the XML sample
+    :param list params: query parameters (only if which_xml is an endpoint)
+    :param bool allowAny: If multiple files match the pattern, controls whether an exception is thrown (if ``False``) or one of the multiple files is picked & used (if ``True``).
+    :retval xml.etree.ElementTree.Element: the contents of a matching file, parsed as XML
+    :raises FileNotFoundError: if no file matches the given pattern
+    :raises FileExistsError: if multiple files match the given pattern and ``allowAny`` is ``False``
+    """
+    if params is not None:
+        response = simulate_bgg("/" + which_xml, params, timeout=-1)
+        xml = response.text
+    else:
+        xml = glob_xml_contents(which_xml, allowAny=allowAny)
+
+    if sys.version_info >= (3,):
+        return ET.fromstring(xml)
+    else:
+        return ET.fromstring(xml.encode("utf-8"))
+
+
+
+@pytest.fixture
+def xml_collection(request):
+    marker = request.node.get_closest_marker("which_collection")
+    if marker is None:
+        kwargs = {"which_xml":"full","params":None}
+    else:
+        args = list(marker.args)
+        argspec = inspect.getfullargspec(open_and_parse_xml)
+        args += [None] * (len(argspec[0]) - len(args))
+        if isinstance(args[0], abc.Mapping):
+            # params passed first
+            args[1], args[0] = args[:2]
+        kwargs = dict(zip(argspec[0], args))
+        kwargs.update(marker.kwargs)
+    if "error" == kwargs["which_xml"]:
+        kwargs.update({
+            "which_xml": "collection",
+            "params": {
+                "username": TEST_INVALID_USER,
+                "subtype":"boardgame", "stats":1,
+        }   })
+    elif kwargs["params"] is None:
+        kwargs["which_xml"] = f"collection@*&which={kwargs['which_xml']}"
+    elif kwargs["which_xml"] is None:
+        kwargs["which_xml"] = "collection"
+    return open_and_parse_xml(**kwargs)
 
 
 @pytest.fixture
@@ -90,8 +181,8 @@ class MockResponse:
 
     :param str text: the text to be returned with the response
     """
-    def __init__(self, text, status_code=200):
-        self.headers = {"content-type": "text/xml"}
+    def __init__(self, text, status_code=200, content_type="text/xml"):
+        self.headers = {"content-type": content_type}
         self.status_code = status_code
         self.text = text
 
@@ -104,11 +195,16 @@ def simulate_bgg(url, params, timeout):
     query_string = '&'.join([str(k) + "=" + str(v) for k, v in sorted_params])
 
     filename = os.path.join(XML_PATH, fragment + "@" + query_string)
+    content_subtype = 'xml'
+    plain_path = os.path.join(TEXT_PATH, fragment + "@" + query_string)
+    if os.path.exists(plain_path):
+        filename = plain_path
+        content_subtype = 'plain'
 
-    with io.open(filename, "r", encoding="utf-8") as xmlfile:
-        response_text = xmlfile.read()
+    with io.open(filename, "r", encoding="utf-8") as response_file:
+        response_text = response_file.read()
 
-    return MockResponse(response_text)
+    return MockResponse(response_text, content_type='text/'+content_subtype)
 
 
 def simulate_legacy_bgg(url, params, timeout):
